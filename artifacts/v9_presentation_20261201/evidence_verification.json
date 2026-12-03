@@ -1,0 +1,76 @@
+{
+  "paper_table_1": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13040786/#Tab1",
+  "comparison_rows": 24,
+  "verified_confusion_metrics": [
+    "accuracy",
+    "sensitivity",
+    "specificity",
+    "mcc"
+  ],
+  "verified_auc": "recomputed from archived scores and labels with half credit for tied pairs",
+  "ablation": {
+    "Protein": {
+      "folds_available": 5,
+      "folds_expected": 5,
+      "complete": true,
+      "mean_delta_auc": -0.0007934443288241555,
+      "mean_delta_mcc": -0.002098512274888531
+    },
+    "Peptide": {
+      "folds_available": 5,
+      "folds_expected": 5,
+      "complete": true,
+      "mean_delta_auc": 0.0010228687219569154,
+      "mean_delta_mcc": 0.009846590264688704
+    },
+    "Combined": {
+      "folds_available": 2,
+      "folds_expected": 5,
+      "complete": false
+    }
+  },
+  "source_sha256": {
+    "artifacts/v9_presentation_20261201/bitoxnet_table1.tsv": "6ca80ab0ae7321dd4fe940f6045761138f04f93b68ed1237f96f1eaf9112b73e",
+    "runs/final/V9_nestedcv_20261201/Combined/test_predictions.csv": "91e056a14278f7b2c802d6215cc6a30231497c996435a59df02badeae8ba0a87",
+    "runs/final/V9_nestedcv_20261201/Combined/test_result.json": "880d8cadc48526ab9a58f6e79ec381bd7ac3f73a919a95a1970eeff6747bef56",
+    "runs/final/V9_nestedcv_20261201/evaluation_lock.json": "f4eb8276466b7342a756686ba1643d8075ed792c638499bb354dd4f359adef47",
+    "runs/final/V9_nestedcv_20261201/homology_audit_v2/summary.json": "72e767d4884412a1edccd1cd7e0139a8273b0576dad4b05ae71fbd809612acb1",
+    "runs/final/V9_nestedcv_20261201/Peptide/test_predictions.csv": "56795880930b643b27c17c3ca50f506115c43e190ee8c5149b6cc6e67197d54f",
+    "runs/final/V9_nestedcv_20261201/Peptide/test_result.json": "2edb85afa8139cd63f26e825f0eebc0a708927dc54956876eb9b831e769130b6",
+    "runs/final/V9_nestedcv_20261201/Protein/test_predictions.csv": "10d9f7c15d556238ef7eed3d91909c64a660425369e6c57d727eb654ba96aa2f",
+    "runs/final/V9_nestedcv_20261201/Protein/test_result.json": "f9d306718fd51260a8e5fde278f5cc73a3b70055fd6bd9c3c17ebba59bb6a98c",
+    "runs/final/V9_nestedcv_20261201/verification.json": "ab162f3adfaa3c17b6d79aa27c9c6fcaf11514f73ed642453cace02280c2bb1d",
+    "runs/v9_ablation_anchor1h_Combined_20261201/fold_1/partitions.json": "39d954b230f8530b88845ba77f9b1dadd2fe66054ee7dcf13aaad7265c15c4ee",
+    "runs/v9_ablation_anchor1h_Combined_20261201/fold_2/partitions.json": "30f45662e3f4411c051196e45d2228aec802f2218814aaeb503c00b7008b7059",
+    "runs/v9_ablation_anchor1h_Combined_20261201/fold_metrics.csv": "a35f323ce65e890e0f4b3a2474bf874297ac3a155d0f675c18d6a9176ded9867",
+    "runs/v9_ablation_anchor1h_Peptide_20261201/fold_1/partitions.json": "8fb32d0e668977f9b8331987ad0c7f414881f334d1725bb9f2d12e17fc2957a6",
+    "runs/v9_ablation_anchor1h_Peptide_20261201/fold_2/partitions.json": "5f805fb8ae69961043fbfc34b74fcd627c8c5f5365009841314b6c7f0a010363",
+    "runs/v9_ablation_anchor1h_Peptide_20261201/fold_3/partitions.json": "4bbfac6544816207e4c62327ddd34d9134eda3d632dd92553867954170c56e8b",
+    "runs/v9_ablation_anchor1h_Peptide_20261201/fold_4/partitions.json": "dbdbe5bbe9e00731ede77460786cdede04e3c1bc1cbfb1446e12aadde9d717ed",
+    "runs/v9_ablation_anchor1h_Peptide_20261201/fold_5/partitions.json": "0fd63354b89aea669f56097f325d24f22f8970fb57c3bd226075f27b5cb6f093",
+    "runs/v9_ablation_anchor1h_Peptide_20261201/fold_metrics.csv": "c5d9cbfb26f768e2a1efb68bc82b32003c4896404184a0cab8d783fe4fbf47d7",
+    "runs/v9_ablation_anchor1h_Peptide_20261201/summary.json": "ab53c5bf90195f2f858b0becaea7e082382241865d68890e448ecc8524fa118e",
+    "runs/v9_ablation_anchor1h_Protein_20261201/fold_1/partitions.json": "14c479d4c03b440bc1dc99c83bb93e306ffe1cb9c24645d8a320af0a021697dc",
+    "runs/v9_ablation_anchor1h_Protein_20261201/fold_2/partitions.json": "01467bdc9a30b6e2b2a2fed36cd532979ca9196e96bb0d3e6857186b8475a811",
+    "runs/v9_ablation_anchor1h_Protein_20261201/fold_3/partitions.json": "5978b31e95db3b3cd19133fd317f19cb0d984bb6febf572fec6a21eeeb77e569",
+    "runs/v9_ablation_anchor1h_Protein_20261201/fold_4/partitions.json": "0f2011ada6df2641823fbc85a43943585c0f698997aa1435eec5641d4913c410",
+    "runs/v9_ablation_anchor1h_Protein_20261201/fold_5/partitions.json": "2b6a52fbe7c8171a741cdc2cb772b2427a4c6686f209ee39cc020a3d68ca9cc7",
+    "runs/v9_ablation_anchor1h_Protein_20261201/fold_metrics.csv": "3aba67148869416ca371f35be225cc72721e7c206c5d720ff504786c0a421b78",
+    "runs/v9_ablation_anchor1h_Protein_20261201/summary.json": "8ce089f8cfcf9255c6f2ea0ce53d28b6870896bf728bcc86cf9112d821812fd9",
+    "runs/v9_nestedcv_V9_Anchor_Combined_20261201_retry1/fold_1/partitions.json": "39d954b230f8530b88845ba77f9b1dadd2fe66054ee7dcf13aaad7265c15c4ee",
+    "runs/v9_nestedcv_V9_Anchor_Combined_20261201_retry1/fold_2/partitions.json": "30f45662e3f4411c051196e45d2228aec802f2218814aaeb503c00b7008b7059",
+    "runs/v9_nestedcv_V9_Anchor_Combined_20261201_retry1/fold_metrics.csv": "9f30683f67a0ca35a2bf6a1585fec2a61625b599f501474d0d8419fe7115b054",
+    "runs/v9_nestedcv_V9_Anchor_Peptide_20261201_retry1/fold_1/partitions.json": "8fb32d0e668977f9b8331987ad0c7f414881f334d1725bb9f2d12e17fc2957a6",
+    "runs/v9_nestedcv_V9_Anchor_Peptide_20261201_retry1/fold_2/partitions.json": "5f805fb8ae69961043fbfc34b74fcd627c8c5f5365009841314b6c7f0a010363",
+    "runs/v9_nestedcv_V9_Anchor_Peptide_20261201_retry1/fold_3/partitions.json": "4bbfac6544816207e4c62327ddd34d9134eda3d632dd92553867954170c56e8b",
+    "runs/v9_nestedcv_V9_Anchor_Peptide_20261201_retry1/fold_4/partitions.json": "dbdbe5bbe9e00731ede77460786cdede04e3c1bc1cbfb1446e12aadde9d717ed",
+    "runs/v9_nestedcv_V9_Anchor_Peptide_20261201_retry1/fold_5/partitions.json": "0fd63354b89aea669f56097f325d24f22f8970fb57c3bd226075f27b5cb6f093",
+    "runs/v9_nestedcv_V9_Anchor_Peptide_20261201_retry1/fold_metrics.csv": "29c4a1d363ad9bc6b2f88b9caf7f38e0d75a8960666708abc10ab2eb06906fea",
+    "runs/v9_nestedcv_V9_Anchor_Protein_20261201_retry1/fold_1/partitions.json": "14c479d4c03b440bc1dc99c83bb93e306ffe1cb9c24645d8a320af0a021697dc",
+    "runs/v9_nestedcv_V9_Anchor_Protein_20261201_retry1/fold_2/partitions.json": "01467bdc9a30b6e2b2a2fed36cd532979ca9196e96bb0d3e6857186b8475a811",
+    "runs/v9_nestedcv_V9_Anchor_Protein_20261201_retry1/fold_3/partitions.json": "5978b31e95db3b3cd19133fd317f19cb0d984bb6febf572fec6a21eeeb77e569",
+    "runs/v9_nestedcv_V9_Anchor_Protein_20261201_retry1/fold_4/partitions.json": "0f2011ada6df2641823fbc85a43943585c0f698997aa1435eec5641d4913c410",
+    "runs/v9_nestedcv_V9_Anchor_Protein_20261201_retry1/fold_5/partitions.json": "2b6a52fbe7c8171a741cdc2cb772b2427a4c6686f209ee39cc020a3d68ca9cc7",
+    "runs/v9_nestedcv_V9_Anchor_Protein_20261201_retry1/fold_metrics.csv": "73b3c1e27fc74e4a7e50b38db4a228371618747a8dd94a1d556c25c8a51577bb"
+  }
+}

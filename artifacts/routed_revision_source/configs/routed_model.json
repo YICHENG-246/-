@@ -1,0 +1,24 @@
+{
+  "model_id": "V6_routed",
+  "architecture": "RoutedHierarchicalNeuroNet",
+  "model_params": {
+    "input_dim": 640, "hidden_dim": 192, "aa_embedding_dim": 16, "attribute_dim": 8,
+    "num_blocks": 2, "kernel_sizes": [3, 7, 15], "segment_size": 128, "attention_dim": 64,
+    "transformer_layers": 1, "transformer_heads": 4, "transformer_ff_dim": 384,
+    "descriptor_dim": 432, "descriptor_hidden_dim": 64, "head_dims": [128, 64],
+    "dropout": 0.3, "biochemical_indices": [421, 422, 423, 424, 425, 426, 427, 428, 429, 430, 431],
+    "router_hidden_dim": 8, "initial_deep_weight": 0.1,
+    "use_physchem": true, "use_type_heads": false, "use_mean_skip": true
+  },
+  "training": {
+    "seed": 42, "n_splits": 5, "optimizer": "AdamW", "learning_rate": 0.001,
+    "weight_decay": 0.0001, "effective_batch_size": 64, "micro_batch_size": 16,
+    "max_epochs": 100, "loss": "BCEWithLogitsLoss", "threshold": 0.5, "precision": "float32",
+    "early_stopping": {"monitor": "validation_auc", "mode": "max", "patience": 15, "min_delta": 0.000001}
+  },
+  "development": {"fold": 1, "max_epochs": 3},
+  "default_mode": "single_fold_development",
+  "fivefold_requires_explicit_flag": true,
+  "independent_test_enabled": false,
+  "research_note": "Unvalidated structural hypothesis. Training settings match V4; feature routing does not preserve the B0 classifier or guarantee performance."
+}

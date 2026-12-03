@@ -1,0 +1,4 @@
+dataset,evaluation,both_correct,both_wrong,b0_correct_v6_wrong,b0_wrong_v6_correct
+Protein,training_OOF_diagnostic_only,1024,130,45,41
+Peptide,training_OOF_diagnostic_only,1199,121,46,37
+Combined,training_OOF_diagnostic_only,2221,261,90,71

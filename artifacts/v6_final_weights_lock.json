@@ -1,0 +1,24 @@
+{
+  "test_lock_sha256": "43f93b79fd5ed2ea67ab559de0f3b2735c05a14e6aab951c4efaffd94a050ea3",
+  "file_hashes": {
+    "runs/final/V6_routed_seed42/Protein/model.pt": "75b950de0522f54f5cb9adcd4320a57b94971e62859fd2049eb8c2579b26e8d1",
+    "runs/final/V6_routed_seed42/Protein/descriptor_scaler.joblib": "954507d1e02b426d1ca89b97931ed398cd85960fcdc6d1b9a487f6aafc41bfcd",
+    "runs/final/V6_routed_seed42/Protein/config.json": "093fe8211c2dc6b0c361eecdb184f40b3536e28ccac8d713a14224b2f856248d",
+    "runs/final/V6_routed_seed42/Protein/preprocessing.json": "3e0ca653a1f301ae71add2599f0371d8ea3e5b35d9e5111a2f56694062380fc9",
+    "runs/final/V6_routed_seed42/Protein/history.csv": "3d4e811216ac12386bab8ac303dd653861282e06974434aff52f524c2d824228",
+    "runs/final/V6_routed_seed42/Protein/training_complete.json": "9d5d841f5bf6761c140fe3b6d024126c15d3e72169eb7c5750e1e464cef16537",
+    "runs/final/V6_routed_seed42/Peptide/model.pt": "96de80e108eaa323700e169a5a43658686945c09724144e1bdc72ff7183fafa4",
+    "runs/final/V6_routed_seed42/Peptide/descriptor_scaler.joblib": "773eade70562c811da9ad4f230d0525b3303985d93b2dc412711d73426f1d2c2",
+    "runs/final/V6_routed_seed42/Peptide/config.json": "093fe8211c2dc6b0c361eecdb184f40b3536e28ccac8d713a14224b2f856248d",
+    "runs/final/V6_routed_seed42/Peptide/preprocessing.json": "a69e7c6235b55e19532670047b86aed9d4dfd7255f3db6d7f2cf5cc8f0d6b301",
+    "runs/final/V6_routed_seed42/Peptide/history.csv": "c9156c3594bd08decfbf9ce678e1df4cb4717646453cca83de51b4cf68cf862a",
+    "runs/final/V6_routed_seed42/Peptide/training_complete.json": "c37c4b16ad527fc16af2cce11dfacaca336ea1875b2be509f6ba7f9955ce59fc",
+    "runs/final/V6_routed_seed42/Combined/model.pt": "96d31d5dac9f12c98d0ada0aac72facd9973ed0a6cc87d0642fd3c09785cd726",
+    "runs/final/V6_routed_seed42/Combined/descriptor_scaler.joblib": "ec24340d57bb78855c14a9124b6702e5a0269d052a6b8b4f4c080361ea7bfa7e",
+    "runs/final/V6_routed_seed42/Combined/config.json": "093fe8211c2dc6b0c361eecdb184f40b3536e28ccac8d713a14224b2f856248d",
+    "runs/final/V6_routed_seed42/Combined/preprocessing.json": "6fbf4b008222476d394e8e302eabbfeb61ae56250b1b50c53f183750f0414ba6",
+    "runs/final/V6_routed_seed42/Combined/history.csv": "9cfc792ef9c209620eb76bb7794b190c777615749220694c7e3704b3b56e2d30",
+    "runs/final/V6_routed_seed42/Combined/training_complete.json": "20fd2b944fa04cc1e9eda83c485e0cb55a7bcadd7da31e3a309b6070634d674f"
+  },
+  "scope": "All three final models frozen before test extraction/prediction"
+}

@@ -1,0 +1,88 @@
+{
+  "official_urls": {
+    "github": "https://api.github.com/repos/Feng106-w/BiToxNet/git/trees/main?recursive=1",
+    "zenodo": "https://zenodo.org/api/records/17973979"
+  },
+  "github": {
+    "tree_sha": "4c27b89d2238fd783ed5fdd3fb1e2405f5eda186",
+    "truncated": false,
+    "weight_like_files": []
+  },
+  "zenodo": {
+    "files": [],
+    "title": null,
+    "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'zenodo.org'. (_ssl.c:1017)>"
+  },
+  "test_checks": [
+    {
+      "dataset": "Protein",
+      "rows": 310,
+      "positive": 155,
+      "negative": 155,
+      "source_path": "BiToxNet\\Dataset\\Protein\\test.csv",
+      "snapshot_path": "NeuroHiera\\data\\raw\\Protein\\test.csv",
+      "official_entry": [
+        {
+          "path": "Dataset/Protein/test.csv",
+          "mode": "100644",
+          "type": "blob",
+          "sha": "b33bebce8c932d85f438354e32e269f03f059231",
+          "size": 77995,
+          "url": "https://api.github.com/repos/Feng106-w/BiToxNet/git/blobs/b33bebce8c932d85f438354e32e269f03f059231"
+        }
+      ],
+      "local_git_blob_sha1": "b33bebce8c932d85f438354e32e269f03f059231",
+      "matches_current_official": true,
+      "local_snapshot_identical": true,
+      "matches_locked_manifest": true,
+      "snapshot_sha256": "7dfce3b23838b81de634828bff1e383334daa2d58d707fb68bd7087b86446c47"
+    },
+    {
+      "dataset": "Peptide",
+      "rows": 351,
+      "positive": 176,
+      "negative": 175,
+      "source_path": "BiToxNet\\Dataset\\Peptide\\test.csv",
+      "snapshot_path": "NeuroHiera\\data\\raw\\Peptide\\test.csv",
+      "official_entry": [
+        {
+          "path": "Dataset/Peptide/test.csv",
+          "mode": "100644",
+          "type": "blob",
+          "sha": "bf09afe00f4de51774e0152392061044d502177e",
+          "size": 13101,
+          "url": "https://api.github.com/repos/Feng106-w/BiToxNet/git/blobs/bf09afe00f4de51774e0152392061044d502177e"
+        }
+      ],
+      "local_git_blob_sha1": "bf09afe00f4de51774e0152392061044d502177e",
+      "matches_current_official": true,
+      "local_snapshot_identical": true,
+      "matches_locked_manifest": true,
+      "snapshot_sha256": "8c3fe45180d469ed2fe07d2978169b64b8f3fccfd4d7e7d43d15ab6f4b6078ab"
+    },
+    {
+      "dataset": "Combined",
+      "rows": 661,
+      "positive": 331,
+      "negative": 330,
+      "source_path": "BiToxNet\\Dataset\\Combined\\test.csv",
+      "snapshot_path": "NeuroHiera\\data\\raw\\Combined\\test.csv",
+      "official_entry": [
+        {
+          "path": "Dataset/Combined/test.csv",
+          "mode": "100644",
+          "type": "blob",
+          "sha": "9705e94a07ba5af7088a8b77cb183f67f0ecb142",
+          "size": 91080,
+          "url": "https://api.github.com/repos/Feng106-w/BiToxNet/git/blobs/9705e94a07ba5af7088a8b77cb183f67f0ecb142"
+        }
+      ],
+      "local_git_blob_sha1": "9705e94a07ba5af7088a8b77cb183f67f0ecb142",
+      "matches_current_official": true,
+      "local_snapshot_identical": true,
+      "matches_locked_manifest": true,
+      "snapshot_sha256": "c5fad95e64a672d59cd7100b6c88090ebbf102507c484ee837925ff45f248d97"
+    }
+  ],
+  "independent_test_predictions_run": false
+}

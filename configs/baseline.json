@@ -1,0 +1,106 @@
+{
+  "model_id": "B0_cached_mean_mlp",
+  "architecture": "MeanEmbeddingMLP",
+  "description": "Stage 2 baseline: Frozen 640-d ESM2 mean representation + in-fold StandardScaler + 2-hidden-layer MLP",
+  "feature_source": {
+    "type": "cached_esm2_mean",
+    "backbone": "esm2_t30_150M_UR50D",
+    "input_dim": 640,
+    "derived_subdir": "BiToxNet/Derived",
+    "raw_dataset_subdir": "BiToxNet/Dataset",
+    "train_feature_file": "esm_train.csv",
+    "train_metadata_file": "esm_train.json",
+    "raw_train_file": "train.csv"
+  },
+  "preprocessing": {
+    "scaler": "StandardScaler",
+    "fit_scope": "train_fold_only",
+    "with_mean": true,
+    "with_std": true
+  },
+  "model_params": {
+    "input_dim": 640,
+    "hidden_dims": [
+      128,
+      64
+    ],
+    "output_dim": 1,
+    "dropout": 0.3,
+    "activation": "gelu",
+    "layer_norm_first_hidden": true,
+    "layer_norm_second_hidden": false
+  },
+  "training": {
+    "seed": 42,
+    "stability_seeds": [
+      42,
+      2026,
+      3407
+    ],
+    "n_splits": 5,
+    "stratify_by_type_in_combined": true,
+    "peptide_max_length": 50,
+    "optimizer": "AdamW",
+    "learning_rate": 0.001,
+    "weight_decay": 0.0001,
+    "batch_size": 64,
+    "max_epochs": 100,
+    "loss": "BCEWithLogitsLoss",
+    "early_stopping": {
+      "monitor": "val_auc",
+      "mode": "max",
+      "patience": 15,
+      "min_delta": 0.000001
+    },
+    "threshold": 0.5,
+    "threshold_rule": "probability > 0.50",
+    "num_workers": 0,
+    "pin_memory": true
+  },
+  "smoke_test": {
+    "max_folds": 2,
+    "max_epochs": 3,
+    "batch_size": 64
+  },
+  "evaluation_protocol": {
+    "evaluate_independent_test_during_train": false,
+    "metrics": [
+      "accuracy",
+      "sensitivity",
+      "specificity",
+      "mcc",
+      "auc"
+    ],
+    "confusion_matrix_labels": [
+      0,
+      1
+    ],
+    "reload_verification_max_abs_diff": 0.000001,
+    "paper_table1_reference": {
+      "Protein": {
+        "accuracy": 0.923,
+        "sensitivity": 0.897,
+        "specificity": 0.948,
+        "mcc": 0.846,
+        "auc": 0.982,
+        "paper_threshold": 0.55
+      },
+      "Peptide": {
+        "accuracy": 0.96,
+        "sensitivity": 0.949,
+        "specificity": 0.971,
+        "mcc": 0.921,
+        "auc": 0.994,
+        "paper_threshold": 0.45
+      },
+      "Combined": {
+        "accuracy": 0.927,
+        "sensitivity": 0.946,
+        "specificity": 0.909,
+        "mcc": 0.855,
+        "auc": 0.975,
+        "paper_threshold": 0.5
+      }
+    }
+  }
+}

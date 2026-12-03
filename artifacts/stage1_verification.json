@@ -1,0 +1,26 @@
+{
+  "created_at": "2026-11-12T19:52:11+08:00",
+  "status": "passed",
+  "tests_run": 10,
+  "failures": 0,
+  "errors": 0,
+  "skipped": 0,
+  "environment_sha256": "727baaf555dd64b0d3349263c1ab0670b5d630702cd16cc050ad9a8319d3167f",
+  "data_audit_sha256": "12aca2afdf36ce20ed49bce0a06ae6df6fec50e13a28124368ab8da5e4a7b5c1",
+  "test_performance_computed": false,
+  "source_hashes": {
+    "src/__init__.py": "a0d2ba62b8f61dfcf2cba89fec2410a4cc3478233aaf2f3b125618c6be33076c",
+    "src/data.py": "aaa7c30924afcc61289965b63b52c74c17d6844490bc0dc971495449564cd471",
+    "src/engine.py": "116585c89723b8fe8ea3faf2bed9b9d4efc7f5af14ac5271842aa439752e5867",
+    "src/metrics.py": "095776e0040a722a675340526a210cd2d9c0a460e9a79c5a9ee5e3d51779a11a",
+    "src/models.py": "ecee2fe6e9b739b304c93c0ebd0eb5a6bf5663ae9ec848fc9f9a8f2f28a1aefb",
+    "src/utils.py": "50631cb94429e2dff9af39d87d270a3fbc282c58828406304df585a6f2b671a3",
+    "scripts/audit_data.py": "8a4b9b8349ebf28eff3270377e9dad98fbcef741cd3be4cb6fe4caea4e597ac4",
+    "scripts/check_environment.py": "891717659414b3801243a95274df7e4cb92bfdee7edf1651e3cda9647179d4b4",
+    "scripts/prepare_data.py": "cfbc73a98a87f32b08aa9b9a497c14818782c0836bbe5bc1ef9111e8f4f9d0ff",
+    "scripts/train.py": "d3e35dca97b86fd86e35642eb59ed13fb6408096318c7c31822ecf4988858f99",
+    "scripts/verify_run.py": "a21cafe3f5101a3db9f7acabe09139555d25bf3a74e6c17041c7b42cdedfb172",
+    "scripts/verify_stage1.py": "23d9bf7228e56321580aea62d68090b48f55e39ca711d4259aed4cd0aa5e330b",
+    "tests/test_stage1.py": "d85a467ad84fced24c35548dab9f2983da0e237ffc91e1ebd8690a2926c47ab8"
+  }
+}

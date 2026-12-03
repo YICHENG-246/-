@@ -1,0 +1,6 @@
+dataset,variant,baseline,mean_delta_auc,min_delta_auc,max_delta_auc,auc_positive_folds,mean_delta_mcc,min_delta_mcc,max_delta_mcc,mcc_nonnegative_folds
+Protein,V9_LocalSimple,V9_Anchor,0.00231530,-0.00253642,0.00578824,4,0.00461657,-0.01616270,0.02296580,3
+Protein,V9_GatedLocal,V9_Anchor,0.00071540,-0.00286160,0.00448751,2,-0.01182094,-0.05614293,0.00790146,3
+Peptide,V9_LocalSimple,V9_Std,-0.00105978,-0.00704154,0.00331633,1,0.00360387,-0.01372533,0.01424227,4
+Combined,V9_LocalSimple,V9_Anchor,0.00477539,0.00183655,0.00761864,5,0.00446634,-0.01860385,0.03024845,3
+Combined,V9_GatedLocal,V9_Anchor,0.00188966,-0.00054317,0.00618925,3,0.00164547,-0.01214162,0.00756211,4

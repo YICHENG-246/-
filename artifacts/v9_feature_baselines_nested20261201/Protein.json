@@ -1,0 +1,28 @@
+{
+  "dataset": "Protein",
+  "scope": "training-only fixed fivefold OOF",
+  "standard_deviation": "unbiased ddof=1",
+  "results": {
+    "Anchor_mean": {
+      "dimension": 640,
+      "fold_mean_auc": 0.9202913631633715,
+      "fold_sd_auc": 0.020645073848276876,
+      "pooled_oof_auc": 0.9198204994797086,
+      "fold_mean_mcc": 0.6862809218365339
+    },
+    "Anchor_plus_log_length": {
+      "dimension": 641,
+      "fold_mean_auc": 0.9205124869927159,
+      "fold_sd_auc": 0.020600967568459767,
+      "pooled_oof_auc": 0.9200156087408948,
+      "fold_mean_mcc": 0.6896531947657062
+    },
+    "Std_mean_plus_unbiased_std": {
+      "dimension": 1280,
+      "fold_mean_auc": 0.9212669094693029,
+      "fold_sd_auc": 0.022214988501829996,
+      "pooled_oof_auc": 0.9202081165452652,
+      "fold_mean_mcc": 0.6978034696051025
+    }
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "created_at": "2026-11-17T22:41:04+08:00",
+  "status": "PASSED",
+  "existing_checks_passed": 42,
+  "final_protocol_checks_passed": 5,
+  "total_distinct_checks_passed": 47,
+  "checks": [
+    "fusion path isolation",
+    "padding invariance",
+    "gradient flow",
+    "checkpoint reconstruction",
+    "median-of-five refit epochs",
+    "rejection of incomplete CV",
+    "input hash enforcement",
+    "label-independent prediction and row alignment"
+  ],
+  "evaluator_sha256": "d9776329fd1af6ccbb1f357c23060f50e3430391e461a9a771ee7903253cfee1",
+  "test_module_sha256": "ac9b41b1872e3517b6162b177f838bd5e5b5ef56a683060b2de9c39878231e31"
+}

@@ -1,0 +1,462 @@
+{
+  "model_id": "B0_residue_mean_mlp",
+  "seed": 42,
+  "threshold": 0.5,
+  "purpose": "User-requested diagnostic test of the unchanged pre-existing B0, alongside original paper and V6",
+  "registered_after_v6_test_disclosure": true,
+  "b0_hyperparameters_changed": false,
+  "test_used_to_select_b0_parameters_or_epochs": false,
+  "refit_rule": "fresh seed42 initialization on all training rows; integer median of historical five-fold best epochs",
+  "datasets": {
+    "Protein": {
+      "config": {
+        "model_id": "B0_residue_mean_mlp",
+        "architecture": "MeanEmbeddingMLP",
+        "description": "Stage 2 baseline: Frozen 640-d ESM2 mean representation + in-fold StandardScaler + 2-hidden-layer MLP",
+        "feature_source": {
+          "type": "residue_cache_mean",
+          "backbone": "esm2_t30_150M_UR50D",
+          "input_dim": 640,
+          "derived_subdir": "BiToxNet/Derived",
+          "raw_dataset_subdir": "BiToxNet/Dataset",
+          "train_feature_file": "esm_train.csv",
+          "train_metadata_file": "esm_train.json",
+          "raw_train_file": "train.csv"
+        },
+        "preprocessing": {
+          "scaler": "StandardScaler",
+          "fit_scope": "train_fold_only",
+          "with_mean": true,
+          "with_std": true
+        },
+        "model_params": {
+          "input_dim": 640,
+          "hidden_dims": [
+            128,
+            64
+          ],
+          "output_dim": 1,
+          "dropout": 0.3,
+          "activation": "gelu",
+          "layer_norm_first_hidden": true,
+          "layer_norm_second_hidden": false
+        },
+        "training": {
+          "seed": 42,
+          "stability_seeds": [
+            42,
+            2026,
+            3407
+          ],
+          "n_splits": 5,
+          "stratify_by_type_in_combined": true,
+          "peptide_max_length": 50,
+          "optimizer": "AdamW",
+          "learning_rate": 0.001,
+          "weight_decay": 0.0001,
+          "batch_size": 64,
+          "max_epochs": 100,
+          "loss": "BCEWithLogitsLoss",
+          "early_stopping": {
+            "monitor": "val_auc",
+            "mode": "max",
+            "patience": 15,
+            "min_delta": 1e-06
+          },
+          "threshold": 0.5,
+          "threshold_rule": "probability > 0.50",
+          "num_workers": 0,
+          "pin_memory": true
+        },
+        "smoke_test": {
+          "max_folds": 2,
+          "max_epochs": 3,
+          "batch_size": 64
+        },
+        "evaluation_protocol": {
+          "evaluate_independent_test_during_train": false,
+          "metrics": [
+            "accuracy",
+            "sensitivity",
+            "specificity",
+            "mcc",
+            "auc"
+          ],
+          "confusion_matrix_labels": [
+            0,
+            1
+          ],
+          "reload_verification_max_abs_diff": 1e-06,
+          "paper_table1_reference": {
+            "Protein": {
+              "accuracy": 0.923,
+              "sensitivity": 0.897,
+              "specificity": 0.948,
+              "mcc": 0.846,
+              "auc": 0.982,
+              "paper_threshold": 0.55
+            },
+            "Peptide": {
+              "accuracy": 0.96,
+              "sensitivity": 0.949,
+              "specificity": 0.971,
+              "mcc": 0.921,
+              "auc": 0.994,
+              "paper_threshold": 0.45
+            },
+            "Combined": {
+              "accuracy": 0.927,
+              "sensitivity": 0.946,
+              "specificity": 0.909,
+              "mcc": 0.855,
+              "auc": 0.975,
+              "paper_threshold": 0.5
+            }
+          }
+        },
+        "dataset": "Protein",
+        "is_smoke_run": false
+      },
+      "cv_best_epochs": [
+        11,
+        7,
+        17,
+        14,
+        5
+      ],
+      "epochs": 11
+    },
+    "Peptide": {
+      "config": {
+        "model_id": "B0_residue_mean_mlp",
+        "architecture": "MeanEmbeddingMLP",
+        "description": "Stage 2 baseline: Frozen 640-d ESM2 mean representation + in-fold StandardScaler + 2-hidden-layer MLP",
+        "feature_source": {
+          "type": "residue_cache_mean",
+          "backbone": "esm2_t30_150M_UR50D",
+          "input_dim": 640,
+          "derived_subdir": "BiToxNet/Derived",
+          "raw_dataset_subdir": "BiToxNet/Dataset",
+          "train_feature_file": "esm_train.csv",
+          "train_metadata_file": "esm_train.json",
+          "raw_train_file": "train.csv"
+        },
+        "preprocessing": {
+          "scaler": "StandardScaler",
+          "fit_scope": "train_fold_only",
+          "with_mean": true,
+          "with_std": true
+        },
+        "model_params": {
+          "input_dim": 640,
+          "hidden_dims": [
+            128,
+            64
+          ],
+          "output_dim": 1,
+          "dropout": 0.3,
+          "activation": "gelu",
+          "layer_norm_first_hidden": true,
+          "layer_norm_second_hidden": false
+        },
+        "training": {
+          "seed": 42,
+          "stability_seeds": [
+            42,
+            2026,
+            3407
+          ],
+          "n_splits": 5,
+          "stratify_by_type_in_combined": true,
+          "peptide_max_length": 50,
+          "optimizer": "AdamW",
+          "learning_rate": 0.001,
+          "weight_decay": 0.0001,
+          "batch_size": 64,
+          "max_epochs": 100,
+          "loss": "BCEWithLogitsLoss",
+          "early_stopping": {
+            "monitor": "val_auc",
+            "mode": "max",
+            "patience": 15,
+            "min_delta": 1e-06
+          },
+          "threshold": 0.5,
+          "threshold_rule": "probability > 0.50",
+          "num_workers": 0,
+          "pin_memory": true
+        },
+        "smoke_test": {
+          "max_folds": 2,
+          "max_epochs": 3,
+          "batch_size": 64
+        },
+        "evaluation_protocol": {
+          "evaluate_independent_test_during_train": false,
+          "metrics": [
+            "accuracy",
+            "sensitivity",
+            "specificity",
+            "mcc",
+            "auc"
+          ],
+          "confusion_matrix_labels": [
+            0,
+            1
+          ],
+          "reload_verification_max_abs_diff": 1e-06,
+          "paper_table1_reference": {
+            "Protein": {
+              "accuracy": 0.923,
+              "sensitivity": 0.897,
+              "specificity": 0.948,
+              "mcc": 0.846,
+              "auc": 0.982,
+              "paper_threshold": 0.55
+            },
+            "Peptide": {
+              "accuracy": 0.96,
+              "sensitivity": 0.949,
+              "specificity": 0.971,
+              "mcc": 0.921,
+              "auc": 0.994,
+              "paper_threshold": 0.45
+            },
+            "Combined": {
+              "accuracy": 0.927,
+              "sensitivity": 0.946,
+              "specificity": 0.909,
+              "mcc": 0.855,
+              "auc": 0.975,
+              "paper_threshold": 0.5
+            }
+          }
+        },
+        "dataset": "Peptide",
+        "is_smoke_run": false
+      },
+      "cv_best_epochs": [
+        6,
+        7,
+        6,
+        8,
+        3
+      ],
+      "epochs": 6
+    },
+    "Combined": {
+      "config": {
+        "model_id": "B0_residue_mean_mlp",
+        "architecture": "MeanEmbeddingMLP",
+        "description": "Stage 2 baseline: Frozen 640-d ESM2 mean representation + in-fold StandardScaler + 2-hidden-layer MLP",
+        "feature_source": {
+          "type": "residue_cache_mean",
+          "backbone": "esm2_t30_150M_UR50D",
+          "input_dim": 640,
+          "derived_subdir": "BiToxNet/Derived",
+          "raw_dataset_subdir": "BiToxNet/Dataset",
+          "train_feature_file": "esm_train.csv",
+          "train_metadata_file": "esm_train.json",
+          "raw_train_file": "train.csv"
+        },
+        "preprocessing": {
+          "scaler": "StandardScaler",
+          "fit_scope": "train_fold_only",
+          "with_mean": true,
+          "with_std": true
+        },
+        "model_params": {
+          "input_dim": 640,
+          "hidden_dims": [
+            128,
+            64
+          ],
+          "output_dim": 1,
+          "dropout": 0.3,
+          "activation": "gelu",
+          "layer_norm_first_hidden": true,
+          "layer_norm_second_hidden": false
+        },
+        "training": {
+          "seed": 42,
+          "stability_seeds": [
+            42,
+            2026,
+            3407
+          ],
+          "n_splits": 5,
+          "stratify_by_type_in_combined": true,
+          "peptide_max_length": 50,
+          "optimizer": "AdamW",
+          "learning_rate": 0.001,
+          "weight_decay": 0.0001,
+          "batch_size": 64,
+          "max_epochs": 100,
+          "loss": "BCEWithLogitsLoss",
+          "early_stopping": {
+            "monitor": "val_auc",
+            "mode": "max",
+            "patience": 15,
+            "min_delta": 1e-06
+          },
+          "threshold": 0.5,
+          "threshold_rule": "probability > 0.50",
+          "num_workers": 0,
+          "pin_memory": true
+        },
+        "smoke_test": {
+          "max_folds": 2,
+          "max_epochs": 3,
+          "batch_size": 64
+        },
+        "evaluation_protocol": {
+          "evaluate_independent_test_during_train": false,
+          "metrics": [
+            "accuracy",
+            "sensitivity",
+            "specificity",
+            "mcc",
+            "auc"
+          ],
+          "confusion_matrix_labels": [
+            0,
+            1
+          ],
+          "reload_verification_max_abs_diff": 1e-06,
+          "paper_table1_reference": {
+            "Protein": {
+              "accuracy": 0.923,
+              "sensitivity": 0.897,
+              "specificity": 0.948,
+              "mcc": 0.846,
+              "auc": 0.982,
+              "paper_threshold": 0.55
+            },
+            "Peptide": {
+              "accuracy": 0.96,
+              "sensitivity": 0.949,
+              "specificity": 0.971,
+              "mcc": 0.921,
+              "auc": 0.994,
+              "paper_threshold": 0.45
+            },
+            "Combined": {
+              "accuracy": 0.927,
+              "sensitivity": 0.946,
+              "specificity": 0.909,
+              "mcc": 0.855,
+              "auc": 0.975,
+              "paper_threshold": 0.5
+            }
+          }
+        },
+        "dataset": "Combined",
+        "is_smoke_run": false
+      },
+      "cv_best_epochs": [
+        11,
+        18,
+        20,
+        5,
+        10
+      ],
+      "epochs": 11
+    }
+  },
+  "file_hashes": {
+    "src/__init__.py": "a0d2ba62b8f61dfcf2cba89fec2410a4cc3478233aaf2f3b125618c6be33076c",
+    "src/compact_model.py": "c8066668a74ee0b3135007b2fc4f8483182391cc10f619d23a76c20590abcaf9",
+    "src/data.py": "5d87cb299f1c8b0454b458d8fafa8a40c4bad1f4d7c6569094345470f2f5a0db",
+    "src/descriptors.py": "587a8852d5a2e6a6b9e9a59f8889306f4a24a709e9288d1271a1d7847f4aa212",
+    "src/engine.py": "faac86fe934a78aa2456556fc24ff16cce6f6bbaeb9a2dee7dbdf1ce1e30d318",
+    "src/features.py": "6cfac98491c7cd1f5720122d8f350689cc576a419585f41a20be27ed54e928f1",
+    "src/full_engine.py": "d9c5224c02f7a57af71637eab8ca3d31ac4e2905ae5595fe05decdfbc4a61c0d",
+    "src/full_model.py": "b8e99a36026275cb6ada219fd4b4ae8b05ccb695d7010b90955490912b86b264",
+    "src/hierarchical_layers.py": "92e0bb6ccdb6909c7b3ce41e1a0ec8c1be76e428356d3b631f310ff3a6dc0636",
+    "src/layers.py": "d0e29bba43b9350665951c51e8447fc6129cc9277ac3563f06a31749cbe7ba0f",
+    "src/local_data.py": "a7ed12924827087ba46721030a453dd0c9d97c44b82db59e7bf489405355bc35",
+    "src/local_engine.py": "7b263227b07dc3df24782b6f829ba796eae84e0419300c58a530ca0d7391da20",
+    "src/metrics.py": "095776e0040a722a675340526a210cd2d9c0a460e9a79c5a9ee5e3d51779a11a",
+    "src/models.py": "32a18e99847e394b4997b3d8b3703780eade1179445101129492a2de50a9df9b",
+    "src/routed_model.py": "1144a8761aa36ddb5918f75df50e090f08e65b1ed6ce6e13e5f452074cf34a48",
+    "src/utils.py": "50631cb94429e2dff9af39d87d270a3fbc282c58828406304df585a6f2b671a3",
+    "scripts/b0_final_evaluation.py": "2f91c23b4de3f159ee5452fdd5c5fa6914ad89a5b157d9e8d4bee20734c026f1",
+    "scripts/verify_run.py": "ca919fe913f79f2a081a83fe075ea92502765eea2bb446d2c05fc90f089506ba",
+    "scripts/train.py": "e2354733fd81db9352db75b096c393fba5a6cdf2c3e8f37f288c7af9f54857ca",
+    "scripts/v6_final_evaluation.py": "d9776329fd1af6ccbb1f357c23060f50e3430391e461a9a771ee7903253cfee1",
+    "configs/baseline.json": "478a578f74bbf04f15fa52bcc321cb00d6701d933ac04dd46a3642caab63770d",
+    "configs/protocol.json": "320da368f6c66283b834e921c0ce09947652d832c50200f38e6b089e131048ed",
+    "artifacts/data_manifest.json": "9ee4242eeb9dd570dd3bb40a637833287723c83e502d4597e2347013a295d091",
+    "artifacts/splits/Protein_folds.csv": "7c7017efe6ca07e578feb37e4981b2d5fdec63f7698cd0f04b4643041f4e38b1",
+    "artifacts/splits/Peptide_folds.csv": "75a501543d60ac8988ebadf8a9809393ffa40b366eeb21eafd0d8ab8089ff3df",
+    "artifacts/splits/Combined_folds.csv": "c3e63e022a890f855d4abbcef9a4007ac591b08b473a4de11d15a900868a0245",
+    "runs/Protein_B0_residue_mean_mlp_seed42/config.json": "28886dc8b8aa50bbe62db6ffefcdd5bfcb179c484639a422cce2c74b16460aaa",
+    "runs/Protein_B0_residue_mean_mlp_seed42/fold_metrics.csv": "3845c550ca41626559b65b98921263b69f967bd64f65a2344327e6581da26837",
+    "runs/Protein_B0_residue_mean_mlp_seed42/oof_predictions.csv": "cffc01824c0f1940f3a10e1a05d8a801cf9ca824778e2890ed0b9a3ebc1e23d8",
+    "runs/Protein_B0_residue_mean_mlp_seed42/provenance.json": "59f7fdffad01035eeb0700651580b48e2a50f25519904482e465fc6c4058cb40",
+    "runs/Protein_B0_residue_mean_mlp_seed42/fold_1/model.pt": "35e1a27d8171522e30bc43159e2768f41a6f8927523c62ef3fc7e97b0907e4d1",
+    "runs/Protein_B0_residue_mean_mlp_seed42/fold_2/model.pt": "2e3ff8cc9c3391e7f1f9ff8969314c7f0219cee71cd6aa26fa0deee5a8b73e92",
+    "runs/Protein_B0_residue_mean_mlp_seed42/fold_3/model.pt": "58abaa0561ad86be82215a2fec4d26abde3aa11ba16ae7e6f226b60f3431dcf5",
+    "runs/Protein_B0_residue_mean_mlp_seed42/fold_4/model.pt": "74283a7442e99661c22e61149eb59577b04e10401d8d9fa026180a0a570342f0",
+    "runs/Protein_B0_residue_mean_mlp_seed42/fold_5/model.pt": "34abbd712cddbfd3df567d0f6c010dda68a630089c0062b381695bfb0ffa52fd",
+    "runs/Protein_B0_residue_mean_mlp_seed42/fold_1/scaler.joblib": "6dde9cad3f4af8ed4a22dd80131bdc1bcf7287d1627621eda7cce7ac7352dba9",
+    "runs/Protein_B0_residue_mean_mlp_seed42/fold_2/scaler.joblib": "8975859502fbbf3f40034cd02da71560a7f82499a40b24f02d3173a26d3ee90a",
+    "runs/Protein_B0_residue_mean_mlp_seed42/fold_3/scaler.joblib": "069f83d74fea426e165f0893c7e9cdbcb95b656a88ec93615dbdee4d883864ec",
+    "runs/Protein_B0_residue_mean_mlp_seed42/fold_4/scaler.joblib": "b5e906f467110e503aeecdc3babd80657e75c4d37d7da7fa228c64f328c45877",
+    "runs/Protein_B0_residue_mean_mlp_seed42/fold_5/scaler.joblib": "4ea42f9971c5a3cc346648769915ecec88b9993bc6394e2976568050c622bfa8",
+    "runs/Peptide_B0_residue_mean_mlp_seed42/config.json": "c0e2eb6532bd67debf793f689c88ad58e1b5f959a8ce8e0813cc584f71df08e8",
+    "runs/Peptide_B0_residue_mean_mlp_seed42/fold_metrics.csv": "878d82105fb96efc8f2779b1ebf8caccd3b3b31b00550a23d94703b119c95577",
+    "runs/Peptide_B0_residue_mean_mlp_seed42/oof_predictions.csv": "4c8bfed7ae9c7e4ba8b9d9513782e661c9a286a2e83dc578244bcd17d34f5f5f",
+    "runs/Peptide_B0_residue_mean_mlp_seed42/provenance.json": "cdc1affe760fbc4bef64ef388dc9c25eb9b4ed8297651108df098c2041c1c528",
+    "runs/Peptide_B0_residue_mean_mlp_seed42/fold_1/model.pt": "0121827d6434e2df4fc35708a6c8fe1f270475cf6b3c3eb0bb7a56223cdcb4d1",
+    "runs/Peptide_B0_residue_mean_mlp_seed42/fold_2/model.pt": "673c32f9ad160cb6cf98c32d47b8ac1fa65e913a1073f4ebca73853940b08899",
+    "runs/Peptide_B0_residue_mean_mlp_seed42/fold_3/model.pt": "133b510b570f7ba4239a7e13c9ad343d953215f24ea83e53034a23a81aa1eaf5",
+    "runs/Peptide_B0_residue_mean_mlp_seed42/fold_4/model.pt": "c8a62e38c091797eef492c40dc461422d80b108df6a15dbe6c3d187226e9b46d",
+    "runs/Peptide_B0_residue_mean_mlp_seed42/fold_5/model.pt": "ae1cbbaadfdfaf16697cff7c6f76a2ceb7ca7a47505ca47622e64e73a5441846",
+    "runs/Peptide_B0_residue_mean_mlp_seed42/fold_1/scaler.joblib": "b6b79e6600d7bc52c12c3acf30cf27600eed067347b37f60374557e2a64a2b37",
+    "runs/Peptide_B0_residue_mean_mlp_seed42/fold_2/scaler.joblib": "6262c5a6575784595ec58a4a63a60ea958285aa042ba9182e6c9a1167b404a3d",
+    "runs/Peptide_B0_residue_mean_mlp_seed42/fold_3/scaler.joblib": "4273076024ac885d761843222e0f08b47b2170335629c7251f9b22b9ada91f7d",
+    "runs/Peptide_B0_residue_mean_mlp_seed42/fold_4/scaler.joblib": "543791fad5fcf0c53ce2cbda550eae06921f5702284717376c8c065b372a2f16",
+    "runs/Peptide_B0_residue_mean_mlp_seed42/fold_5/scaler.joblib": "68bfa43f36daafd6e2d085b50a9cb8c4772172a78752ae7c008048bd35307cbd",
+    "runs/Combined_B0_residue_mean_mlp_seed42/config.json": "2d04ffb3a747b7fcb0e48b3a1884b94d47df63316fb97031a6ee8d4577306ccd",
+    "runs/Combined_B0_residue_mean_mlp_seed42/fold_metrics.csv": "290c795f5ec51b7c564f06f2635f6e39eadf0d9cc367039950b1f4011e4e8fdf",
+    "runs/Combined_B0_residue_mean_mlp_seed42/oof_predictions.csv": "3685223140da5fcc02b04901f9599d7192c125b80685a4fca674bbebcbb8aba2",
+    "runs/Combined_B0_residue_mean_mlp_seed42/provenance.json": "1585ad846a5205430a1d394d8f176a5958af786c75ea8cbe53e04fa54d47602d",
+    "runs/Combined_B0_residue_mean_mlp_seed42/fold_1/model.pt": "990cdaf08cd2b77a6fca28a919c5a0b35ce54eb481d00d288553dac1450ba523",
+    "runs/Combined_B0_residue_mean_mlp_seed42/fold_2/model.pt": "2b9b138fae60bdfa040f1f3758e09c4d7478b103358595e64d05bb134ada2119",
+    "runs/Combined_B0_residue_mean_mlp_seed42/fold_3/model.pt": "765a9e72f93bc7111e89dff206bcbb076518c75eca91955355445ddfe95df544",
+    "runs/Combined_B0_residue_mean_mlp_seed42/fold_4/model.pt": "614d5909f4776b943a487624dfdf428d6ab702d85a9898f7caa484aebb32f65d",
+    "runs/Combined_B0_residue_mean_mlp_seed42/fold_5/model.pt": "b2fb64b6f8f4d44b2371692c4bc10fdb48c342e7ef318eacd7cdcf942d8981fd",
+    "runs/Combined_B0_residue_mean_mlp_seed42/fold_1/scaler.joblib": "f817a0c2223e86974ba3e95fd0560b3d411cffbf3ca4c45bc26e5bcf4cf70de0",
+    "runs/Combined_B0_residue_mean_mlp_seed42/fold_2/scaler.joblib": "5faf93fb9982b1aa068fa13ec22826f99e43db4e74c0c6b161e71fa4ea9caf75",
+    "runs/Combined_B0_residue_mean_mlp_seed42/fold_3/scaler.joblib": "eee9b32df4c6a0a0d81967b3d0402f3a46c9831f6572ffb09952868a1fbb3d46",
+    "runs/Combined_B0_residue_mean_mlp_seed42/fold_4/scaler.joblib": "25044282bbf3c3a29b038d62ed00b60a2a666e996aef826a3c3f9b643c6e8228",
+    "runs/Combined_B0_residue_mean_mlp_seed42/fold_5/scaler.joblib": "629f4fe9fae77c0d55c05a358c2f508a4460af1ce29d06907e16d70aca6fe516"
+  },
+  "paper_reference": {
+    "Protein": {
+      "accuracy": 0.923,
+      "sensitivity": 0.897,
+      "specificity": 0.948,
+      "mcc": 0.846,
+      "auc": 0.982,
+      "paper_threshold": 0.55
+    },
+    "Peptide": {
+      "accuracy": 0.96,
+      "sensitivity": 0.949,
+      "specificity": 0.971,
+      "mcc": 0.921,
+      "auc": 0.994,
+      "paper_threshold": 0.45
+    },
+    "Combined": {
+      "accuracy": 0.927,
+      "sensitivity": 0.946,
+      "specificity": 0.909,
+      "mcc": 0.855,
+      "auc": 0.975,
+      "paper_threshold": 0.5
+    }
+  }
+}

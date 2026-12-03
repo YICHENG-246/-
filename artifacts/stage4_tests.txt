@@ -1,0 +1,28 @@
+test_all_folds_partition_train_and_are_reproducible (test_stage1.DataTests) ... ok
+test_bad_raw_labels_and_sequences_are_rejected (test_stage1.DataTests) ... ok
+test_default_training_load_does_not_open_test (test_stage1.DataTests) ... ok
+test_immutable_artifact_rejects_change (test_stage1.DataTests) ... ok
+test_lock_hashes_match (test_stage1.DataTests) ... ok
+test_reordered_rows_rejected_by_saved_folds (test_stage1.DataTests) ... ok
+test_tampered_snapshot_is_rejected (test_stage1.DataTests) ... ok
+test_exact_threshold_is_negative_and_auc_uses_scores (test_stage1.MetricTests) ... ok
+test_invalid_inputs_rejected (test_stage1.MetricTests) ... ok
+test_known_ranking_and_confusion (test_stage1.MetricTests) ... ok
+test_corrupt_cache_cannot_be_silently_reused (test_stage3.ResidueFeatureTests) ... ok
+test_coverage_at_boundaries_and_longest_sequence (test_stage3.ResidueFeatureTests) ... ok
+test_future_model_is_not_silently_an_mlp (test_stage3.ResidueFeatureTests) ... ok
+test_overlap_is_averaged_at_original_positions (test_stage3.ResidueFeatureTests) ... ok
+test_padding_has_a_mask_and_does_not_change_means (test_stage3.ResidueFeatureTests) ... ok
+test_training_metrics_reject_coerced_invalid_labels (test_stage3.ResidueFeatureTests) ... ok
+test_accumulation_matches_macro_batches_including_short_last_group (test_stage4.LocalModelTests) ... ok
+test_exact_checkpoint_reconstruction (test_stage4.LocalModelTests) ... ok
+test_local_registry_rejects_wrong_architecture (test_stage4.LocalModelTests) ... ok
+test_padding_and_batch_partner_do_not_change_output (test_stage4.LocalModelTests) ... ok
+test_padding_has_zero_gradient_and_all_local_branches_learn (test_stage4.LocalModelTests) ... ok
+test_properties_and_position_edges (test_stage4.LocalModelTests) ... ok
+test_single_residue_and_all_padding_rejection (test_stage4.LocalModelTests) ... ok
+
+----------------------------------------------------------------------
+Ran 23 tests in 2.044s
+
+OK

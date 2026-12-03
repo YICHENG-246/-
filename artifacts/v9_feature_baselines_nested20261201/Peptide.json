@@ -1,0 +1,28 @@
+{
+  "dataset": "Peptide",
+  "scope": "training-only fixed fivefold OOF",
+  "standard_deviation": "unbiased ddof=1",
+  "results": {
+    "Anchor_mean": {
+      "dimension": 640,
+      "fold_mean_auc": 0.9443611955420467,
+      "fold_sd_auc": 0.02018000143252836,
+      "pooled_oof_auc": 0.9429508516527064,
+      "fold_mean_mcc": 0.7771097715811959
+    },
+    "Anchor_plus_log_length": {
+      "dimension": 641,
+      "fold_mean_auc": 0.9443106817194963,
+      "fold_sd_auc": 0.020078676479177302,
+      "pooled_oof_auc": 0.9429041133748693,
+      "fold_mean_mcc": 0.7771097715811959
+    },
+    "Std_mean_plus_unbiased_std": {
+      "dimension": 1280,
+      "fold_mean_auc": 0.9498554783615575,
+      "fold_sd_auc": 0.011816584067844011,
+      "pooled_oof_auc": 0.9491995561895705,
+      "fold_mean_mcc": 0.797820782621746
+    }
+  }
+}

@@ -1,0 +1,28 @@
+2026-12-01T20:23:37+08:00 START 1/1 V9_LocalSimple Combined
+2026-12-01T20:23:52+08:00 V9_LocalSimple Combined: equivalent CUDA input cache=True
+2026-12-01T20:25:17+08:00 V9_LocalSimple Combined outer=1 inner=1 best_epoch=33 seconds=84.9
+2026-12-01T20:26:25+08:00 V9_LocalSimple Combined outer=1 inner=2 best_epoch=24 seconds=152.1
+2026-12-01T20:27:16+08:00 V9_LocalSimple Combined outer=1 inner=3 best_epoch=14 seconds=203.8
+2026-12-01T20:28:12+08:00 V9_LocalSimple Combined outer=1 inner=4 best_epoch=17 seconds=259.8
+2026-12-01T20:29:42+08:00 V9_LocalSimple Combined outer=1 inner=5 best_epoch=33 seconds=349.5
+2026-12-01T20:30:46+08:00 V9_LocalSimple Combined outer=2 inner=1 best_epoch=17 seconds=61.0
+2026-12-01T20:31:58+08:00 V9_LocalSimple Combined outer=2 inner=2 best_epoch=21 seconds=133.2
+2026-12-01T20:32:35+08:00 V9_LocalSimple Combined outer=2 inner=3 best_epoch=5 seconds=169.7
+2026-12-01T20:34:12+08:00 V9_LocalSimple Combined outer=2 inner=4 best_epoch=41 seconds=266.6
+2026-12-01T20:35:16+08:00 V9_LocalSimple Combined outer=2 inner=5 best_epoch=22 seconds=330.3
+2026-12-01T20:36:52+08:00 V9_LocalSimple Combined outer=3 inner=1 best_epoch=44 seconds=94.2
+2026-12-01T20:37:24+08:00 V9_LocalSimple Combined outer=3 inner=2 best_epoch=5 seconds=125.8
+2026-12-01T20:37:56+08:00 V9_LocalSimple Combined outer=3 inner=3 best_epoch=5 seconds=157.5
+2026-12-01T20:39:57+08:00 V9_LocalSimple Combined outer=3 inner=4 best_epoch=61 seconds=278.6
+2026-12-01T20:40:42+08:00 V9_LocalSimple Combined outer=3 inner=5 best_epoch=14 seconds=324.3
+2026-12-01T20:41:40+08:00 V9_LocalSimple Combined outer=4 inner=1 best_epoch=20 seconds=54.9
+2026-12-01T20:42:14+08:00 V9_LocalSimple Combined outer=4 inner=2 best_epoch=7 seconds=89.4
+2026-12-01T20:42:55+08:00 V9_LocalSimple Combined outer=4 inner=3 best_epoch=11 seconds=129.6
+2026-12-01T20:43:51+08:00 V9_LocalSimple Combined outer=4 inner=4 best_epoch=21 seconds=185.7
+2026-12-01T20:44:46+08:00 V9_LocalSimple Combined outer=4 inner=5 best_epoch=20 seconds=240.7
+2026-12-01T20:45:48+08:00 V9_LocalSimple Combined outer=5 inner=1 best_epoch=24 seconds=59.5
+2026-12-01T20:46:41+08:00 V9_LocalSimple Combined outer=5 inner=2 best_epoch=22 seconds=112.3
+2026-12-01T20:47:41+08:00 V9_LocalSimple Combined outer=5 inner=3 best_epoch=28 seconds=172.7
+2026-12-01T20:48:14+08:00 V9_LocalSimple Combined outer=5 inner=4 best_epoch=9 seconds=205.5
+2026-12-01T20:49:01+08:00 V9_LocalSimple Combined outer=5 inner=5 best_epoch=17 seconds=253.2
+2026-12-01T20:49:04+08:00 DONE v9_nestedcv_V9_LocalSimple_Combined_20261201v2 seconds=1527.7

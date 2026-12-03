@@ -1,0 +1,56 @@
+2026-12-01T20:23:29+08:00 START 1/2 V9_LocalSimple Protein
+2026-12-01T20:23:37+08:00 V9_LocalSimple Protein: equivalent CUDA input cache=True
+2026-12-01T20:24:05+08:00 V9_LocalSimple Protein outer=1 inner=1 best_epoch=14 seconds=27.3
+2026-12-01T20:24:20+08:00 V9_LocalSimple Protein outer=1 inner=2 best_epoch=4 seconds=42.7
+2026-12-01T20:24:43+08:00 V9_LocalSimple Protein outer=1 inner=3 best_epoch=13 seconds=65.4
+2026-12-01T20:25:01+08:00 V9_LocalSimple Protein outer=1 inner=4 best_epoch=7 seconds=83.2
+2026-12-01T20:25:37+08:00 V9_LocalSimple Protein outer=1 inner=5 best_epoch=30 seconds=119.7
+2026-12-01T20:25:56+08:00 V9_LocalSimple Protein outer=2 inner=1 best_epoch=6 seconds=17.5
+2026-12-01T20:26:13+08:00 V9_LocalSimple Protein outer=2 inner=2 best_epoch=5 seconds=33.9
+2026-12-01T20:26:35+08:00 V9_LocalSimple Protein outer=2 inner=3 best_epoch=11 seconds=55.9
+2026-12-01T20:27:13+08:00 V9_LocalSimple Protein outer=2 inner=4 best_epoch=30 seconds=93.8
+2026-12-01T20:27:48+08:00 V9_LocalSimple Protein outer=2 inner=5 best_epoch=28 seconds=128.8
+2026-12-01T20:28:07+08:00 V9_LocalSimple Protein outer=3 inner=1 best_epoch=5 seconds=17.5
+2026-12-01T20:28:41+08:00 V9_LocalSimple Protein outer=3 inner=2 best_epoch=25 seconds=52.1
+2026-12-01T20:29:11+08:00 V9_LocalSimple Protein outer=3 inner=3 best_epoch=18 seconds=81.8
+2026-12-01T20:29:31+08:00 V9_LocalSimple Protein outer=3 inner=4 best_epoch=7 seconds=102.1
+2026-12-01T20:30:04+08:00 V9_LocalSimple Protein outer=3 inner=5 best_epoch=21 seconds=135.0
+2026-12-01T20:30:33+08:00 V9_LocalSimple Protein outer=4 inner=1 best_epoch=16 seconds=27.9
+2026-12-01T20:30:54+08:00 V9_LocalSimple Protein outer=4 inner=2 best_epoch=7 seconds=48.0
+2026-12-01T20:31:26+08:00 V9_LocalSimple Protein outer=4 inner=3 best_epoch=20 seconds=80.3
+2026-12-01T20:32:04+08:00 V9_LocalSimple Protein outer=4 inner=4 best_epoch=27 seconds=118.9
+2026-12-01T20:32:29+08:00 V9_LocalSimple Protein outer=4 inner=5 best_epoch=13 seconds=143.4
+2026-12-01T20:33:04+08:00 V9_LocalSimple Protein outer=5 inner=1 best_epoch=26 seconds=33.5
+2026-12-01T20:33:26+08:00 V9_LocalSimple Protein outer=5 inner=2 best_epoch=11 seconds=55.2
+2026-12-01T20:33:45+08:00 V9_LocalSimple Protein outer=5 inner=3 best_epoch=8 seconds=74.4
+2026-12-01T20:34:23+08:00 V9_LocalSimple Protein outer=5 inner=4 best_epoch=31 seconds=112.2
+2026-12-01T20:34:57+08:00 V9_LocalSimple Protein outer=5 inner=5 best_epoch=27 seconds=146.9
+2026-12-01T20:35:00+08:00 DONE v9_nestedcv_V9_LocalSimple_Protein_20261201v2 seconds=690.7
+2026-12-01T20:35:00+08:00 START 2/2 V9_LocalSimple Peptide
+2026-12-01T20:35:06+08:00 V9_LocalSimple Peptide: equivalent CUDA input cache=True
+2026-12-01T20:35:29+08:00 V9_LocalSimple Peptide outer=1 inner=1 best_epoch=13 seconds=23.2
+2026-12-01T20:35:48+08:00 V9_LocalSimple Peptide outer=1 inner=2 best_epoch=9 seconds=42.8
+2026-12-01T20:36:23+08:00 V9_LocalSimple Peptide outer=1 inner=3 best_epoch=27 seconds=76.9
+2026-12-01T20:37:00+08:00 V9_LocalSimple Peptide outer=1 inner=4 best_epoch=31 seconds=114.4
+2026-12-01T20:37:16+08:00 V9_LocalSimple Peptide outer=1 inner=5 best_epoch=5 seconds=130.4
+2026-12-01T20:37:52+08:00 V9_LocalSimple Peptide outer=2 inner=1 best_epoch=28 seconds=34.8
+2026-12-01T20:38:08+08:00 V9_LocalSimple Peptide outer=2 inner=2 best_epoch=5 seconds=51.0
+2026-12-01T20:38:33+08:00 V9_LocalSimple Peptide outer=2 inner=3 best_epoch=16 seconds=76.0
+2026-12-01T20:39:09+08:00 V9_LocalSimple Peptide outer=2 inner=4 best_epoch=29 seconds=111.6
+2026-12-01T20:39:33+08:00 V9_LocalSimple Peptide outer=2 inner=5 best_epoch=14 seconds=135.6
+2026-12-01T20:40:21+08:00 V9_LocalSimple Peptide outer=3 inner=1 best_epoch=42 seconds=46.5
+2026-12-01T20:40:55+08:00 V9_LocalSimple Peptide outer=3 inner=2 best_epoch=28 seconds=80.7
+2026-12-01T20:41:09+08:00 V9_LocalSimple Peptide outer=3 inner=3 best_epoch=2 seconds=94.5
+2026-12-01T20:41:32+08:00 V9_LocalSimple Peptide outer=3 inner=4 best_epoch=14 seconds=117.9
+2026-12-01T20:41:50+08:00 V9_LocalSimple Peptide outer=3 inner=5 best_epoch=7 seconds=135.7
+2026-12-01T20:42:25+08:00 V9_LocalSimple Peptide outer=4 inner=1 best_epoch=27 seconds=33.7
+2026-12-01T20:42:47+08:00 V9_LocalSimple Peptide outer=4 inner=2 best_epoch=13 seconds=55.8
+2026-12-01T20:43:02+08:00 V9_LocalSimple Peptide outer=4 inner=3 best_epoch=3 seconds=70.2
+2026-12-01T20:43:37+08:00 V9_LocalSimple Peptide outer=4 inner=4 best_epoch=29 seconds=105.5
+2026-12-01T20:44:07+08:00 V9_LocalSimple Peptide outer=4 inner=5 best_epoch=23 seconds=135.8
+2026-12-01T20:44:33+08:00 V9_LocalSimple Peptide outer=5 inner=1 best_epoch=15 seconds=24.2
+2026-12-01T20:45:05+08:00 V9_LocalSimple Peptide outer=5 inner=2 best_epoch=25 seconds=56.6
+2026-12-01T20:45:38+08:00 V9_LocalSimple Peptide outer=5 inner=3 best_epoch=27 seconds=89.7
+2026-12-01T20:45:52+08:00 V9_LocalSimple Peptide outer=5 inner=4 best_epoch=3 seconds=103.3
+2026-12-01T20:46:46+08:00 V9_LocalSimple Peptide outer=5 inner=5 best_epoch=58 seconds=157.2
+2026-12-01T20:46:48+08:00 DONE v9_nestedcv_V9_LocalSimple_Peptide_20261201v2 seconds=708.0

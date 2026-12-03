@@ -1,0 +1,69 @@
+{
+  "created_at": "2026-11-12T23:30:15+08:00",
+  "status": "passed",
+  "evaluation": "exploratory_single_fold_not_full_CV",
+  "dataset": "Combined",
+  "fold": 1,
+  "plan_sha256": "8aa56b4d4ec0606d66d67468b8ca718e61063e8808fab5ebd4aec28a6412bf56",
+  "comparisons": [
+    {
+      "model_id": "V4_full",
+      "dataset": "Combined",
+      "fold": 1,
+      "best_epoch": 5,
+      "accuracy": 0.8582230623818525,
+      "sensitivity": 0.8528301886792453,
+      "specificity": 0.8636363636363636,
+      "mcc": 0.7164972775574832,
+      "auc": 0.9204831332189825
+    },
+    {
+      "model_id": "V3_physchem",
+      "dataset": "Combined",
+      "fold": 1,
+      "best_epoch": 33,
+      "accuracy": 0.8374291115311909,
+      "sensitivity": 0.8716981132075472,
+      "specificity": 0.803030303030303,
+      "mcc": 0.6763836951343747,
+      "auc": 0.9182747284162378
+    },
+    {
+      "model_id": "V2_hierarchical",
+      "dataset": "Combined",
+      "fold": 1,
+      "best_epoch": 11,
+      "accuracy": 0.8544423440453687,
+      "sensitivity": 0.8754716981132076,
+      "specificity": 0.8333333333333334,
+      "mcc": 0.7094746631796799,
+      "auc": 0.9322898799313896
+    }
+  ],
+  "verification": {
+    "V3_physchem": {
+      "created_at": "2026-11-12T23:30:07+08:00",
+      "status": "PASSED",
+      "dataset": "Combined",
+      "model_id": "V3_physchem",
+      "evaluation": "single_fold_development",
+      "rows_verified": 529,
+      "maximum_probability_difference": 1.1102230246251565e-16,
+      "descriptor_scaler_training_only": true,
+      "independent_test_evaluated": false
+    },
+    "V2_hierarchical": {
+      "created_at": "2026-11-12T23:30:15+08:00",
+      "status": "PASSED",
+      "dataset": "Combined",
+      "model_id": "V2_hierarchical",
+      "evaluation": "single_fold_development",
+      "rows_verified": 529,
+      "maximum_probability_difference": 1.1102230246251565e-16,
+      "descriptor_scaler_training_only": true,
+      "independent_test_evaluated": false
+    }
+  },
+  "independent_test_evaluated": false,
+  "limitation": "One fold and one seed; no stable causal or generalization claim"
+}

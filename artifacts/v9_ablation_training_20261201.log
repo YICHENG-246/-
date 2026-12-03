@@ -1,0 +1,4 @@
+2026-12-01T17:44:27+08:00 START 1/32 V9_Local Protein fold=1
+2026-12-01T17:44:33+08:00 V9_Local Protein: equivalent CUDA input cache=True
+2026-12-01T17:44:54+08:00 V9_Local Protein outer=1 inner=1 best_epoch=3 seconds=21.0
+2026-12-01T17:45:13+08:00 V9_Local Protein outer=1 inner=2 best_epoch=5 seconds=40.0

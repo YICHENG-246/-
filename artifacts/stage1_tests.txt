@@ -1,0 +1,15 @@
+test_all_folds_partition_train_and_are_reproducible (test_stage1.DataTests) ... ok
+test_bad_raw_labels_and_sequences_are_rejected (test_stage1.DataTests) ... ok
+test_default_training_load_does_not_open_test (test_stage1.DataTests) ... ok
+test_immutable_artifact_rejects_change (test_stage1.DataTests) ... ok
+test_lock_hashes_match (test_stage1.DataTests) ... ok
+test_reordered_rows_rejected_by_saved_folds (test_stage1.DataTests) ... ok
+test_tampered_snapshot_is_rejected (test_stage1.DataTests) ... ok
+test_exact_threshold_is_negative_and_auc_uses_scores (test_stage1.MetricTests) ... ok
+test_invalid_inputs_rejected (test_stage1.MetricTests) ... ok
+test_known_ranking_and_confusion (test_stage1.MetricTests) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 0.461s
+
+OK

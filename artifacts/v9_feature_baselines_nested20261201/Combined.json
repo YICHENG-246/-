@@ -1,0 +1,28 @@
+{
+  "dataset": "Combined",
+  "scope": "training-only fixed fivefold OOF",
+  "standard_deviation": "unbiased ddof=1",
+  "results": {
+    "Anchor_mean": {
+      "dimension": 640,
+      "fold_mean_auc": 0.9288257467470589,
+      "fold_sd_auc": 0.004324818301523833,
+      "pooled_oof_auc": 0.928280047321231,
+      "fold_mean_mcc": 0.7181540498737234
+    },
+    "Anchor_plus_log_length": {
+      "dimension": 641,
+      "fold_mean_auc": 0.9288605718419184,
+      "fold_sd_auc": 0.0041680812632901324,
+      "pooled_oof_auc": 0.9283023794608447,
+      "fold_mean_mcc": 0.720463748662181
+    },
+    "Std_mean_plus_unbiased_std": {
+      "dimension": 1280,
+      "fold_mean_auc": 0.9269335832596983,
+      "fold_sd_auc": 0.0045619986380146214,
+      "pooled_oof_auc": 0.9267282499275635,
+      "fold_mean_mcc": 0.721067099752027
+    }
+  }
+}

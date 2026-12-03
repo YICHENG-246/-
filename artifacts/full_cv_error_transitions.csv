@@ -1,0 +1,4 @@
+dataset,both_correct,both_wrong,only_full_correct,only_baseline_correct
+Protein,967,114,57,102
+Peptide,1182,95,63,63
+Combined,2132,220,112,179

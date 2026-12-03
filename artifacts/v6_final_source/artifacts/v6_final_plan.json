@@ -1,0 +1,118 @@
+{
+  "plan_version": 1,
+  "model_id": "V6_routed",
+  "datasets": [
+    "Protein",
+    "Peptide",
+    "Combined"
+  ],
+  "authorization": "User requested completing V6, training, evaluation on the original held-out tests and comparison to Table 1.",
+  "architecture_and_training_config": {
+    "model_id": "V6_routed",
+    "architecture": "RoutedHierarchicalNeuroNet",
+    "model_params": {
+      "input_dim": 640,
+      "hidden_dim": 192,
+      "aa_embedding_dim": 16,
+      "attribute_dim": 8,
+      "num_blocks": 2,
+      "kernel_sizes": [
+        3,
+        7,
+        15
+      ],
+      "segment_size": 128,
+      "attention_dim": 64,
+      "transformer_layers": 1,
+      "transformer_heads": 4,
+      "transformer_ff_dim": 384,
+      "descriptor_dim": 432,
+      "descriptor_hidden_dim": 64,
+      "head_dims": [
+        128,
+        64
+      ],
+      "dropout": 0.3,
+      "biochemical_indices": [
+        421,
+        422,
+        423,
+        424,
+        425,
+        426,
+        427,
+        428,
+        429,
+        430,
+        431
+      ],
+      "router_hidden_dim": 8,
+      "initial_deep_weight": 0.1,
+      "use_physchem": true,
+      "use_type_heads": false,
+      "use_mean_skip": true
+    },
+    "training": {
+      "seed": 42,
+      "n_splits": 5,
+      "optimizer": "AdamW",
+      "learning_rate": 0.001,
+      "weight_decay": 0.0001,
+      "effective_batch_size": 64,
+      "micro_batch_size": 16,
+      "max_epochs": 100,
+      "loss": "BCEWithLogitsLoss",
+      "threshold": 0.5,
+      "precision": "float32",
+      "early_stopping": {
+        "monitor": "validation_auc",
+        "mode": "max",
+        "patience": 15,
+        "min_delta": 1e-06
+      }
+    },
+    "development": {
+      "fold": 1,
+      "max_epochs": 3
+    },
+    "default_mode": "single_fold_development",
+    "fivefold_requires_explicit_flag": true,
+    "independent_test_enabled": false,
+    "research_note": "Unvalidated structural hypothesis. Training settings match V4; feature routing does not preserve the B0 classifier or guarantee performance."
+  },
+  "cv": "One fixed five-fold run per dataset; maximum 100 epochs; existing validation-AUC early stopping.",
+  "final_refit": "Fresh initialization, seed 42, all training rows; epochs = integer median of the five CV best epochs; scaler fitted only on all training rows.",
+  "test": "After all configurations and refit epochs are locked, extract frozen test embeddings with the identical training feature definition. One predefined model per dataset; no test selection.",
+  "threshold": 0.5,
+  "threshold_rule": "probability > 0.5",
+  "additional_seed_search": false,
+  "test_threshold_search": false,
+  "test_driven_revisions": false,
+  "comparison_reference": "BiToxNet paper Table 1 values in configs/baseline.json",
+  "note": "This explicit final-evaluation authorization supersedes the earlier engineering-stage train-only scope; original locked files are retained.",
+  "source_hashes": {
+    "src/__init__.py": "a0d2ba62b8f61dfcf2cba89fec2410a4cc3478233aaf2f3b125618c6be33076c",
+    "src/compact_model.py": "c8066668a74ee0b3135007b2fc4f8483182391cc10f619d23a76c20590abcaf9",
+    "src/data.py": "5d87cb299f1c8b0454b458d8fafa8a40c4bad1f4d7c6569094345470f2f5a0db",
+    "src/descriptors.py": "587a8852d5a2e6a6b9e9a59f8889306f4a24a709e9288d1271a1d7847f4aa212",
+    "src/engine.py": "faac86fe934a78aa2456556fc24ff16cce6f6bbaeb9a2dee7dbdf1ce1e30d318",
+    "src/features.py": "6cfac98491c7cd1f5720122d8f350689cc576a419585f41a20be27ed54e928f1",
+    "src/full_engine.py": "d9c5224c02f7a57af71637eab8ca3d31ac4e2905ae5595fe05decdfbc4a61c0d",
+    "src/full_model.py": "b8e99a36026275cb6ada219fd4b4ae8b05ccb695d7010b90955490912b86b264",
+    "src/hierarchical_layers.py": "92e0bb6ccdb6909c7b3ce41e1a0ec8c1be76e428356d3b631f310ff3a6dc0636",
+    "src/layers.py": "d0e29bba43b9350665951c51e8447fc6129cc9277ac3563f06a31749cbe7ba0f",
+    "src/local_data.py": "a7ed12924827087ba46721030a453dd0c9d97c44b82db59e7bf489405355bc35",
+    "src/local_engine.py": "7b263227b07dc3df24782b6f829ba796eae84e0419300c58a530ca0d7391da20",
+    "src/metrics.py": "095776e0040a722a675340526a210cd2d9c0a460e9a79c5a9ee5e3d51779a11a",
+    "src/models.py": "32a18e99847e394b4997b3d8b3703780eade1179445101129492a2de50a9df9b",
+    "src/routed_model.py": "1144a8761aa36ddb5918f75df50e090f08e65b1ed6ce6e13e5f452074cf34a48",
+    "src/utils.py": "50631cb94429e2dff9af39d87d270a3fbc282c58828406304df585a6f2b671a3",
+    "scripts/train.py": "e2354733fd81db9352db75b096c393fba5a6cdf2c3e8f37f288c7af9f54857ca",
+    "configs/full_model.json": "9d3afa4f192cc8b619dc507721147ed950011bca79af1a70e41a9e522f9f7458",
+    "configs/routed_model.json": "82c514147c754d8356a6dc82d01ed4157ed64f1bf722bd48c7f3f2f3d3c90be9",
+    "configs/descriptors.json": "6d12dbc7d09b8fa58b9b0eab54965994d300531f7feca0394a9a82c720353409",
+    "configs/residue_properties.json": "4d91e93a888469b9698781161c8125b9085dbbe56b1813cae1c6711874d28e1f",
+    "configs/embedding.json": "4b64d1c641ab6f2e4ea51c89730a51cc6dfe2170bb5f3b1c334466770ddae1a9",
+    "artifacts/protocol_lock.json": "33c1277db9d9f56c0231f19eefaced36bd61c03a4e4c8cac115b14489443cf04"
+  }
+}

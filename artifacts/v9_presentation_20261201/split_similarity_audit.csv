@@ -1,0 +1,10 @@
+﻿dataset,threshold,matches,test_n,fraction
+Protein,at_least_90pct,0,310,0.0
+Protein,at_least_80pct,0,310,0.0
+Protein,at_least_40pct,3,310,0.00967741935483871
+Peptide,at_least_90pct,42,351,0.11965811965811966
+Peptide,at_least_80pct,69,351,0.19658119658119658
+Peptide,at_least_40pct,168,351,0.47863247863247865
+Combined,at_least_90pct,42,661,0.06354009077155824
+Combined,at_least_80pct,69,661,0.1043872919818457
+Combined,at_least_40pct,171,661,0.2586989409984871

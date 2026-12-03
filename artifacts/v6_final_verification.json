@@ -1,0 +1,224 @@
+{
+  "created_at": "2026-11-17T23:12:04+08:00",
+  "status": "PASSED",
+  "model_id": "V6_routed",
+  "cv_folds_verified": 15,
+  "full_training_models": 3,
+  "independent_test_models_verified": 3,
+  "model_selection_using_test": false,
+  "threshold_selection_using_test": false,
+  "improved_metrics_against_paper": {
+    "Protein": {
+      "accuracy": false,
+      "sensitivity": false,
+      "specificity": false,
+      "mcc": false,
+      "auc": false
+    },
+    "Peptide": {
+      "accuracy": false,
+      "sensitivity": false,
+      "specificity": false,
+      "mcc": false,
+      "auc": false
+    },
+    "Combined": {
+      "accuracy": false,
+      "sensitivity": false,
+      "specificity": false,
+      "mcc": false,
+      "auc": false
+    }
+  },
+  "all_five_metrics_improved_on_all_datasets": false,
+  "maximum_probability_replay_difference": 1.1102230246251565e-16,
+  "test_lock_sha256": "43f93b79fd5ed2ea67ab559de0f3b2735c05a14e6aab951c4efaffd94a050ea3",
+  "report_sha256": "ea5c13dcbe6b9c0a769c9f3a63a7cc92bdc3ebcc2fba91d7ecd11f14ffc529c1",
+  "weights_lock_sha256": "40575919ad95b00120b236663ebe657bac8a037dabfc4b01a37004cc00cafbac",
+  "snapshot_hashes": {
+    "src/__init__.py": "a0d2ba62b8f61dfcf2cba89fec2410a4cc3478233aaf2f3b125618c6be33076c",
+    "src/compact_model.py": "c8066668a74ee0b3135007b2fc4f8483182391cc10f619d23a76c20590abcaf9",
+    "src/data.py": "5d87cb299f1c8b0454b458d8fafa8a40c4bad1f4d7c6569094345470f2f5a0db",
+    "src/descriptors.py": "587a8852d5a2e6a6b9e9a59f8889306f4a24a709e9288d1271a1d7847f4aa212",
+    "src/engine.py": "faac86fe934a78aa2456556fc24ff16cce6f6bbaeb9a2dee7dbdf1ce1e30d318",
+    "src/features.py": "6cfac98491c7cd1f5720122d8f350689cc576a419585f41a20be27ed54e928f1",
+    "src/full_engine.py": "d9c5224c02f7a57af71637eab8ca3d31ac4e2905ae5595fe05decdfbc4a61c0d",
+    "src/full_model.py": "b8e99a36026275cb6ada219fd4b4ae8b05ccb695d7010b90955490912b86b264",
+    "src/hierarchical_layers.py": "92e0bb6ccdb6909c7b3ce41e1a0ec8c1be76e428356d3b631f310ff3a6dc0636",
+    "src/layers.py": "d0e29bba43b9350665951c51e8447fc6129cc9277ac3563f06a31749cbe7ba0f",
+    "src/local_data.py": "a7ed12924827087ba46721030a453dd0c9d97c44b82db59e7bf489405355bc35",
+    "src/local_engine.py": "7b263227b07dc3df24782b6f829ba796eae84e0419300c58a530ca0d7391da20",
+    "src/metrics.py": "095776e0040a722a675340526a210cd2d9c0a460e9a79c5a9ee5e3d51779a11a",
+    "src/models.py": "32a18e99847e394b4997b3d8b3703780eade1179445101129492a2de50a9df9b",
+    "src/routed_model.py": "1144a8761aa36ddb5918f75df50e090f08e65b1ed6ce6e13e5f452074cf34a48",
+    "src/utils.py": "50631cb94429e2dff9af39d87d270a3fbc282c58828406304df585a6f2b671a3",
+    "scripts/train.py": "e2354733fd81db9352db75b096c393fba5a6cdf2c3e8f37f288c7af9f54857ca",
+    "configs/full_model.json": "9d3afa4f192cc8b619dc507721147ed950011bca79af1a70e41a9e522f9f7458",
+    "configs/routed_model.json": "82c514147c754d8356a6dc82d01ed4157ed64f1bf722bd48c7f3f2f3d3c90be9",
+    "configs/descriptors.json": "6d12dbc7d09b8fa58b9b0eab54965994d300531f7feca0394a9a82c720353409",
+    "configs/residue_properties.json": "4d91e93a888469b9698781161c8125b9085dbbe56b1813cae1c6711874d28e1f",
+    "configs/embedding.json": "4b64d1c641ab6f2e4ea51c89730a51cc6dfe2170bb5f3b1c334466770ddae1a9",
+    "artifacts/protocol_lock.json": "33c1277db9d9f56c0231f19eefaced36bd61c03a4e4c8cac115b14489443cf04",
+    "artifacts/v6_final_plan.json": "4047ef8af61fd91b78efbafd7852dd6fdd5e5c655613e87bfa7bf37771923f40",
+    "scripts/v6_final_evaluation.py": "d9776329fd1af6ccbb1f357c23060f50e3430391e461a9a771ee7903253cfee1",
+    "configs/baseline.json": "478a578f74bbf04f15fa52bcc321cb00d6701d933ac04dd46a3642caab63770d",
+    "tests/test_v6_final_protocol.py": "ac9b41b1872e3517b6162b177f838bd5e5b5ef56a683060b2de9c39878231e31",
+    "artifacts/v6_final_implementation_checks.json": "70d3be4bbe27c430c0436ae59c8bb2ffcde51fb109fc73d6a40700a0c703a7a2",
+    "artifacts/v6_test_lock.json": "43f93b79fd5ed2ea67ab559de0f3b2735c05a14e6aab951c4efaffd94a050ea3"
+  },
+  "test_results": {
+    "Protein": {
+      "created_at": "2026-11-17T23:11:54+08:00",
+      "dataset": "Protein",
+      "model_id": "V6_routed",
+      "evaluation": "original_independent_test",
+      "epochs": 10,
+      "seed": 42,
+      "test_lock_sha256": "43f93b79fd5ed2ea67ab559de0f3b2735c05a14e6aab951c4efaffd94a050ea3",
+      "metrics": {
+        "accuracy": 0.8838709677419355,
+        "sensitivity": 0.8903225806451613,
+        "specificity": 0.8774193548387097,
+        "mcc": 0.7678058553853624,
+        "auc": 0.9411030176899063,
+        "threshold": 0.5,
+        "tn": 136,
+        "fp": 19,
+        "fn": 17,
+        "tp": 138,
+        "n_samples": 310,
+        "n_pos": 155,
+        "n_neg": 155
+      },
+      "paper_reference": {
+        "accuracy": 0.923,
+        "sensitivity": 0.897,
+        "specificity": 0.948,
+        "mcc": 0.846,
+        "auc": 0.982,
+        "paper_threshold": 0.55
+      },
+      "difference_v6_minus_paper": {
+        "accuracy": -0.03912903225806452,
+        "sensitivity": -0.006677419354838676,
+        "specificity": -0.07058064516129026,
+        "mcc": -0.07819414461463758,
+        "auc": -0.040896982310093644
+      },
+      "deep_gate_alpha": {
+        "mean": 0.08510576515428477,
+        "std": 0.00021562721642111822,
+        "min": 0.0846217945218086,
+        "max": 0.0854359418153762
+      },
+      "test_csv_sha256": "7dfce3b23838b81de634828bff1e383334daa2d58d707fb68bd7087b86446c47",
+      "test_prediction_sha256": "ba2f026008afd43c8cda7612c3817de3f292be65e33b1c849069bbba2b9af4c3",
+      "model_sha256": "75b950de0522f54f5cb9adcd4320a57b94971e62859fd2049eb8c2579b26e8d1",
+      "maximum_replay_probability_difference": 1.1102230246251565e-16,
+      "preprocessing_training_only_verified": true,
+      "test_used_for_selection": false
+    },
+    "Peptide": {
+      "created_at": "2026-11-17T23:11:55+08:00",
+      "dataset": "Peptide",
+      "model_id": "V6_routed",
+      "evaluation": "original_independent_test",
+      "epochs": 20,
+      "seed": 42,
+      "test_lock_sha256": "43f93b79fd5ed2ea67ab559de0f3b2735c05a14e6aab951c4efaffd94a050ea3",
+      "metrics": {
+        "accuracy": 0.8746438746438746,
+        "sensitivity": 0.8579545454545454,
+        "specificity": 0.8914285714285715,
+        "mcc": 0.7497483430197617,
+        "auc": 0.9532792207792208,
+        "threshold": 0.5,
+        "tn": 156,
+        "fp": 19,
+        "fn": 25,
+        "tp": 151,
+        "n_samples": 351,
+        "n_pos": 176,
+        "n_neg": 175
+      },
+      "paper_reference": {
+        "accuracy": 0.96,
+        "sensitivity": 0.949,
+        "specificity": 0.971,
+        "mcc": 0.921,
+        "auc": 0.994,
+        "paper_threshold": 0.45
+      },
+      "difference_v6_minus_paper": {
+        "accuracy": -0.08535612535612536,
+        "sensitivity": -0.09104545454545454,
+        "specificity": -0.07957142857142852,
+        "mcc": -0.17125165698023836,
+        "auc": -0.04072077922077921
+      },
+      "deep_gate_alpha": {
+        "mean": 0.08973810348415642,
+        "std": 5.208064388395499e-05,
+        "min": 0.0896754041314125,
+        "max": 0.0899306088685989
+      },
+      "test_csv_sha256": "8c3fe45180d469ed2fe07d2978169b64b8f3fccfd4d7e7d43d15ab6f4b6078ab",
+      "test_prediction_sha256": "177cb711c21673ab304e09c1514ac990082f59dec915277e084a06efa739aa0e",
+      "model_sha256": "96de80e108eaa323700e169a5a43658686945c09724144e1bdc72ff7183fafa4",
+      "maximum_replay_probability_difference": 1.1102230246251565e-16,
+      "preprocessing_training_only_verified": true,
+      "test_used_for_selection": false
+    },
+    "Combined": {
+      "created_at": "2026-11-17T23:11:59+08:00",
+      "dataset": "Combined",
+      "model_id": "V6_routed",
+      "evaluation": "original_independent_test",
+      "epochs": 9,
+      "seed": 42,
+      "test_lock_sha256": "43f93b79fd5ed2ea67ab559de0f3b2735c05a14e6aab951c4efaffd94a050ea3",
+      "metrics": {
+        "accuracy": 0.8608169440242057,
+        "sensitivity": 0.9335347432024169,
+        "specificity": 0.7878787878787878,
+        "mcc": 0.7293081914771314,
+        "auc": 0.9455277854069395,
+        "threshold": 0.5,
+        "tn": 260,
+        "fp": 70,
+        "fn": 22,
+        "tp": 309,
+        "n_samples": 661,
+        "n_pos": 331,
+        "n_neg": 330
+      },
+      "paper_reference": {
+        "accuracy": 0.927,
+        "sensitivity": 0.946,
+        "specificity": 0.909,
+        "mcc": 0.855,
+        "auc": 0.975,
+        "paper_threshold": 0.5
+      },
+      "difference_v6_minus_paper": {
+        "accuracy": -0.06618305597579432,
+        "sensitivity": -0.012465256797583035,
+        "specificity": -0.12112121212121219,
+        "mcc": -0.12569180852286854,
+        "auc": -0.029472214593060486
+      },
+      "deep_gate_alpha": {
+        "mean": 0.0718173649889077,
+        "std": 0.0037835666208995674,
+        "min": 0.0679170191287994,
+        "max": 0.0767485499382019
+      },
+      "test_csv_sha256": "c5fad95e64a672d59cd7100b6c88090ebbf102507c484ee837925ff45f248d97",
+      "test_prediction_sha256": "bf3c16e675bb267dda9867f4a219fafd8adc75d61a61951e4a3d5ea2d7a138e5",
+      "model_sha256": "96d31d5dac9f12c98d0ada0aac72facd9973ed0a6cc87d0642fd3c09785cd726",
+      "maximum_replay_probability_difference": 1.1102230246251565e-16,
+      "preprocessing_training_only_verified": true,
+      "test_used_for_selection": false
+    }
+  }
+}

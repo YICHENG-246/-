@@ -1,0 +1,173 @@
+[
+  {
+    "dataset": "Protein",
+    "model_id": "V7_Desc10",
+    "mode": "preflight_no_training",
+    "created_at": "2026-11-19T12:50:13+08:00",
+    "rows": 1240,
+    "raw_descriptor_dim": 2268,
+    "model_descriptor_dim": 256,
+    "trainable_parameters": 180947,
+    "partitions": [
+      {
+        "fold": 1,
+        "fitting": 694,
+        "stopping": 149,
+        "calibration": 149,
+        "validation": 248
+      },
+      {
+        "fold": 2,
+        "fitting": 694,
+        "stopping": 149,
+        "calibration": 149,
+        "validation": 248
+      },
+      {
+        "fold": 3,
+        "fitting": 694,
+        "stopping": 149,
+        "calibration": 149,
+        "validation": 248
+      },
+      {
+        "fold": 4,
+        "fitting": 694,
+        "stopping": 149,
+        "calibration": 149,
+        "validation": 248
+      },
+      {
+        "fold": 5,
+        "fitting": 694,
+        "stopping": 149,
+        "calibration": 149,
+        "validation": 248
+      }
+    ],
+    "descriptor_provenance": {
+      "path": "D:\\2026研一大作业\\高级人工智能大作业\\BiToxNet\\Derived\\Protein\\trad_train.csv",
+      "sha256": "17de656a80037d02551748810a7a28b7080d83c22cbea6f7dc850bce2b1c16d8",
+      "metadata_sha256": "a46156eea6141eaaac45665d80d2ec8aa0c728b94b296f44ad17ad15dfc83d07",
+      "definition": "existing reproduction; PHYC approximated; Protein positions binned to 50"
+    },
+    "independent_test_loaded": false,
+    "optimizer_steps": 0,
+    "scaler_fitted": false,
+    "feature_selector_fitted": false
+  },
+  {
+    "dataset": "Peptide",
+    "model_id": "V7_Desc10",
+    "mode": "preflight_no_training",
+    "created_at": "2026-11-19T12:50:14+08:00",
+    "rows": 1403,
+    "raw_descriptor_dim": 2268,
+    "model_descriptor_dim": 256,
+    "trainable_parameters": 180947,
+    "partitions": [
+      {
+        "fold": 1,
+        "fitting": 784,
+        "stopping": 169,
+        "calibration": 169,
+        "validation": 281
+      },
+      {
+        "fold": 2,
+        "fitting": 784,
+        "stopping": 169,
+        "calibration": 169,
+        "validation": 281
+      },
+      {
+        "fold": 3,
+        "fitting": 784,
+        "stopping": 169,
+        "calibration": 169,
+        "validation": 281
+      },
+      {
+        "fold": 4,
+        "fitting": 785,
+        "stopping": 169,
+        "calibration": 169,
+        "validation": 280
+      },
+      {
+        "fold": 5,
+        "fitting": 785,
+        "stopping": 169,
+        "calibration": 169,
+        "validation": 280
+      }
+    ],
+    "descriptor_provenance": {
+      "path": "D:\\2026研一大作业\\高级人工智能大作业\\BiToxNet\\Derived\\Peptide\\trad_train.csv",
+      "sha256": "e9751cf7eace03f417098b8c0176801535b5be727db4fc1a9d7160f2483b5e31",
+      "metadata_sha256": "428e4ebb3804c83c418ff5727ea1710223a37a26c50ae4f07bbe214efd00ab27",
+      "definition": "existing reproduction; PHYC approximated; Protein positions binned to 50"
+    },
+    "independent_test_loaded": false,
+    "optimizer_steps": 0,
+    "scaler_fitted": false,
+    "feature_selector_fitted": false
+  },
+  {
+    "dataset": "Combined",
+    "model_id": "V7_Desc10",
+    "mode": "preflight_no_training",
+    "created_at": "2026-11-19T12:50:15+08:00",
+    "rows": 2643,
+    "raw_descriptor_dim": 2268,
+    "model_descriptor_dim": 256,
+    "trainable_parameters": 180947,
+    "partitions": [
+      {
+        "fold": 1,
+        "fitting": 1479,
+        "stopping": 317,
+        "calibration": 318,
+        "validation": 529
+      },
+      {
+        "fold": 2,
+        "fitting": 1479,
+        "stopping": 317,
+        "calibration": 318,
+        "validation": 529
+      },
+      {
+        "fold": 3,
+        "fitting": 1479,
+        "stopping": 317,
+        "calibration": 318,
+        "validation": 529
+      },
+      {
+        "fold": 4,
+        "fitting": 1479,
+        "stopping": 318,
+        "calibration": 318,
+        "validation": 528
+      },
+      {
+        "fold": 5,
+        "fitting": 1479,
+        "stopping": 318,
+        "calibration": 318,
+        "validation": 528
+      }
+    ],
+    "descriptor_provenance": {
+      "path": "D:\\2026研一大作业\\高级人工智能大作业\\BiToxNet\\Derived\\Combined\\trad_train.csv",
+      "sha256": "c3d61f0a054a068d1511a848d822013b763ff7aad74fdc308f9b332a45e5d208",
+      "metadata_sha256": "6f3f6ed383bfe24af44b5c22527d322ce6d5a09c997142f7d97c174c2da3a2ad",
+      "definition": "existing reproduction; PHYC approximated; Protein positions binned to 50"
+    },
+    "independent_test_loaded": false,
+    "optimizer_steps": 0,
+    "scaler_fitted": false,
+    "feature_selector_fitted": false
+  }
+]

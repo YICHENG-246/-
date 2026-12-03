@@ -1,0 +1,207 @@
+{
+  "created": "2026-12-01T21:11:17+08:00",
+  "independent_test_loaded": false,
+  "summary": [
+    {
+      "dataset": "Protein",
+      "variant": "V9_Anchor",
+      "role": "baseline_locked",
+      "run_dir": "D:\\2026研一大作业\\高级人工智能大作业\\NeuroHiera\\runs\\v9_nestedcv_V9_Anchor_Protein_20261201_retry1",
+      "oof_accuracy": 0.8620967741935484,
+      "oof_sensitivity": 0.8516129032258064,
+      "oof_specificity": 0.8725806451612903,
+      "oof_mcc": 0.7243527953697539,
+      "oof_auc": 0.9283740894901146,
+      "trainable_parameters": 90625
+    },
+    {
+      "dataset": "Protein",
+      "variant": "V9_LocalSimple",
+      "role": "candidate",
+      "run_dir": "D:\\2026研一大作业\\高级人工智能大作业\\NeuroHiera\\runs\\v9_nestedcv_V9_LocalSimple_Protein_20261201v2",
+      "oof_accuracy": 0.864516129032258,
+      "oof_sensitivity": 0.853225806451613,
+      "oof_specificity": 0.8758064516129033,
+      "oof_mcc": 0.7292181906725946,
+      "oof_auc": 0.931649323621228,
+      "trainable_parameters": 140419
+    },
+    {
+      "dataset": "Protein",
+      "variant": "V9_GatedLocal",
+      "role": "candidate",
+      "run_dir": "D:\\2026研一大作业\\高级人工智能大作业\\NeuroHiera\\runs\\v9_nestedcv_V9_GatedLocal_Protein_20261201v2",
+      "oof_accuracy": 0.8564516129032258,
+      "oof_sensitivity": 0.8467741935483871,
+      "oof_specificity": 0.8661290322580645,
+      "oof_mcc": 0.7130367935952905,
+      "oof_auc": 0.9281867845993756,
+      "trainable_parameters": 142564
+    },
+    {
+      "dataset": "Peptide",
+      "variant": "V9_Std",
+      "role": "baseline_locked",
+      "run_dir": "D:\\2026研一大作业\\高级人工智能大作业\\NeuroHiera\\runs\\v9_nestedcv_V9_Std_Peptide_20261201",
+      "oof_accuracy": 0.8987883107626514,
+      "oof_sensitivity": 0.9044222539229672,
+      "oof_specificity": 0.8931623931623932,
+      "oof_mcc": 0.7976300325467602,
+      "oof_auc": 0.956098532418076,
+      "trainable_parameters": 164353
+    },
+    {
+      "dataset": "Peptide",
+      "variant": "V9_LocalSimple",
+      "role": "candidate",
+      "run_dir": "D:\\2026研一大作业\\高级人工智能大作业\\NeuroHiera\\runs\\v9_nestedcv_V9_LocalSimple_Peptide_20261201v2",
+      "oof_accuracy": 0.9002138275124733,
+      "oof_sensitivity": 0.9115549215406562,
+      "oof_specificity": 0.8888888888888888,
+      "oof_mcc": 0.8006390715861519,
+      "oof_auc": 0.9546943519839383,
+      "trainable_parameters": 140419
+    },
+    {
+      "dataset": "Combined",
+      "variant": "V9_Anchor",
+      "role": "baseline_locked",
+      "run_dir": "D:\\2026研一大作业\\高级人工智能大作业\\NeuroHiera\\runs\\v9_nestedcv_V9_Anchor_Combined_20261201_retry1",
+      "oof_accuracy": 0.8793038214150587,
+      "oof_sensitivity": 0.8728236184708554,
+      "oof_specificity": 0.8857791225416036,
+      "oof_mcc": 0.7586692114662177,
+      "oof_auc": 0.94254341310679,
+      "trainable_parameters": 90625
+    },
+    {
+      "dataset": "Combined",
+      "variant": "V9_LocalSimple",
+      "role": "candidate",
+      "run_dir": "D:\\2026研一大作业\\高级人工智能大作业\\NeuroHiera\\runs\\v9_nestedcv_V9_LocalSimple_Combined_20261201v2",
+      "oof_accuracy": 0.8811956110480514,
+      "oof_sensitivity": 0.874337623012869,
+      "oof_specificity": 0.8880484114977307,
+      "oof_mcc": 0.7624606966728883,
+      "oof_auc": 0.9458823542885152,
+      "trainable_parameters": 140419
+    },
+    {
+      "dataset": "Combined",
+      "variant": "V9_GatedLocal",
+      "role": "candidate",
+      "run_dir": "D:\\2026研一大作业\\高级人工智能大作业\\NeuroHiera\\runs\\v9_nestedcv_V9_GatedLocal_Combined_20261201v2",
+      "oof_accuracy": 0.8800605372682557,
+      "oof_sensitivity": 0.874337623012869,
+      "oof_specificity": 0.8857791225416036,
+      "oof_mcc": 0.7601689818102434,
+      "oof_auc": 0.9446449247063323,
+      "trainable_parameters": 142564
+    }
+  ],
+  "paired": [
+    {
+      "dataset": "Protein",
+      "variant": "V9_LocalSimple",
+      "baseline": "V9_Anchor",
+      "mean_delta_auc": 0.002315296566077052,
+      "min_delta_auc": -0.002536420395421235,
+      "max_delta_auc": 0.005788241415192408,
+      "auc_positive_folds": 4,
+      "mean_delta_mcc": 0.004616566103753783,
+      "min_delta_mcc": -0.016162704595880872,
+      "max_delta_mcc": 0.02296579969291801,
+      "mcc_nonnegative_folds": 3
+    },
+    {
+      "dataset": "Protein",
+      "variant": "V9_GatedLocal",
+      "baseline": "V9_Anchor",
+      "mean_delta_auc": 0.0007154006243497157,
+      "min_delta_auc": -0.002861602497398419,
+      "max_delta_auc": 0.004487513007284227,
+      "auc_positive_folds": 2,
+      "mean_delta_mcc": -0.011820936165138107,
+      "min_delta_mcc": -0.05614292932828968,
+      "max_delta_mcc": 0.007901462193985243,
+      "mcc_nonnegative_folds": 3
+    },
+    {
+      "dataset": "Peptide",
+      "variant": "V9_LocalSimple",
+      "baseline": "V9_Std",
+      "mean_delta_auc": -0.001059777102330206,
+      "min_delta_auc": -0.007041540020263248,
+      "max_delta_auc": 0.0033163265306124234,
+      "auc_positive_folds": 1,
+      "mean_delta_mcc": 0.0036038650480312517,
+      "min_delta_mcc": -0.01372533110140417,
+      "max_delta_mcc": 0.014242272483169671,
+      "mcc_nonnegative_folds": 4
+    },
+    {
+      "dataset": "Combined",
+      "variant": "V9_LocalSimple",
+      "baseline": "V9_Anchor",
+      "mean_delta_auc": 0.004775391132595286,
+      "min_delta_auc": 0.0018365472910928382,
+      "max_delta_auc": 0.007618639222413015,
+      "auc_positive_folds": 5,
+      "mean_delta_mcc": 0.00446634342852561,
+      "min_delta_mcc": -0.01860384692832029,
+      "max_delta_mcc": 0.030248449092021734,
+      "mcc_nonnegative_folds": 3
+    },
+    {
+      "dataset": "Combined",
+      "variant": "V9_GatedLocal",
+      "baseline": "V9_Anchor",
+      "mean_delta_auc": 0.0018896620579725632,
+      "min_delta_auc": -0.0005431675242996148,
+      "max_delta_auc": 0.006189251000571772,
+      "auc_positive_folds": 3,
+      "mean_delta_mcc": 0.0016454747356217769,
+      "min_delta_mcc": -0.012141623519872136,
+      "max_delta_mcc": 0.007562112273005406,
+      "mcc_nonnegative_folds": 4
+    }
+  ],
+  "adoption": {
+    "V9_LocalSimple_Protein": false,
+    "V9_GatedLocal_Protein": false,
+    "Protein_selected": "V9_Anchor",
+    "V9_LocalSimple_Peptide": false,
+    "Peptide_selected": "V9_Std",
+    "V9_LocalSimple_Combined": true,
+    "V9_GatedLocal_Combined": false,
+    "Combined_selected": "V9_LocalSimple"
+  },
+  "selections": [
+    {
+      "dataset": "Protein",
+      "selected": "V9_Anchor",
+      "runs": {
+        "V9_Anchor": "D:\\2026研一大作业\\高级人工智能大作业\\NeuroHiera\\runs\\v9_nestedcv_V9_Anchor_Protein_20261201_retry1",
+        "V9_LocalSimple": "D:\\2026研一大作业\\高级人工智能大作业\\NeuroHiera\\runs\\v9_nestedcv_V9_LocalSimple_Protein_20261201v2",
+        "V9_GatedLocal": "D:\\2026研一大作业\\高级人工智能大作业\\NeuroHiera\\runs\\v9_nestedcv_V9_GatedLocal_Protein_20261201v2"
+      }
+    },
+    {
+      "dataset": "Peptide",
+      "selected": "V9_Std",
+      "runs": {
+        "V9_Std": "D:\\2026研一大作业\\高级人工智能大作业\\NeuroHiera\\runs\\v9_nestedcv_V9_Std_Peptide_20261201",
+        "V9_LocalSimple": "D:\\2026研一大作业\\高级人工智能大作业\\NeuroHiera\\runs\\v9_nestedcv_V9_LocalSimple_Peptide_20261201v2"
+      }
+    },
+    {
+      "dataset": "Combined",
+      "selected": "V9_LocalSimple",
+      "runs": {
+        "V9_Anchor": "D:\\2026研一大作业\\高级人工智能大作业\\NeuroHiera\\runs\\v9_nestedcv_V9_Anchor_Combined_20261201_retry1",
+        "V9_LocalSimple": "D:\\2026研一大作业\\高级人工智能大作业\\NeuroHiera\\runs\\v9_nestedcv_V9_LocalSimple_Combined_20261201v2",
+        "V9_GatedLocal": "D:\\2026研一大作业\\高级人工智能大作业\\NeuroHiera\\runs\\v9_nestedcv_V9_GatedLocal_Combined_20261201v2"
+      }
+    }
+  ]
+}

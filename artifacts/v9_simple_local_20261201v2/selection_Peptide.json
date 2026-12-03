@@ -1,0 +1,11 @@
+{
+  "selected": "V9_Std",
+  "reason": "staged_simple_local_residual_cv",
+  "adoption_rule": "mean_delta_auc>=0 and mean_delta_mcc>=-0.002 and (mean_delta_auc>=0.003 or mean_delta_mcc>=0.010)",
+  "created": "2026-12-01T21:11:17+08:00",
+  "independent_test_loaded": false,
+  "runs": {
+    "V9_Std": "D:\\2026研一大作业\\高级人工智能大作业\\NeuroHiera\\runs\\v9_nestedcv_V9_Std_Peptide_20261201",
+    "V9_LocalSimple": "D:\\2026研一大作业\\高级人工智能大作业\\NeuroHiera\\runs\\v9_nestedcv_V9_LocalSimple_Peptide_20261201v2"
+  }
+}

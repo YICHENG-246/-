@@ -1,0 +1,292 @@
+{
+  "created_at": "2026-11-12T19:33:39+08:00",
+  "purpose": "integrity_audit_only_not_model_evaluation",
+  "status": "passed",
+  "datasets": {
+    "Protein": {
+      "train": {
+        "rows": 1240,
+        "positive": 620,
+        "negative": 620,
+        "min_length": 51,
+        "max_length": 1487,
+        "sequence_order_sha256": "745b6139c63a08b21999048ab76b3de23c8e8d4af38844e811a836d9e912ec68",
+        "file_sha256": "b955d64c4be19ce84bbec2752b969364b28149b38040ff050ffa84f94ca5afda",
+        "duplicate_sequences": 0
+      },
+      "test": {
+        "rows": 310,
+        "positive": 155,
+        "negative": 155,
+        "min_length": 52,
+        "max_length": 1336,
+        "sequence_order_sha256": "f3f77ff9e518d061cc959d63334ba8cfc43f2c3178f334feb71db2c616148e8e",
+        "file_sha256": "7dfce3b23838b81de634828bff1e383334daa2d58d707fb68bd7087b86446c47",
+        "duplicate_sequences": 0
+      },
+      "exact_train_test_overlap": 0,
+      "cached_train_features": {
+        "shape": [
+          1240,
+          640
+        ],
+        "finite": true,
+        "order_metadata_verified": true
+      },
+      "folds": [
+        {
+          "fold": 1,
+          "train_rows": 992,
+          "validation_rows": 248,
+          "validation_positive": 124,
+          "validation_negative": 124,
+          "validation_strata": {
+            "0": 124,
+            "1": 124
+          }
+        },
+        {
+          "fold": 2,
+          "train_rows": 992,
+          "validation_rows": 248,
+          "validation_positive": 124,
+          "validation_negative": 124,
+          "validation_strata": {
+            "0": 124,
+            "1": 124
+          }
+        },
+        {
+          "fold": 3,
+          "train_rows": 992,
+          "validation_rows": 248,
+          "validation_positive": 124,
+          "validation_negative": 124,
+          "validation_strata": {
+            "0": 124,
+            "1": 124
+          }
+        },
+        {
+          "fold": 4,
+          "train_rows": 992,
+          "validation_rows": 248,
+          "validation_positive": 124,
+          "validation_negative": 124,
+          "validation_strata": {
+            "0": 124,
+            "1": 124
+          }
+        },
+        {
+          "fold": 5,
+          "train_rows": 992,
+          "validation_rows": 248,
+          "validation_positive": 124,
+          "validation_negative": 124,
+          "validation_strata": {
+            "0": 124,
+            "1": 124
+          }
+        }
+      ]
+    },
+    "Peptide": {
+      "train": {
+        "rows": 1403,
+        "positive": 701,
+        "negative": 702,
+        "min_length": 7,
+        "max_length": 50,
+        "sequence_order_sha256": "b30533f7eec375943a7121dc04a510b9fa9921316cdd85ce70d611b888a6c44f",
+        "file_sha256": "a37c76ecac1bf80cc06e147b1a4d428a4a40cadfd7001631a2cf992c4a2e0e84",
+        "duplicate_sequences": 0
+      },
+      "test": {
+        "rows": 351,
+        "positive": 176,
+        "negative": 175,
+        "min_length": 7,
+        "max_length": 50,
+        "sequence_order_sha256": "154b3328726fc1ded6254689602152fc8af73c5c98565c29d046088f370442b5",
+        "file_sha256": "8c3fe45180d469ed2fe07d2978169b64b8f3fccfd4d7e7d43d15ab6f4b6078ab",
+        "duplicate_sequences": 0
+      },
+      "exact_train_test_overlap": 0,
+      "cached_train_features": {
+        "shape": [
+          1403,
+          640
+        ],
+        "finite": true,
+        "order_metadata_verified": true
+      },
+      "folds": [
+        {
+          "fold": 1,
+          "train_rows": 1122,
+          "validation_rows": 281,
+          "validation_positive": 141,
+          "validation_negative": 140,
+          "validation_strata": {
+            "0": 140,
+            "1": 141
+          }
+        },
+        {
+          "fold": 2,
+          "train_rows": 1122,
+          "validation_rows": 281,
+          "validation_positive": 140,
+          "validation_negative": 141,
+          "validation_strata": {
+            "0": 141,
+            "1": 140
+          }
+        },
+        {
+          "fold": 3,
+          "train_rows": 1122,
+          "validation_rows": 281,
+          "validation_positive": 140,
+          "validation_negative": 141,
+          "validation_strata": {
+            "0": 141,
+            "1": 140
+          }
+        },
+        {
+          "fold": 4,
+          "train_rows": 1123,
+          "validation_rows": 280,
+          "validation_positive": 140,
+          "validation_negative": 140,
+          "validation_strata": {
+            "0": 140,
+            "1": 140
+          }
+        },
+        {
+          "fold": 5,
+          "train_rows": 1123,
+          "validation_rows": 280,
+          "validation_positive": 140,
+          "validation_negative": 140,
+          "validation_strata": {
+            "0": 140,
+            "1": 140
+          }
+        }
+      ]
+    },
+    "Combined": {
+      "train": {
+        "rows": 2643,
+        "positive": 1321,
+        "negative": 1322,
+        "min_length": 7,
+        "max_length": 1487,
+        "sequence_order_sha256": "8ea9a2f9efcd61ea4c2159aeedc85018e4be32dc10af400a975043578fcc1ce6",
+        "file_sha256": "45b4d82e02ae1254faab91bda69df6155075def8cd1f069c6193f8a28eefa290",
+        "duplicate_sequences": 0
+      },
+      "test": {
+        "rows": 661,
+        "positive": 331,
+        "negative": 330,
+        "min_length": 7,
+        "max_length": 1336,
+        "sequence_order_sha256": "c13d5fbc1b12f894a8ae648499abc845318e9d21943f6a50a1d378d5575b5211",
+        "file_sha256": "c5fad95e64a672d59cd7100b6c88090ebbf102507c484ee837925ff45f248d97",
+        "duplicate_sequences": 0
+      },
+      "exact_train_test_overlap": 0,
+      "cached_train_features": {
+        "shape": [
+          2643,
+          640
+        ],
+        "finite": true,
+        "order_metadata_verified": true
+      },
+      "folds": [
+        {
+          "fold": 1,
+          "train_rows": 2114,
+          "validation_rows": 529,
+          "validation_positive": 265,
+          "validation_negative": 264,
+          "validation_strata": {
+            "0_Peptide": 140,
+            "0_Protein": 124,
+            "1_Peptide": 141,
+            "1_Protein": 124
+          }
+        },
+        {
+          "fold": 2,
+          "train_rows": 2114,
+          "validation_rows": 529,
+          "validation_positive": 264,
+          "validation_negative": 265,
+          "validation_strata": {
+            "0_Peptide": 141,
+            "0_Protein": 124,
+            "1_Peptide": 140,
+            "1_Protein": 124
+          }
+        },
+        {
+          "fold": 3,
+          "train_rows": 2114,
+          "validation_rows": 529,
+          "validation_positive": 264,
+          "validation_negative": 265,
+          "validation_strata": {
+            "0_Peptide": 141,
+            "0_Protein": 124,
+            "1_Peptide": 140,
+            "1_Protein": 124
+          }
+        },
+        {
+          "fold": 4,
+          "train_rows": 2115,
+          "validation_rows": 528,
+          "validation_positive": 264,
+          "validation_negative": 264,
+          "validation_strata": {
+            "0_Peptide": 140,
+            "0_Protein": 124,
+            "1_Peptide": 140,
+            "1_Protein": 124
+          }
+        },
+        {
+          "fold": 5,
+          "train_rows": 2115,
+          "validation_rows": 528,
+          "validation_positive": 264,
+          "validation_negative": 264,
+          "validation_strata": {
+            "0_Peptide": 140,
+            "0_Protein": 124,
+            "1_Peptide": 140,
+            "1_Protein": 124
+          }
+        }
+      ]
+    }
+  },
+  "checks": {
+    "all_train_vs_all_test_exact_overlap": 0,
+    "homology_search_performed": false,
+    "overlap_scope": "exact sequence identity; not a homology guarantee",
+    "combined_train_equals_union": true,
+    "combined_train_has_same_row_order_as_concatenation": false,
+    "combined_test_equals_union": true,
+    "combined_test_has_same_row_order_as_concatenation": false
+  },
+  "test_metrics_computed": false,
+  "protocol_lock_sha256": "33c1277db9d9f56c0231f19eefaced36bd61c03a4e4c8cac115b14489443cf04"
+}

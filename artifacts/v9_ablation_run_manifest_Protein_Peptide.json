@@ -1,0 +1,147 @@
+{
+  "created": "2026-12-01T18:05:28+08:00",
+  "independent_test_loaded": false,
+  "protocol": "nested 5-fold outer CV, 5 inner members per outer fold, seed 42",
+  "runs": [
+    {
+      "dataset": "Protein",
+      "variant": "V9_Local",
+      "fold": 1,
+      "run_dir": "v9_ablation_local_Protein_20261201_fold1",
+      "kind": "local_branch"
+    },
+    {
+      "dataset": "Protein",
+      "variant": "V9_Local",
+      "fold": 2,
+      "run_dir": "v9_ablation_local_Protein_20261201_fold2",
+      "kind": "local_branch"
+    },
+    {
+      "dataset": "Protein",
+      "variant": "V9_Local",
+      "fold": 3,
+      "run_dir": "v9_ablation_local_Protein_20261201_fold3",
+      "kind": "local_branch"
+    },
+    {
+      "dataset": "Protein",
+      "variant": "V9_Local",
+      "fold": 4,
+      "run_dir": "v9_ablation_local_Protein_20261201_fold4",
+      "kind": "local_branch"
+    },
+    {
+      "dataset": "Protein",
+      "variant": "V9_Local",
+      "fold": 5,
+      "run_dir": "v9_ablation_local_Protein_20261201_fold5",
+      "kind": "local_branch"
+    },
+    {
+      "dataset": "Protein",
+      "variant": "V9_LocalFiLM",
+      "fold": 1,
+      "run_dir": "v9_ablation_localfilm_Protein_20261201_fold1",
+      "kind": "local_branch"
+    },
+    {
+      "dataset": "Protein",
+      "variant": "V9_LocalFiLM",
+      "fold": 2,
+      "run_dir": "v9_ablation_localfilm_Protein_20261201_fold2",
+      "kind": "local_branch"
+    },
+    {
+      "dataset": "Protein",
+      "variant": "V9_LocalFiLM",
+      "fold": 3,
+      "run_dir": "v9_ablation_localfilm_Protein_20261201_fold3",
+      "kind": "local_branch"
+    },
+    {
+      "dataset": "Protein",
+      "variant": "V9_LocalFiLM",
+      "fold": 4,
+      "run_dir": "v9_ablation_localfilm_Protein_20261201_fold4",
+      "kind": "local_branch"
+    },
+    {
+      "dataset": "Protein",
+      "variant": "V9_LocalFiLM",
+      "fold": 5,
+      "run_dir": "v9_ablation_localfilm_Protein_20261201_fold5",
+      "kind": "local_branch"
+    },
+    {
+      "dataset": "Peptide",
+      "variant": "V9_Local",
+      "fold": 1,
+      "run_dir": "v9_ablation_local_Peptide_20261201_fold1",
+      "kind": "local_branch"
+    },
+    {
+      "dataset": "Peptide",
+      "variant": "V9_Local",
+      "fold": 2,
+      "run_dir": "v9_ablation_local_Peptide_20261201_fold2",
+      "kind": "local_branch"
+    },
+    {
+      "dataset": "Peptide",
+      "variant": "V9_Local",
+      "fold": 3,
+      "run_dir": "v9_ablation_local_Peptide_20261201_fold3",
+      "kind": "local_branch"
+    },
+    {
+      "dataset": "Peptide",
+      "variant": "V9_Local",
+      "fold": 4,
+      "run_dir": "v9_ablation_local_Peptide_20261201_fold4",
+      "kind": "local_branch"
+    },
+    {
+      "dataset": "Peptide",
+      "variant": "V9_Local",
+      "fold": 5,
+      "run_dir": "v9_ablation_local_Peptide_20261201_fold5",
+      "kind": "local_branch"
+    },
+    {
+      "dataset": "Peptide",
+      "variant": "V9_LocalFiLM",
+      "fold": 1,
+      "run_dir": "v9_ablation_localfilm_Peptide_20261201_fold1",
+      "kind": "local_branch"
+    },
+    {
+      "dataset": "Peptide",
+      "variant": "V9_LocalFiLM",
+      "fold": 2,
+      "run_dir": "v9_ablation_localfilm_Peptide_20261201_fold2",
+      "kind": "local_branch"
+    },
+    {
+      "dataset": "Peptide",
+      "variant": "V9_LocalFiLM",
+      "fold": 3,
+      "run_dir": "v9_ablation_localfilm_Peptide_20261201_fold3",
+      "kind": "local_branch"
+    },
+    {
+      "dataset": "Peptide",
+      "variant": "V9_LocalFiLM",
+      "fold": 4,
+      "run_dir": "v9_ablation_localfilm_Peptide_20261201_fold4",
+      "kind": "local_branch"
+    },
+    {
+      "dataset": "Peptide",
+      "variant": "V9_LocalFiLM",
+      "fold": 5,
+      "run_dir": "v9_ablation_localfilm_Peptide_20261201_fold5",
+      "kind": "local_branch"
+    }
+  ]
+}

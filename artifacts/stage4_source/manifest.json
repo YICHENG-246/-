@@ -1,0 +1,17 @@
+{
+  "src/__init__.py": "a0d2ba62b8f61dfcf2cba89fec2410a4cc3478233aaf2f3b125618c6be33076c",
+  "src/data.py": "5d87cb299f1c8b0454b458d8fafa8a40c4bad1f4d7c6569094345470f2f5a0db",
+  "src/engine.py": "faac86fe934a78aa2456556fc24ff16cce6f6bbaeb9a2dee7dbdf1ce1e30d318",
+  "src/features.py": "6cfac98491c7cd1f5720122d8f350689cc576a419585f41a20be27ed54e928f1",
+  "src/layers.py": "d0e29bba43b9350665951c51e8447fc6129cc9277ac3563f06a31749cbe7ba0f",
+  "src/local_data.py": "a7ed12924827087ba46721030a453dd0c9d97c44b82db59e7bf489405355bc35",
+  "src/local_engine.py": "4c2057e3f65095d2946245d6bbc7a88cd08c1977f35801c8f3b45b3f7bac0e88",
+  "src/metrics.py": "095776e0040a722a675340526a210cd2d9c0a460e9a79c5a9ee5e3d51779a11a",
+  "src/models.py": "79276d1e3da78858276a24d0d96fcc839f380d80dc614b01992ffb22f800f9d8",
+  "src/utils.py": "50631cb94429e2dff9af39d87d270a3fbc282c58828406304df585a6f2b671a3",
+  "scripts/train.py": "ed4aee0181f45df18e890f8687a535fb475879c373e9a1ef815760beb44b76a8",
+  "configs/neurohiera.json": "4624db2113be051a7f7a82c40124c502ad3ef5da0027411420880445f521dfe9",
+  "configs/residue_properties.json": "4d91e93a888469b9698781161c8125b9085dbbe56b1813cae1c6711874d28e1f",
+  "configs/embedding.json": "4b64d1c641ab6f2e4ea51c89730a51cc6dfe2170bb5f3b1c334466770ddae1a9",
+  "artifacts/protocol_lock.json": "33c1277db9d9f56c0231f19eefaced36bd61c03a4e4c8cac115b14489443cf04"
+}

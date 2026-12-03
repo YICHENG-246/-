@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "cache_version": "descriptors_v1",
+  "amino_acid_order": "ACDEFGHIKLMNPQRSTVWY",
+  "dimension": 432,
+  "aac_normalization": "counts divided by L",
+  "dpc_normalization": "ordered adjacent pair counts divided by L-1; zeros if L=1",
+  "statistics": ["log1p_length", "cys_fraction", "positive_group_fraction", "negative_group_fraction", "charge_balance_proxy", "hydrophobic_group_fraction", "aromatic_group_fraction", "polar_group_fraction", "gly_pro_fraction", "mean_cys_gap_relative", "std_cys_gap_relative", "terminal_cys_fraction"],
+  "positive_group": "KRH",
+  "negative_group": "DE",
+  "charge_balance_positive_group": "KR",
+  "hydrophobic_group": "AVILMFWY",
+  "aromatic_group": "FWY",
+  "polar_group": "STNQ",
+  "flexible_group": "GP",
+  "terminal_window": 5,
+  "cys_gap_definition": "differences of consecutive zero-based Cys positions divided by max(L-1,1); population std; zeros with fewer than two Cys",
+  "terminal_definition": "Cys fraction in the union of first and last 5 positions, counted once",
+  "charge_proxy_note": "chosen sequence composition proxy, not physical net charge at a specified pH",
+  "test_features_enabled": false
+}

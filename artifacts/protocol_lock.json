@@ -1,0 +1,11 @@
+{
+  "protocol_version": "1.0",
+  "split_seed": 42,
+  "file_hashes": {
+    "configs/protocol.json": "320da368f6c66283b834e921c0ce09947652d832c50200f38e6b089e131048ed",
+    "artifacts/data_manifest.json": "9ee4242eeb9dd570dd3bb40a637833287723c83e502d4597e2347013a295d091",
+    "artifacts/splits/Protein_folds.csv": "7c7017efe6ca07e578feb37e4981b2d5fdec63f7698cd0f04b4643041f4e38b1",
+    "artifacts/splits/Peptide_folds.csv": "75a501543d60ac8988ebadf8a9809393ffa40b366eeb21eafd0d8ab8089ff3df",
+    "artifacts/splits/Combined_folds.csv": "c3e63e022a890f855d4abbcef9a4007ac591b08b473a4de11d15a900868a0245"
+  }
+}

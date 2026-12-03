@@ -1,0 +1,9 @@
+dataset,variant,role,run_dir,oof_accuracy,oof_sensitivity,oof_specificity,oof_mcc,oof_auc,trainable_parameters
+Protein,V9_Anchor,baseline_locked,D:\2026研一大作业\高级人工智能大作业\NeuroHiera\runs\v9_nestedcv_V9_Anchor_Protein_20261201_retry1,0.86209677,0.85161290,0.87258065,0.72435280,0.92837409,90625
+Protein,V9_LocalSimple,candidate,D:\2026研一大作业\高级人工智能大作业\NeuroHiera\runs\v9_nestedcv_V9_LocalSimple_Protein_20261201v2,0.86451613,0.85322581,0.87580645,0.72921819,0.93164932,140419
+Protein,V9_GatedLocal,candidate,D:\2026研一大作业\高级人工智能大作业\NeuroHiera\runs\v9_nestedcv_V9_GatedLocal_Protein_20261201v2,0.85645161,0.84677419,0.86612903,0.71303679,0.92818678,142564
+Peptide,V9_Std,baseline_locked,D:\2026研一大作业\高级人工智能大作业\NeuroHiera\runs\v9_nestedcv_V9_Std_Peptide_20261201,0.89878831,0.90442225,0.89316239,0.79763003,0.95609853,164353
+Peptide,V9_LocalSimple,candidate,D:\2026研一大作业\高级人工智能大作业\NeuroHiera\runs\v9_nestedcv_V9_LocalSimple_Peptide_20261201v2,0.90021383,0.91155492,0.88888889,0.80063907,0.95469435,140419
+Combined,V9_Anchor,baseline_locked,D:\2026研一大作业\高级人工智能大作业\NeuroHiera\runs\v9_nestedcv_V9_Anchor_Combined_20261201_retry1,0.87930382,0.87282362,0.88577912,0.75866921,0.94254341,90625
+Combined,V9_LocalSimple,candidate,D:\2026研一大作业\高级人工智能大作业\NeuroHiera\runs\v9_nestedcv_V9_LocalSimple_Combined_20261201v2,0.88119561,0.87433762,0.88804841,0.76246070,0.94588235,140419
+Combined,V9_GatedLocal,candidate,D:\2026研一大作业\高级人工智能大作业\NeuroHiera\runs\v9_nestedcv_V9_GatedLocal_Combined_20261201v2,0.88006054,0.87433762,0.88577912,0.76016898,0.94464492,142564

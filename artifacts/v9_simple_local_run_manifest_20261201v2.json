@@ -1,0 +1,16 @@
+{
+  "created": "2026-12-01T21:36:21+08:00",
+  "independent_test_loaded": false,
+  "runs": [
+    {
+      "variant": "V9_NoMask",
+      "dataset": "Combined",
+      "run_dir": "v9_nestedcv_V9_NoMask_Combined_20261201v2"
+    },
+    {
+      "variant": "V9_NoScaler",
+      "dataset": "Combined",
+      "run_dir": "v9_nestedcv_V9_NoScaler_Combined_20261201v2"
+    }
+  ]
+}

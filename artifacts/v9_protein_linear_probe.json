@@ -1,0 +1,98 @@
+{
+  "dataset": "Protein",
+  "scope": "training-only five-fold OOF; scaler fit separately inside each fold",
+  "feature_storage": "six-layer float16 cache",
+  "results": {
+    "L30_mean_fp16": {
+      "dimension": 640,
+      "fold_mean_auc": 0.9203173777315297,
+      "fold_sd_auc": 0.020654690663602863,
+      "pooled_oof_auc": 0.9198387096774194,
+      "fold_mean_mcc": 0.6862809218365339
+    },
+    "L30_mean_std_fp16": {
+      "dimension": 1280,
+      "fold_mean_auc": 0.9213969823100937,
+      "fold_sd_auc": 0.02221056125840747,
+      "pooled_oof_auc": 0.9203563995837669,
+      "fold_mean_mcc": 0.6978034696051025
+    },
+    "descriptors_432": {
+      "dimension": 432,
+      "fold_mean_auc": 0.7677939646201872,
+      "fold_sd_auc": 0.02277707851213593,
+      "pooled_oof_auc": 0.7668366285119668,
+      "fold_mean_mcc": 0.42951161187251785
+    },
+    "L30_mean_desc11": {
+      "dimension": 651,
+      "fold_mean_auc": 0.9185613943808534,
+      "fold_sd_auc": 0.020366443466718558,
+      "pooled_oof_auc": 0.9184287200832466,
+      "fold_mean_mcc": 0.6909789236043327
+    },
+    "L30_mean_desc432": {
+      "dimension": 1072,
+      "fold_mean_auc": 0.8873569198751301,
+      "fold_sd_auc": 0.01860320167540183,
+      "pooled_oof_auc": 0.8872866805411032,
+      "fold_mean_mcc": 0.621286878802188
+    },
+    "six_layer_means": {
+      "dimension": 3840,
+      "fold_mean_auc": 0.9059443288241414,
+      "fold_sd_auc": 0.021798816929153784,
+      "pooled_oof_auc": 0.9061914672216442,
+      "fold_mean_mcc": 0.6783709261617762
+    },
+    "six_layer_means_desc432": {
+      "dimension": 4272,
+      "fold_mean_auc": 0.9033298647242454,
+      "fold_sd_auc": 0.02097939240225823,
+      "pooled_oof_auc": 0.9031633714880333,
+      "fold_mean_mcc": 0.6521676940207106
+    },
+    "L6_mean": {
+      "dimension": 640,
+      "fold_mean_auc": 0.857258064516129,
+      "fold_sd_auc": 0.038447565853902556,
+      "pooled_oof_auc": 0.8573933402705515,
+      "fold_mean_mcc": 0.5488277621931149
+    },
+    "L12_mean": {
+      "dimension": 640,
+      "fold_mean_auc": 0.8576222684703435,
+      "fold_sd_auc": 0.033273308964837565,
+      "pooled_oof_auc": 0.8583090530697189,
+      "fold_mean_mcc": 0.5634644139553572
+    },
+    "L18_mean": {
+      "dimension": 640,
+      "fold_mean_auc": 0.8070109261186265,
+      "fold_sd_auc": 0.027175170783373608,
+      "pooled_oof_auc": 0.8069771071800207,
+      "fold_mean_mcc": 0.48764484662319474
+    },
+    "L24_mean": {
+      "dimension": 640,
+      "fold_mean_auc": 0.8160770031217481,
+      "fold_sd_auc": 0.025992609098395264,
+      "pooled_oof_auc": 0.8166155046826222,
+      "fold_mean_mcc": 0.49833846767488765
+    },
+    "L27_mean": {
+      "dimension": 640,
+      "fold_mean_auc": 0.8578563995837669,
+      "fold_sd_auc": 0.018109262505453888,
+      "pooled_oof_auc": 0.8577133194588968,
+      "fold_mean_mcc": 0.574528828243021
+    },
+    "L30_mean": {
+      "dimension": 640,
+      "fold_mean_auc": 0.9203173777315297,
+      "fold_sd_auc": 0.020654690663602863,
+      "pooled_oof_auc": 0.9198387096774194,
+      "fold_mean_mcc": 0.6862809218365339
+    }
+  }
+}

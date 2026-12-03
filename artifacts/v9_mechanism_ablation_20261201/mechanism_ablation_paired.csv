@@ -1,0 +1,13 @@
+dataset,variant,metric,mean_delta,min_delta,max_delta,negative_folds,positive_folds
+Protein,V9_NoMask,auc,-0.01512747,-0.03173777,-0.00175598,5,0
+Protein,V9_NoMask,mcc,-0.00058572,-0.05694523,0.04685566,2,3
+Protein,V9_NoScaler,auc,-0.00248439,-0.01034079,0.00312175,3,2
+Protein,V9_NoScaler,mcc,-0.00810153,-0.04919648,0.03232541,3,2
+Peptide,V9_NoMask,auc,0.00052721,-0.00440729,0.00486322,2,3
+Peptide,V9_NoMask,mcc,-0.00539477,-0.01955177,0.02155388,3,1
+Peptide,V9_NoScaler,auc,-0.00238689,-0.00460993,-0.00141844,5,0
+Peptide,V9_NoScaler,mcc,-0.00445353,-0.02129561,0.01466260,3,2
+Combined,V9_NoMask,auc,-0.01870827,-0.02324185,-0.00881933,5,0
+Combined,V9_NoMask,mcc,-0.02802542,-0.04120804,-0.01162002,5,0
+Combined,V9_NoScaler,auc,-0.00275867,-0.00506003,-0.00100436,5,0
+Combined,V9_NoScaler,mcc,-0.01209287,-0.03014986,-0.00388539,5,0

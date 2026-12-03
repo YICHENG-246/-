@@ -1,0 +1,11 @@
+{
+  "created_at": "2026-11-12T19:57:25+08:00",
+  "dataset": "Protein",
+  "status": "passed",
+  "rows": 3,
+  "complete": false,
+  "extracted": 3,
+  "reused": 0,
+  "seconds": 0.34399999999914144,
+  "test_loaded": false
+}

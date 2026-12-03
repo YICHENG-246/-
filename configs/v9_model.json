@@ -1,0 +1,28 @@
+{
+  "model_id": "V9_Anchor",
+  "architecture": "V9NeuroNet",
+  "model_params": {
+    "input_dim": 640, "hidden_dim": 64, "aa_embedding_dim": 16,
+    "attribute_dim": 8, "descriptor_dim": 432,
+    "dropout": 0.3, "residual_dropout": 0.5,
+    "use_local": false, "use_film": false, "use_std_anchor": false,
+    "num_prototypes": 8, "instance_dropout": 0.25
+  },
+  "partitions": {"stopping_fraction": 0.15},
+  "preflight": {"max_parameters": 200000, "max_aux_gradient_ratio": 0.15},
+  "training": {
+    "seed": 42, "n_splits": 5, "learning_rate": 0.001,
+    "anchor_weight_decay": 0.0001, "cross_weight_decay": 0.01,
+    "micro_batch_size": 16, "effective_batch_size": 64,
+    "max_epochs": 100, "warmup_epochs": 3, "minimum_learning_rate": 0.000005,
+    "label_smoothing": 0.0, "prototype_diversity_weight": 0.001,
+    "gradient_clip_norm": 1.0,
+    "early_stopping": {"patience": 15, "min_delta": 0.000001, "mode": "max"}
+  },
+  "evaluation": {
+    "temperature_bounds": [0.05, 10.0], "max_sensitivity_specificity_gap": 0.05,
+    "selection": "training-only Protein CV; local must exceed anchor by >= 0.005 pooled OOF AUC",
+    "independent_test_enabled": false
+  },
+  "research_note": "B0-shaped anchor; B0 historical CV used outer validation for early stopping, so its AUC is not a same-protocol gate. Temperature fitted on inner stopping rows."
+}

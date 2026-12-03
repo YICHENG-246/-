@@ -1,0 +1,103 @@
+{
+  "schema_version": 1,
+  "datasets": {
+    "Protein": {
+      "train": {
+        "source_path": "../BiToxNet/Dataset/Protein/train.csv",
+        "snapshot_path": "data/raw/Protein/train.csv",
+        "sha256": "b955d64c4be19ce84bbec2752b969364b28149b38040ff050ffa84f94ca5afda",
+        "rows": 1240,
+        "positive": 620,
+        "negative": 620,
+        "min_length": 51,
+        "max_length": 1487,
+        "sequence_order_sha256": "745b6139c63a08b21999048ab76b3de23c8e8d4af38844e811a836d9e912ec68"
+      },
+      "test": {
+        "source_path": "../BiToxNet/Dataset/Protein/test.csv",
+        "snapshot_path": "data/raw/Protein/test.csv",
+        "sha256": "7dfce3b23838b81de634828bff1e383334daa2d58d707fb68bd7087b86446c47",
+        "rows": 310,
+        "positive": 155,
+        "negative": 155,
+        "min_length": 52,
+        "max_length": 1336,
+        "sequence_order_sha256": "f3f77ff9e518d061cc959d63334ba8cfc43f2c3178f334feb71db2c616148e8e"
+      }
+    },
+    "Peptide": {
+      "train": {
+        "source_path": "../BiToxNet/Dataset/Peptide/train.csv",
+        "snapshot_path": "data/raw/Peptide/train.csv",
+        "sha256": "a37c76ecac1bf80cc06e147b1a4d428a4a40cadfd7001631a2cf992c4a2e0e84",
+        "rows": 1403,
+        "positive": 701,
+        "negative": 702,
+        "min_length": 7,
+        "max_length": 50,
+        "sequence_order_sha256": "b30533f7eec375943a7121dc04a510b9fa9921316cdd85ce70d611b888a6c44f"
+      },
+      "test": {
+        "source_path": "../BiToxNet/Dataset/Peptide/test.csv",
+        "snapshot_path": "data/raw/Peptide/test.csv",
+        "sha256": "8c3fe45180d469ed2fe07d2978169b64b8f3fccfd4d7e7d43d15ab6f4b6078ab",
+        "rows": 351,
+        "positive": 176,
+        "negative": 175,
+        "min_length": 7,
+        "max_length": 50,
+        "sequence_order_sha256": "154b3328726fc1ded6254689602152fc8af73c5c98565c29d046088f370442b5"
+      }
+    },
+    "Combined": {
+      "train": {
+        "source_path": "../BiToxNet/Dataset/Combined/train.csv",
+        "snapshot_path": "data/raw/Combined/train.csv",
+        "sha256": "45b4d82e02ae1254faab91bda69df6155075def8cd1f069c6193f8a28eefa290",
+        "rows": 2643,
+        "positive": 1321,
+        "negative": 1322,
+        "min_length": 7,
+        "max_length": 1487,
+        "sequence_order_sha256": "8ea9a2f9efcd61ea4c2159aeedc85018e4be32dc10af400a975043578fcc1ce6"
+      },
+      "test": {
+        "source_path": "../BiToxNet/Dataset/Combined/test.csv",
+        "snapshot_path": "data/raw/Combined/test.csv",
+        "sha256": "c5fad95e64a672d59cd7100b6c88090ebbf102507c484ee837925ff45f248d97",
+        "rows": 661,
+        "positive": 331,
+        "negative": 330,
+        "min_length": 7,
+        "max_length": 1336,
+        "sequence_order_sha256": "c13d5fbc1b12f894a8ae648499abc845318e9d21943f6a50a1d378d5575b5211"
+      }
+    }
+  },
+  "resources": {
+    "Protein/esm_train.csv": {
+      "path": "../BiToxNet/Derived/Protein/esm_train.csv",
+      "sha256": "a910de863b16402c16d4485a8ab00baaad6a52ee56213c965c733efa45473297"
+    },
+    "Protein/esm_train.json": {
+      "path": "../BiToxNet/Derived/Protein/esm_train.json",
+      "sha256": "f74cdc195650302cf4f0035e0d708273c37afc8e7ae0ae661067ad2301fed372"
+    },
+    "Peptide/esm_train.csv": {
+      "path": "../BiToxNet/Derived/Peptide/esm_train.csv",
+      "sha256": "91960b99975e4f2ea958f78016d07153d6746cdd463f24578fbb769abfb84350"
+    },
+    "Peptide/esm_train.json": {
+      "path": "../BiToxNet/Derived/Peptide/esm_train.json",
+      "sha256": "2e5e0ff71645e71f9d326bb366c7d54a80cf89a81476c252710c6ef552e3b2d1"
+    },
+    "Combined/esm_train.csv": {
+      "path": "../BiToxNet/Derived/Combined/esm_train.csv",
+      "sha256": "115339891ba45788ab3bf1fb4f6034b6261052b67f085cdf457db9a70e4e6fff"
+    },
+    "Combined/esm_train.json": {
+      "path": "../BiToxNet/Derived/Combined/esm_train.json",
+      "sha256": "6f3f6ed383bfe24af44b5c22527d322ce6d5a09c997142f7d97c174c2da3a2ad"
+    }
+  }
+}

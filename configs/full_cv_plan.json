@@ -1,0 +1,15 @@
+{
+  "purpose": "First formal evaluation of the engineering-validated complete framework",
+  "primary_experiment": {"model": "V4_full", "datasets": ["Protein", "Peptide", "Combined"], "seed": 42, "folds": [1, 2, 3, 4, 5], "configuration": "configs/full_model.json"},
+  "frozen_references": ["B0_residue_mean_mlp", "V1_local"],
+  "primary_selection_metric": "mean_validation_auc",
+  "also_report": ["pooled_oof_auc", "accuracy", "sensitivity", "specificity", "mcc", "per_fold_metrics", "error_transitions"],
+  "exploratory_ablations": [
+    {"model": "V3_physchem", "dataset": "Combined", "fold": 1, "max_epochs": 100, "seed": 42, "purpose": "Remove type-specific residual heads"},
+    {"model": "V2_hierarchical", "dataset": "Combined", "fold": 1, "max_epochs": 100, "seed": 42, "purpose": "Additionally remove physicochemical conditioning and fusion"}
+  ],
+  "ablation_interpretation": "Single-fold exploratory comparisons only; do not claim stable causal gains",
+  "repeat_training_of_existing_baselines": false,
+  "test_evaluation_enabled": false,
+  "do_not_select_threshold_seed_or_architecture_using_test": true
+}

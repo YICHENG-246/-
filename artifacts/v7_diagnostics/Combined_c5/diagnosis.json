@@ -1,0 +1,13 @@
+{
+  "dataset": "Combined",
+  "run": "D:\\2026研一大作业\\高级人工智能大作业\\NeuroHiera\\runs\\v6_confirmed_c5_20261118\\Combined",
+  "source_sha256": "a4562ebb3b4c8d47f305e9b3e425d45d2e57a22b36051018d0c541a31021cdca",
+  "fold_mean_auc": 0.9416963697870646,
+  "pooled_auc": 0.9263855374773385,
+  "mean_minus_pooled_auc": 0.015310832309726075,
+  "fold_auc_sd": 0.009106714829128955,
+  "logit_warning": "reconstructed from clipped probabilities; saturation is irreversible",
+  "calibration_fitted": false,
+  "independent_test_loaded": false,
+  "optimizer_steps": 0
+}

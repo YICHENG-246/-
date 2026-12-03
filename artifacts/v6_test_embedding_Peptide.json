@@ -1,0 +1,8 @@
+{
+  "created_at": "2026-11-17T23:11:47+08:00",
+  "rows": 351,
+  "extracted": 351,
+  "reused": 0,
+  "test_lock_sha256": "43f93b79fd5ed2ea67ab559de0f3b2735c05a14e6aab951c4efaffd94a050ea3",
+  "status": "PASSED"
+}

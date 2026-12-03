@@ -1,0 +1,26 @@
+2026-12-01T18:48:51+08:00 START 1/5 Anchor_1Hidden_matched_to_Std_head Combined fold=1
+2026-12-01T18:49:01+08:00 V9_Anchor Combined: equivalent CUDA input cache=True
+2026-12-01T18:49:24+08:00 V9_Anchor Combined outer=1 inner=1 best_epoch=9 seconds=22.5
+2026-12-01T18:49:54+08:00 V9_Anchor Combined outer=1 inner=2 best_epoch=19 seconds=53.0
+2026-12-01T18:50:14+08:00 V9_Anchor Combined outer=1 inner=3 best_epoch=9 seconds=72.8
+2026-12-01T18:50:43+08:00 V9_Anchor Combined outer=1 inner=4 best_epoch=20 seconds=101.5
+2026-12-01T18:51:00+08:00 V9_Anchor Combined outer=1 inner=5 best_epoch=6 seconds=118.5
+2026-12-01T18:51:01+08:00 DONE v9_ablation_anchor1h_Combined_20261201_fold1 seconds=130.1
+2026-12-01T18:51:01+08:00 START 2/5 Anchor_1Hidden_matched_to_Std_head Combined fold=2
+2026-12-01T18:51:14+08:00 V9_Anchor Combined: equivalent CUDA input cache=True
+2026-12-01T18:51:35+08:00 V9_Anchor Combined outer=2 inner=1 best_epoch=10 seconds=21.4
+2026-12-01T18:51:50+08:00 V9_Anchor Combined outer=2 inner=2 best_epoch=6 seconds=36.9
+2026-12-01T18:52:03+08:00 V9_Anchor Combined outer=2 inner=3 best_epoch=2 seconds=49.0
+2026-12-01T18:52:19+08:00 V9_Anchor Combined outer=2 inner=4 best_epoch=7 seconds=65.8
+2026-12-01T18:52:43+08:00 V9_Anchor Combined outer=2 inner=5 best_epoch=14 seconds=89.0
+2026-12-01T18:52:44+08:00 DONE v9_ablation_anchor1h_Combined_20261201_fold2 seconds=103.2
+2026-12-01T18:52:44+08:00 START 3/5 Anchor_1Hidden_matched_to_Std_head Combined fold=3
+2026-12-01T18:52:56+08:00 V9_Anchor Combined: equivalent CUDA input cache=True
+2026-12-01T18:53:13+08:00 V9_Anchor Combined outer=3 inner=1 best_epoch=7 seconds=17.5
+2026-12-01T18:53:30+08:00 V9_Anchor Combined outer=3 inner=2 best_epoch=5 seconds=33.8
+2026-12-01T18:53:53+08:00 V9_Anchor Combined outer=3 inner=3 best_epoch=15 seconds=57.1
+2026-12-01T18:54:10+08:00 V9_Anchor Combined outer=3 inner=4 best_epoch=8 seconds=73.9
+2026-12-01T18:54:30+08:00 V9_Anchor Combined outer=3 inner=5 best_epoch=13 seconds=94.5
+2026-12-01T18:54:32+08:00 DONE v9_ablation_anchor1h_Combined_20261201_fold3 seconds=107.2
+2026-12-01T18:54:32+08:00 SKIP complete v9_ablation_anchor1h_Combined_20261201_fold4
+2026-12-01T18:54:32+08:00 SKIP complete v9_ablation_anchor1h_Combined_20261201_fold5

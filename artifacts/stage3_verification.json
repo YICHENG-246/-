@@ -1,0 +1,146 @@
+{
+  "created_at": "2026-11-12T20:09:28+08:00",
+  "status": "passed",
+  "tests_run": 16,
+  "datasets": {
+    "Peptide": {
+      "rows": 1403,
+      "residues": 45524,
+      "mean_feature_shape": [
+        1403,
+        640
+      ],
+      "longest_length": 50,
+      "longest_windows": [
+        [
+          0,
+          50
+        ]
+      ],
+      "cache_provenance": {
+        "path": "D:\\2026研一大作业\\高级人工智能大作业\\NeuroHiera\\cache\\esm2_fp32_w1000_s750_v1\\indices\\Peptide_train.json",
+        "sha256_bytes": "8d5bb0ce6638f0ab2903e7ef4db69d834648169a20655d1c678fbb45aa60ed64",
+        "format": "per_residue_npy_index",
+        "embedding_config_sha256": "4b64d1c641ab6f2e4ea51c89730a51cc6dfe2170bb5f3b1c334466770ddae1a9",
+        "rows": 1403,
+        "feature_dim": 640
+      },
+      "baseline_runs": {
+        "B0_cached_mean_mlp": {
+          "run_dir": "D:\\2026研一大作业\\高级人工智能大作业\\NeuroHiera\\runs\\Peptide_B0_cached_mean_mlp_seed42",
+          "summary_sha256": "ef6d84a2f16960bff12b15635a79186bbcb64c381c50113252439bca99add91e",
+          "max_probability_abs_diff": 1.1102230246251565e-16
+        },
+        "B0_residue_mean_mlp": {
+          "run_dir": "D:\\2026研一大作业\\高级人工智能大作业\\NeuroHiera\\runs\\Peptide_B0_residue_mean_mlp_seed42",
+          "summary_sha256": "fd1863ff258509b2e31c37031f5a0bc6fcf5640a2c55b8d73034cd2526536b31",
+          "max_probability_abs_diff": 1.1102230246251565e-16
+        }
+      }
+    },
+    "Protein": {
+      "rows": 1240,
+      "residues": 291014,
+      "mean_feature_shape": [
+        1240,
+        640
+      ],
+      "longest_length": 1487,
+      "longest_windows": [
+        [
+          0,
+          1000
+        ],
+        [
+          750,
+          1487
+        ]
+      ],
+      "cache_provenance": {
+        "path": "D:\\2026研一大作业\\高级人工智能大作业\\NeuroHiera\\cache\\esm2_fp32_w1000_s750_v1\\indices\\Protein_train.json",
+        "sha256_bytes": "1e5a1516fd7e4ae71c472fb29ab53dd84e16c1722b3700ca7dfea6b360f50992",
+        "format": "per_residue_npy_index",
+        "embedding_config_sha256": "4b64d1c641ab6f2e4ea51c89730a51cc6dfe2170bb5f3b1c334466770ddae1a9",
+        "rows": 1240,
+        "feature_dim": 640
+      },
+      "baseline_runs": {
+        "B0_cached_mean_mlp": {
+          "run_dir": "D:\\2026研一大作业\\高级人工智能大作业\\NeuroHiera\\runs\\Protein_B0_cached_mean_mlp_seed42",
+          "summary_sha256": "80e5edd1dce5ef368d095957877d99fc7a7fa0acaae9be3714e41bb0b658f3da",
+          "max_probability_abs_diff": 1.1102230246251565e-16
+        },
+        "B0_residue_mean_mlp": {
+          "run_dir": "D:\\2026研一大作业\\高级人工智能大作业\\NeuroHiera\\runs\\Protein_B0_residue_mean_mlp_seed42",
+          "summary_sha256": "60bc4693555a9f1ceb90e3dd6877266b3c9b213cf878b0f683a8fed2acf127bb",
+          "max_probability_abs_diff": 1.1102230246251565e-16
+        }
+      }
+    },
+    "Combined": {
+      "rows": 2643,
+      "residues": 336538,
+      "mean_feature_shape": [
+        2643,
+        640
+      ],
+      "longest_length": 1487,
+      "longest_windows": [
+        [
+          0,
+          1000
+        ],
+        [
+          750,
+          1487
+        ]
+      ],
+      "cache_provenance": {
+        "path": "D:\\2026研一大作业\\高级人工智能大作业\\NeuroHiera\\cache\\esm2_fp32_w1000_s750_v1\\indices\\Combined_train.json",
+        "sha256_bytes": "681e02af3bc17fc858214ead17d6fe34498a8eb64523cdfc5962eab0200e879b",
+        "format": "per_residue_npy_index",
+        "embedding_config_sha256": "4b64d1c641ab6f2e4ea51c89730a51cc6dfe2170bb5f3b1c334466770ddae1a9",
+        "rows": 2643,
+        "feature_dim": 640
+      },
+      "baseline_runs": {
+        "B0_cached_mean_mlp": {
+          "run_dir": "D:\\2026研一大作业\\高级人工智能大作业\\NeuroHiera\\runs\\Combined_B0_cached_mean_mlp_seed42",
+          "summary_sha256": "1abd92d899ac9a75cb421c081a33cb3dbc3465914f83daa67818692537975d27",
+          "max_probability_abs_diff": 1.1102230246251565e-16
+        },
+        "B0_residue_mean_mlp": {
+          "run_dir": "D:\\2026研一大作业\\高级人工智能大作业\\NeuroHiera\\runs\\Combined_B0_residue_mean_mlp_seed42",
+          "summary_sha256": "1b65ce4787bb7872885b5bc27b84705ef8264686a35a03e1dba437837d684e10",
+          "max_probability_abs_diff": 1.1102230246251565e-16
+        }
+      }
+    }
+  },
+  "independent_test_loaded": false,
+  "embedding_config_sha256": "4b64d1c641ab6f2e4ea51c89730a51cc6dfe2170bb5f3b1c334466770ddae1a9",
+  "unique_sequences": 2643,
+  "combined_reuses_identical_source_embeddings": true,
+  "source_hashes": {
+    "src/__init__.py": "a0d2ba62b8f61dfcf2cba89fec2410a4cc3478233aaf2f3b125618c6be33076c",
+    "src/data.py": "5d87cb299f1c8b0454b458d8fafa8a40c4bad1f4d7c6569094345470f2f5a0db",
+    "src/engine.py": "faac86fe934a78aa2456556fc24ff16cce6f6bbaeb9a2dee7dbdf1ce1e30d318",
+    "src/features.py": "6cfac98491c7cd1f5720122d8f350689cc576a419585f41a20be27ed54e928f1",
+    "src/metrics.py": "095776e0040a722a675340526a210cd2d9c0a460e9a79c5a9ee5e3d51779a11a",
+    "src/models.py": "cca983ff78e9680a68f333d06895a49ef1a3cb0436ba5efbd3dbf4ddaf506354",
+    "src/utils.py": "50631cb94429e2dff9af39d87d270a3fbc282c58828406304df585a6f2b671a3",
+    "scripts/audit_data.py": "8a4b9b8349ebf28eff3270377e9dad98fbcef741cd3be4cb6fe4caea4e597ac4",
+    "scripts/check_environment.py": "891717659414b3801243a95274df7e4cb92bfdee7edf1651e3cda9647179d4b4",
+    "scripts/extract_residue_embeddings.py": "31bfddeb647878eb3656c106dc2f9be18c512192273f94eb168986daf52b4714",
+    "scripts/prepare_data.py": "cfbc73a98a87f32b08aa9b9a497c14818782c0836bbe5bc1ef9111e8f4f9d0ff",
+    "scripts/train.py": "89218891f268e64599cc1d75b3513f274f63490e594ff4a563b5b9f905550693",
+    "scripts/verify_run.py": "386daea793f9309998fdb58862aa1914106ed79bbbd9ea12b145d58e928f57df",
+    "scripts/verify_stage1.py": "23d9bf7228e56321580aea62d68090b48f55e39ca711d4259aed4cd0aa5e330b",
+    "scripts/verify_stage3.py": "388c456f1cdcdb2f5f04b6191b99647b672794240670ff4b8679f70f0c7d0283",
+    "tests/test_stage1.py": "d85a467ad84fced24c35548dab9f2983da0e237ffc91e1ebd8690a2926c47ab8",
+    "tests/test_stage3.py": "c4186e0a554a535ded11fe6d9d51d638b5870c285eceaf941c49bb7c72cd4da1",
+    "configs/baseline.json": "478a578f74bbf04f15fa52bcc321cb00d6701d933ac04dd46a3642caab63770d",
+    "configs/embedding.json": "4b64d1c641ab6f2e4ea51c89730a51cc6dfe2170bb5f3b1c334466770ddae1a9",
+    "configs/protocol.json": "320da368f6c66283b834e921c0ce09947652d832c50200f38e6b089e131048ed"
+  }
+}

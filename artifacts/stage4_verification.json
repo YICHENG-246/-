@@ -1,0 +1,161 @@
+{
+  "created_at": "2026-11-12T20:40:10+08:00",
+  "status": "passed",
+  "tests_run": 23,
+  "datasets": {
+    "Protein": {
+      "run_dir": "D:\\2026研一大作业\\高级人工智能大作业\\NeuroHiera\\runs\\Protein_V1_local_seed42",
+      "summary_sha256": "110841f51c57327de87e75e8e9c2b50500bc33177c7b398e2c20ad589a3f6a05",
+      "verification": {
+        "created_at": "2026-11-12T20:40:16+08:00",
+        "status": "PASSED",
+        "dataset": "Protein",
+        "model_id": "V1_local",
+        "is_smoke_run": false,
+        "n_verified_samples": 1240,
+        "folds_verified": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "global_max_probability_abs_diff": 1.1102230246251565e-16,
+        "recomputed_oof_metrics": {
+          "accuracy": 0.8516129032258064,
+          "sensitivity": 0.8419354838709677,
+          "specificity": 0.8612903225806452,
+          "mcc": 0.7033575611030467,
+          "auc": 0.911462018730489,
+          "threshold": 0.5,
+          "tn": 534,
+          "fp": 86,
+          "fn": 98,
+          "tp": 522,
+          "n_samples": 1240,
+          "n_pos": 620,
+          "n_neg": 620
+        },
+        "independent_test_untouched": true
+      },
+      "delta_vs_residue_mean_baseline": {
+        "accuracy": -0.010483870967741948,
+        "sensitivity": -0.011290322580645218,
+        "specificity": -0.009677419354838679,
+        "mcc": -0.020949993673302636,
+        "auc": -0.019732049947970842
+      },
+      "peak_cuda_memory_bytes": 783173632,
+      "trainable_params": 617489
+    },
+    "Peptide": {
+      "run_dir": "D:\\2026研一大作业\\高级人工智能大作业\\NeuroHiera\\runs\\Peptide_V1_local_seed42",
+      "summary_sha256": "913e0cea03eed91252e729877a65b7fff651bafd0da8ffa512134352810d2983",
+      "verification": {
+        "created_at": "2026-11-12T20:40:20+08:00",
+        "status": "PASSED",
+        "dataset": "Peptide",
+        "model_id": "V1_local",
+        "is_smoke_run": false,
+        "n_verified_samples": 1403,
+        "folds_verified": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "global_max_probability_abs_diff": 1.1102230246251565e-16,
+        "recomputed_oof_metrics": {
+          "accuracy": 0.8909479686386315,
+          "sensitivity": 0.8987161198288159,
+          "specificity": 0.8831908831908832,
+          "mcc": 0.7819944078589391,
+          "auc": 0.9425586565386852,
+          "threshold": 0.5,
+          "tn": 620,
+          "fp": 82,
+          "fn": 71,
+          "tp": 630,
+          "n_samples": 1403,
+          "n_pos": 701,
+          "n_neg": 702
+        },
+        "independent_test_untouched": true
+      },
+      "delta_vs_residue_mean_baseline": {
+        "accuracy": 0.0035637918745544672,
+        "sensitivity": 0.014265335235377985,
+        "specificity": -0.00712250712250706,
+        "mcc": 0.007214488496862459,
+        "auc": -0.005472442704967606
+      },
+      "peak_cuda_memory_bytes": 101307392,
+      "trainable_params": 617489
+    },
+    "Combined": {
+      "run_dir": "D:\\2026研一大作业\\高级人工智能大作业\\NeuroHiera\\runs\\Combined_V1_local_seed42",
+      "summary_sha256": "bfb62337355408663b7ea77e24679c607f1b8f2737f131343c804a9a5c0a78d7",
+      "verification": {
+        "created_at": "2026-11-12T20:40:30+08:00",
+        "status": "PASSED",
+        "dataset": "Combined",
+        "model_id": "V1_local",
+        "is_smoke_run": false,
+        "n_verified_samples": 2643,
+        "folds_verified": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "global_max_probability_abs_diff": 1.1102230246251565e-16,
+        "recomputed_oof_metrics": {
+          "accuracy": 0.853953840332955,
+          "sensitivity": 0.8508705526116578,
+          "specificity": 0.857034795763994,
+          "mcc": 0.7079199417878931,
+          "auc": 0.9276455855086174,
+          "threshold": 0.5,
+          "tn": 1133,
+          "fp": 189,
+          "fn": 197,
+          "tp": 1124,
+          "n_samples": 2643,
+          "n_pos": 1321,
+          "n_neg": 1322
+        },
+        "independent_test_untouched": true
+      },
+      "delta_vs_residue_mean_baseline": {
+        "accuracy": -0.020431328036322416,
+        "sensitivity": -0.010598031794095464,
+        "specificity": -0.030257186081694365,
+        "mcc": -0.041095863841755675,
+        "auc": -0.01217616966012769
+      },
+      "peak_cuda_memory_bytes": 783173632,
+      "trainable_params": 617489
+    }
+  },
+  "source_hashes": {
+    "src/__init__.py": "a0d2ba62b8f61dfcf2cba89fec2410a4cc3478233aaf2f3b125618c6be33076c",
+    "src/data.py": "5d87cb299f1c8b0454b458d8fafa8a40c4bad1f4d7c6569094345470f2f5a0db",
+    "src/engine.py": "faac86fe934a78aa2456556fc24ff16cce6f6bbaeb9a2dee7dbdf1ce1e30d318",
+    "src/features.py": "6cfac98491c7cd1f5720122d8f350689cc576a419585f41a20be27ed54e928f1",
+    "src/layers.py": "d0e29bba43b9350665951c51e8447fc6129cc9277ac3563f06a31749cbe7ba0f",
+    "src/local_data.py": "a7ed12924827087ba46721030a453dd0c9d97c44b82db59e7bf489405355bc35",
+    "src/local_engine.py": "4c2057e3f65095d2946245d6bbc7a88cd08c1977f35801c8f3b45b3f7bac0e88",
+    "src/metrics.py": "095776e0040a722a675340526a210cd2d9c0a460e9a79c5a9ee5e3d51779a11a",
+    "src/models.py": "79276d1e3da78858276a24d0d96fcc839f380d80dc614b01992ffb22f800f9d8",
+    "src/utils.py": "50631cb94429e2dff9af39d87d270a3fbc282c58828406304df585a6f2b671a3",
+    "scripts/train.py": "ed4aee0181f45df18e890f8687a535fb475879c373e9a1ef815760beb44b76a8",
+    "configs/neurohiera.json": "4624db2113be051a7f7a82c40124c502ad3ef5da0027411420880445f521dfe9",
+    "configs/residue_properties.json": "4d91e93a888469b9698781161c8125b9085dbbe56b1813cae1c6711874d28e1f",
+    "configs/embedding.json": "4b64d1c641ab6f2e4ea51c89730a51cc6dfe2170bb5f3b1c334466770ddae1a9",
+    "artifacts/protocol_lock.json": "33c1277db9d9f56c0231f19eefaced36bd61c03a4e4c8cac115b14489443cf04"
+  },
+  "independent_test_evaluated": false,
+  "source_archive": "D:\\2026研一大作业\\高级人工智能大作业\\NeuroHiera\\artifacts\\stage4_source"
+}

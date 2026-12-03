@@ -1,0 +1,20 @@
+{
+  "plan_sha256": "c75c4d0845f8196cb38b34ac1900e9169fe3d86f841ed7195aa210c76a365150",
+  "file_hashes": {
+    "runs/final/B0_residue_mean_mlp_seed42/Protein/model.pt": "59cecf030a2fb78c0aaa28f19fbe90f403a4fd1e01e6f2faf29903e4262939ff",
+    "runs/final/B0_residue_mean_mlp_seed42/Protein/scaler.joblib": "1e8c377c5b17c2571633e7c7c7a9364bacfb78839389fb4cd47e6044d06899e1",
+    "runs/final/B0_residue_mean_mlp_seed42/Protein/history.csv": "d2c72f6470c6803821828838ca849d89c19152f67db5b647d271d0af6322a267",
+    "runs/final/B0_residue_mean_mlp_seed42/Protein/preprocessing.json": "d1c05788846a4d6e31ba9cd52f023475d7d99988ec96f412e1b08a321e406505",
+    "runs/final/B0_residue_mean_mlp_seed42/Protein/training_complete.json": "196742da993b628cdf34c7763341980926623cdebef5ea44592bb37dfc950c32",
+    "runs/final/B0_residue_mean_mlp_seed42/Peptide/model.pt": "a11606dd42ae14a23996901e2933c4aac5ce9a8ef523e553528dbae7d65f5438",
+    "runs/final/B0_residue_mean_mlp_seed42/Peptide/scaler.joblib": "0d73cc48a4fe8b117cae14a2ec5c5c53a324c6b8ad849c35b1290a3ae480ce5f",
+    "runs/final/B0_residue_mean_mlp_seed42/Peptide/history.csv": "630b1ff009eb1e4c81240f9fe72dc85347ecdbc222dcc5b8ccfa4476fcebb18f",
+    "runs/final/B0_residue_mean_mlp_seed42/Peptide/preprocessing.json": "ad932f5f830e35dc5c7114b7c68229bbebc7683ed32ec23c59e75f628a95f071",
+    "runs/final/B0_residue_mean_mlp_seed42/Peptide/training_complete.json": "ce3d6296967073d0ff10f8e4d3b856c8946528eaca975898ab6e1b0c8cb4bf8c",
+    "runs/final/B0_residue_mean_mlp_seed42/Combined/model.pt": "de45e5ceccaefb986cc8f626847d4a00775bf7c8b8d6a9ec86514348fab78aaf",
+    "runs/final/B0_residue_mean_mlp_seed42/Combined/scaler.joblib": "344aae56bbb23bb93fa10ad410073a5b5a1a81aa18c0b876b47a442329f21869",
+    "runs/final/B0_residue_mean_mlp_seed42/Combined/history.csv": "a1d42e7f2e62303b644b773803fa69dd583c35f46528096fbd635c15f697dd34",
+    "runs/final/B0_residue_mean_mlp_seed42/Combined/preprocessing.json": "400cc0996d1e93bcfa8ed388486832c7ba0168cd3de7b7a9510059f310192d3d",
+    "runs/final/B0_residue_mean_mlp_seed42/Combined/training_complete.json": "bc5a171688693ac542ba98beec647b7f7b01adb9de828d9b882ef62aadb12fc0"
+  }
+}

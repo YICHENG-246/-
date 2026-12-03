@@ -1,0 +1,102 @@
+2026-12-01T17:46:07+08:00 START 1/12 V9_Local Combined fold=1
+2026-12-01T17:46:22+08:00 V9_Local Combined: equivalent CUDA input cache=True
+2026-12-01T17:47:31+08:00 V9_Local Combined outer=1 inner=1 best_epoch=12 seconds=69.0
+2026-12-01T17:48:35+08:00 V9_Local Combined outer=1 inner=2 best_epoch=11 seconds=132.8
+2026-12-01T17:49:25+08:00 V9_Local Combined outer=1 inner=3 best_epoch=7 seconds=182.8
+2026-12-01T17:50:58+08:00 V9_Local Combined outer=1 inner=4 best_epoch=24 seconds=275.4
+2026-12-01T17:52:01+08:00 V9_Local Combined outer=1 inner=5 best_epoch=10 seconds=338.2
+2026-12-01T17:52:05+08:00 DONE v9_ablation_local_Combined_20261201_fold1 seconds=357.8
+2026-12-01T17:52:05+08:00 START 2/12 V9_Local Combined fold=2
+2026-12-01T17:52:18+08:00 V9_Local Combined: equivalent CUDA input cache=True
+2026-12-01T17:53:26+08:00 V9_Local Combined outer=2 inner=1 best_epoch=10 seconds=67.9
+2026-12-01T17:54:15+08:00 V9_Local Combined outer=2 inner=2 best_epoch=5 seconds=117.1
+2026-12-01T17:55:22+08:00 V9_Local Combined outer=2 inner=3 best_epoch=15 seconds=184.5
+2026-12-01T17:56:35+08:00 V9_Local Combined outer=2 inner=4 best_epoch=16 seconds=257.3
+2026-12-01T17:57:56+08:00 V9_Local Combined outer=2 inner=5 best_epoch=15 seconds=337.7
+2026-12-01T17:58:00+08:00 DONE v9_ablation_local_Combined_20261201_fold2 seconds=355.1
+2026-12-01T17:58:00+08:00 START 3/12 V9_Local Combined fold=3
+2026-12-01T17:58:15+08:00 V9_Local Combined: equivalent CUDA input cache=True
+2026-12-01T17:59:07+08:00 V9_Local Combined outer=3 inner=1 best_epoch=3 seconds=51.6
+2026-12-01T18:00:01+08:00 V9_Local Combined outer=3 inner=2 best_epoch=5 seconds=106.4
+2026-12-01T18:00:57+08:00 V9_Local Combined outer=3 inner=3 best_epoch=4 seconds=161.7
+2026-12-01T18:01:57+08:00 V9_Local Combined outer=3 inner=4 best_epoch=8 seconds=222.6
+2026-12-01T18:03:03+08:00 V9_Local Combined outer=3 inner=5 best_epoch=11 seconds=288.3
+2026-12-01T18:03:06+08:00 DONE v9_ablation_local_Combined_20261201_fold3 seconds=306.9
+2026-12-01T18:03:06+08:00 START 4/12 V9_Local Combined fold=4
+2026-12-01T18:03:19+08:00 V9_Local Combined: equivalent CUDA input cache=True
+2026-12-01T18:05:30+08:00 SKIP complete v9_ablation_local_Combined_20261201_fold1
+2026-12-01T18:05:30+08:00 SKIP complete v9_ablation_local_Combined_20261201_fold2
+2026-12-01T18:05:30+08:00 SKIP complete v9_ablation_local_Combined_20261201_fold3
+2026-12-01T18:05:30+08:00 REMOVE incomplete v9_ablation_local_Combined_20261201_fold4
+2026-12-01T18:05:30+08:00 START 4/12 V9_Local Combined fold=4
+2026-12-01T18:05:43+08:00 V9_Local Combined: equivalent CUDA input cache=True
+2026-12-01T18:07:30+08:00 V9_Local Combined outer=4 inner=1 best_epoch=23 seconds=106.4
+2026-12-01T18:08:29+08:00 V9_Local Combined outer=4 inner=2 best_epoch=7 seconds=165.4
+2026-12-01T18:09:38+08:00 V9_Local Combined outer=4 inner=3 best_epoch=11 seconds=234.5
+2026-12-01T18:11:48+08:00 V9_Local Combined outer=4 inner=4 best_epoch=33 seconds=364.0
+2026-12-01T18:13:12+08:00 V9_Local Combined outer=4 inner=5 best_epoch=16 seconds=448.4
+2026-12-01T18:13:15+08:00 DONE v9_ablation_local_Combined_20261201_fold4 seconds=465.4
+2026-12-01T18:13:15+08:00 START 5/12 V9_Local Combined fold=5
+2026-12-01T18:13:28+08:00 V9_Local Combined: equivalent CUDA input cache=True
+2026-12-01T18:14:11+08:00 V9_Local Combined outer=5 inner=1 best_epoch=4 seconds=42.8
+2026-12-01T18:14:58+08:00 V9_Local Combined outer=5 inner=2 best_epoch=6 seconds=90.2
+2026-12-01T18:15:48+08:00 V9_Local Combined outer=5 inner=3 best_epoch=8 seconds=139.6
+2026-12-01T18:16:43+08:00 V9_Local Combined outer=5 inner=4 best_epoch=9 seconds=194.9
+2026-12-01T18:17:27+08:00 V9_Local Combined outer=5 inner=5 best_epoch=3 seconds=238.5
+2026-12-01T18:17:30+08:00 DONE v9_ablation_local_Combined_20261201_fold5 seconds=254.7
+2026-12-01T18:17:30+08:00 START 6/12 V9_LocalFiLM Combined fold=1
+2026-12-01T18:17:42+08:00 V9_LocalFiLM Combined: equivalent CUDA input cache=True
+2026-12-01T18:18:37+08:00 V9_LocalFiLM Combined outer=1 inner=1 best_epoch=9 seconds=55.0
+2026-12-01T18:19:30+08:00 V9_LocalFiLM Combined outer=1 inner=2 best_epoch=11 seconds=107.5
+2026-12-01T18:20:18+08:00 V9_LocalFiLM Combined outer=1 inner=3 best_epoch=7 seconds=156.1
+2026-12-01T18:21:27+08:00 V9_LocalFiLM Combined outer=1 inner=4 best_epoch=18 seconds=225.2
+2026-12-01T18:22:21+08:00 V9_LocalFiLM Combined outer=1 inner=5 best_epoch=10 seconds=279.2
+2026-12-01T18:22:24+08:00 DONE v9_ablation_localfilm_Combined_20261201_fold1 seconds=294.2
+2026-12-01T18:22:24+08:00 START 7/12 V9_LocalFiLM Combined fold=2
+2026-12-01T18:22:36+08:00 V9_LocalFiLM Combined: equivalent CUDA input cache=True
+2026-12-01T18:23:29+08:00 V9_LocalFiLM Combined outer=2 inner=1 best_epoch=10 seconds=53.1
+2026-12-01T18:24:23+08:00 V9_LocalFiLM Combined outer=2 inner=2 best_epoch=5 seconds=107.0
+2026-12-01T18:25:44+08:00 V9_LocalFiLM Combined outer=2 inner=3 best_epoch=15 seconds=188.1
+2026-12-01T18:26:48+08:00 V9_LocalFiLM Combined outer=2 inner=4 best_epoch=9 seconds=252.2
+2026-12-01T18:27:57+08:00 V9_LocalFiLM Combined outer=2 inner=5 best_epoch=10 seconds=321.2
+2026-12-01T18:28:00+08:00 DONE v9_ablation_localfilm_Combined_20261201_fold2 seconds=336.0
+2026-12-01T18:28:00+08:00 START 8/12 V9_LocalFiLM Combined fold=3
+2026-12-01T18:28:13+08:00 V9_LocalFiLM Combined: equivalent CUDA input cache=True
+2026-12-01T18:29:02+08:00 V9_LocalFiLM Combined outer=3 inner=1 best_epoch=3 seconds=48.3
+2026-12-01T18:30:06+08:00 V9_LocalFiLM Combined outer=3 inner=2 best_epoch=7 seconds=112.4
+2026-12-01T18:30:57+08:00 V9_LocalFiLM Combined outer=3 inner=3 best_epoch=4 seconds=163.7
+2026-12-01T18:31:57+08:00 V9_LocalFiLM Combined outer=3 inner=4 best_epoch=8 seconds=223.6
+2026-12-01T18:32:55+08:00 V9_LocalFiLM Combined outer=3 inner=5 best_epoch=8 seconds=282.2
+2026-12-01T18:32:59+08:00 DONE v9_ablation_localfilm_Combined_20261201_fold3 seconds=298.3
+2026-12-01T18:32:59+08:00 START 9/12 V9_LocalFiLM Combined fold=4
+2026-12-01T18:33:14+08:00 V9_LocalFiLM Combined: equivalent CUDA input cache=True
+2026-12-01T18:34:18+08:00 V9_LocalFiLM Combined outer=4 inner=1 best_epoch=10 seconds=63.9
+2026-12-01T18:35:14+08:00 V9_LocalFiLM Combined outer=4 inner=2 best_epoch=7 seconds=119.6
+2026-12-01T18:36:13+08:00 V9_LocalFiLM Combined outer=4 inner=3 best_epoch=11 seconds=179.3
+2026-12-01T18:37:41+08:00 V9_LocalFiLM Combined outer=4 inner=4 best_epoch=23 seconds=267.4
+2026-12-01T18:38:55+08:00 V9_LocalFiLM Combined outer=4 inner=5 best_epoch=16 seconds=341.0
+2026-12-01T18:38:58+08:00 DONE v9_ablation_localfilm_Combined_20261201_fold4 seconds=359.4
+2026-12-01T18:38:58+08:00 START 10/12 V9_LocalFiLM Combined fold=5
+2026-12-01T18:39:12+08:00 V9_LocalFiLM Combined: equivalent CUDA input cache=True
+2026-12-01T18:39:56+08:00 V9_LocalFiLM Combined outer=5 inner=1 best_epoch=4 seconds=44.5
+2026-12-01T18:40:45+08:00 V9_LocalFiLM Combined outer=5 inner=2 best_epoch=6 seconds=93.6
+2026-12-01T18:41:41+08:00 V9_LocalFiLM Combined outer=5 inner=3 best_epoch=9 seconds=149.5
+2026-12-01T18:42:38+08:00 V9_LocalFiLM Combined outer=5 inner=4 best_epoch=9 seconds=205.9
+2026-12-01T18:43:21+08:00 V9_LocalFiLM Combined outer=5 inner=5 best_epoch=3 seconds=249.2
+2026-12-01T18:43:24+08:00 DONE v9_ablation_localfilm_Combined_20261201_fold5 seconds=265.9
+2026-12-01T18:43:24+08:00 START 11/12 Anchor_1Hidden_matched_to_Std_head Combined fold=4
+2026-12-01T18:43:36+08:00 V9_Anchor Combined: equivalent CUDA input cache=True
+2026-12-01T18:44:07+08:00 V9_Anchor Combined outer=4 inner=1 best_epoch=20 seconds=30.9
+2026-12-01T18:44:32+08:00 V9_Anchor Combined outer=4 inner=2 best_epoch=14 seconds=55.6
+2026-12-01T18:45:00+08:00 V9_Anchor Combined outer=4 inner=3 best_epoch=16 seconds=83.4
+2026-12-01T18:45:35+08:00 V9_Anchor Combined outer=4 inner=4 best_epoch=25 seconds=118.9
+2026-12-01T18:46:04+08:00 V9_Anchor Combined outer=4 inner=5 best_epoch=18 seconds=148.2
+2026-12-01T18:46:06+08:00 DONE v9_ablation_anchor1h_Combined_20261201_fold4 seconds=162.2
+2026-12-01T18:46:06+08:00 START 12/12 Anchor_1Hidden_matched_to_Std_head Combined fold=5
+2026-12-01T18:46:16+08:00 V9_Anchor Combined: equivalent CUDA input cache=True
+2026-12-01T18:46:32+08:00 V9_Anchor Combined outer=5 inner=1 best_epoch=5 seconds=16.6
+2026-12-01T18:46:51+08:00 V9_Anchor Combined outer=5 inner=2 best_epoch=6 seconds=35.7
+2026-12-01T18:47:15+08:00 V9_Anchor Combined outer=5 inner=3 best_epoch=12 seconds=59.4
+2026-12-01T18:47:37+08:00 V9_Anchor Combined outer=5 inner=4 best_epoch=12 seconds=81.4
+2026-12-01T18:47:55+08:00 V9_Anchor Combined outer=5 inner=5 best_epoch=5 seconds=99.0
+2026-12-01T18:47:56+08:00 DONE v9_ablation_anchor1h_Combined_20261201_fold5 seconds=110.3

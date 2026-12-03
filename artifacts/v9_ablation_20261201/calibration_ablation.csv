@@ -1,0 +1,10 @@
+dataset,variant,aggregation,accuracy,sensitivity,specificity,mcc,auc
+Protein,V9_Anchor,mean_logit_then_sigmoid,0.86290323,0.85322581,0.87258065,0.72594244,0.92716441
+Protein,V9_Anchor,member_probability_mean,0.86209677,0.85000000,0.87419355,0.72440559,0.93007544
+Protein,V9_Anchor,temperature_calibrated_mean,0.86209677,0.85161290,0.87258065,0.72435280,0.92837409
+Peptide,V9_Std,mean_logit_then_sigmoid,0.90021383,0.90442225,0.89601140,0.80045805,0.95674271
+Peptide,V9_Std,member_probability_mean,0.89807555,0.90584879,0.89031339,0.79625118,0.95599896
+Peptide,V9_Std,temperature_calibrated_mean,0.89878831,0.90442225,0.89316239,0.79763003,0.95609853
+Combined,V9_Anchor,mean_logit_then_sigmoid,0.87892546,0.87282362,0.88502269,0.75790534,0.93972556
+Combined,V9_Anchor,member_probability_mean,0.87816875,0.87055261,0.88577912,0.75642270,0.94136783
+Combined,V9_Anchor,temperature_calibrated_mean,0.87930382,0.87282362,0.88577912,0.75866921,0.94254341

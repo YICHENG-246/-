@@ -1,0 +1,10 @@
+{
+  "model_id": "V1_local",
+  "architecture": "LocalResidueCNN",
+  "model_params": {"input_dim": 640, "hidden_dim": 192, "aa_embedding_dim": 16, "attribute_dim": 8, "num_blocks": 2, "kernel_sizes": [3, 7, 15], "head_dims": [128, 64], "dropout": 0.3},
+  "feature_source": "locked_stage3_float32_residue_cache",
+  "preprocessing": "learned_per_residue_LayerNorm; no population scaler; fixed residue attributes",
+  "training": {"seed": 42, "n_splits": 5, "optimizer": "AdamW", "learning_rate": 0.001, "weight_decay": 0.0001, "effective_batch_size": 64, "micro_batch_size": 16, "max_epochs": 100, "loss": "BCEWithLogitsLoss", "threshold": 0.5, "early_stopping": {"monitor": "validation_auc", "mode": "max", "patience": 15, "min_delta": 0.000001}, "precision": "float32", "num_workers": 0},
+  "smoke_test": {"max_folds": 2, "max_epochs": 3},
+  "independent_test_enabled": false
+}

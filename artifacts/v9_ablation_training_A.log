@@ -1,0 +1,170 @@
+2026-12-01T17:46:04+08:00 REMOVE incomplete v9_ablation_local_Protein_20261201_fold1
+2026-12-01T17:46:05+08:00 START 1/20 V9_Local Protein fold=1
+2026-12-01T17:46:11+08:00 V9_Local Protein: equivalent CUDA input cache=True
+2026-12-01T17:46:34+08:00 V9_Local Protein outer=1 inner=1 best_epoch=3 seconds=22.8
+2026-12-01T17:46:58+08:00 V9_Local Protein outer=1 inner=2 best_epoch=5 seconds=46.9
+2026-12-01T17:47:35+08:00 V9_Local Protein outer=1 inner=3 best_epoch=16 seconds=84.2
+2026-12-01T17:48:17+08:00 V9_Local Protein outer=1 inner=4 best_epoch=19 seconds=125.6
+2026-12-01T17:48:59+08:00 V9_Local Protein outer=1 inner=5 best_epoch=22 seconds=167.8
+2026-12-01T17:49:01+08:00 DONE v9_ablation_local_Protein_20261201_fold1 seconds=176.1
+2026-12-01T17:49:01+08:00 START 2/20 V9_Local Protein fold=2
+2026-12-01T17:49:07+08:00 V9_Local Protein: equivalent CUDA input cache=True
+2026-12-01T17:49:32+08:00 V9_Local Protein outer=2 inner=1 best_epoch=6 seconds=24.4
+2026-12-01T17:49:54+08:00 V9_Local Protein outer=2 inner=2 best_epoch=5 seconds=46.9
+2026-12-01T17:50:24+08:00 V9_Local Protein outer=2 inner=3 best_epoch=11 seconds=76.7
+2026-12-01T17:50:56+08:00 V9_Local Protein outer=2 inner=4 best_epoch=11 seconds=108.7
+2026-12-01T17:51:53+08:00 V9_Local Protein outer=2 inner=5 best_epoch=31 seconds=166.1
+2026-12-01T17:51:55+08:00 DONE v9_ablation_local_Protein_20261201_fold2 seconds=174.2
+2026-12-01T17:51:55+08:00 START 3/20 V9_Local Protein fold=3
+2026-12-01T17:52:03+08:00 V9_Local Protein: equivalent CUDA input cache=True
+2026-12-01T17:52:36+08:00 V9_Local Protein outer=3 inner=1 best_epoch=11 seconds=33.6
+2026-12-01T17:53:10+08:00 V9_Local Protein outer=3 inner=2 best_epoch=10 seconds=67.6
+2026-12-01T17:54:02+08:00 V9_Local Protein outer=3 inner=3 best_epoch=26 seconds=119.1
+2026-12-01T17:54:26+08:00 V9_Local Protein outer=3 inner=4 best_epoch=6 seconds=143.1
+2026-12-01T17:55:16+08:00 V9_Local Protein outer=3 inner=5 best_epoch=29 seconds=193.0
+2026-12-01T17:55:17+08:00 DONE v9_ablation_local_Protein_20261201_fold3 seconds=202.2
+2026-12-01T17:55:17+08:00 START 4/20 V9_Local Protein fold=4
+2026-12-01T17:55:23+08:00 V9_Local Protein: equivalent CUDA input cache=True
+2026-12-01T17:55:49+08:00 V9_Local Protein outer=4 inner=1 best_epoch=7 seconds=25.2
+2026-12-01T17:56:12+08:00 V9_Local Protein outer=4 inner=2 best_epoch=6 seconds=48.7
+2026-12-01T17:56:48+08:00 V9_Local Protein outer=4 inner=3 best_epoch=14 seconds=84.4
+2026-12-01T17:57:20+08:00 V9_Local Protein outer=4 inner=4 best_epoch=9 seconds=116.1
+2026-12-01T17:58:38+08:00 V9_Local Protein outer=4 inner=5 best_epoch=42 seconds=194.3
+2026-12-01T17:58:40+08:00 DONE v9_ablation_local_Protein_20261201_fold4 seconds=202.4
+2026-12-01T17:58:40+08:00 START 5/20 V9_Local Protein fold=5
+2026-12-01T17:58:48+08:00 V9_Local Protein: equivalent CUDA input cache=True
+2026-12-01T17:59:25+08:00 V9_Local Protein outer=5 inner=1 best_epoch=13 seconds=37.3
+2026-12-01T18:00:07+08:00 V9_Local Protein outer=5 inner=2 best_epoch=16 seconds=79.0
+2026-12-01T18:00:55+08:00 V9_Local Protein outer=5 inner=3 best_epoch=19 seconds=127.2
+2026-12-01T18:01:28+08:00 V9_Local Protein outer=5 inner=4 best_epoch=12 seconds=160.2
+2026-12-01T18:01:54+08:00 V9_Local Protein outer=5 inner=5 best_epoch=4 seconds=186.0
+2026-12-01T18:01:56+08:00 DONE v9_ablation_local_Protein_20261201_fold5 seconds=196.0
+2026-12-01T18:01:56+08:00 START 6/20 V9_LocalFiLM Protein fold=1
+2026-12-01T18:02:04+08:00 V9_LocalFiLM Protein: equivalent CUDA input cache=True
+2026-12-01T18:02:28+08:00 V9_LocalFiLM Protein outer=1 inner=1 best_epoch=3 seconds=24.3
+2026-12-01T18:02:54+08:00 V9_LocalFiLM Protein outer=1 inner=2 best_epoch=5 seconds=49.8
+2026-12-01T18:03:27+08:00 V9_LocalFiLM Protein outer=1 inner=3 best_epoch=12 seconds=83.2
+2026-12-01T18:03:59+08:00 V9_LocalFiLM Protein outer=1 inner=4 best_epoch=7 seconds=115.1
+2026-12-01T18:04:27+08:00 V9_LocalFiLM Protein outer=1 inner=5 best_epoch=5 seconds=143.0
+2026-12-01T18:04:29+08:00 DONE v9_ablation_localfilm_Protein_20261201_fold1 seconds=153.3
+2026-12-01T18:04:29+08:00 START 7/20 V9_LocalFiLM Protein fold=2
+2026-12-01T18:04:35+08:00 V9_LocalFiLM Protein: equivalent CUDA input cache=True
+2026-12-01T18:05:28+08:00 SKIP complete v9_ablation_local_Protein_20261201_fold1
+2026-12-01T18:05:28+08:00 SKIP complete v9_ablation_local_Protein_20261201_fold2
+2026-12-01T18:05:28+08:00 SKIP complete v9_ablation_local_Protein_20261201_fold3
+2026-12-01T18:05:28+08:00 SKIP complete v9_ablation_local_Protein_20261201_fold4
+2026-12-01T18:05:28+08:00 SKIP complete v9_ablation_local_Protein_20261201_fold5
+2026-12-01T18:05:28+08:00 SKIP complete v9_ablation_localfilm_Protein_20261201_fold1
+2026-12-01T18:05:28+08:00 REMOVE incomplete v9_ablation_localfilm_Protein_20261201_fold2
+2026-12-01T18:05:29+08:00 START 7/20 V9_LocalFiLM Protein fold=2
+2026-12-01T18:05:36+08:00 V9_LocalFiLM Protein: equivalent CUDA input cache=True
+2026-12-01T18:06:10+08:00 V9_LocalFiLM Protein outer=2 inner=1 best_epoch=6 seconds=33.9
+2026-12-01T18:06:40+08:00 V9_LocalFiLM Protein outer=2 inner=2 best_epoch=6 seconds=64.0
+2026-12-01T18:07:21+08:00 V9_LocalFiLM Protein outer=2 inner=3 best_epoch=13 seconds=104.7
+2026-12-01T18:08:05+08:00 V9_LocalFiLM Protein outer=2 inner=4 best_epoch=17 seconds=148.8
+2026-12-01T18:08:58+08:00 V9_LocalFiLM Protein outer=2 inner=5 best_epoch=23 seconds=202.0
+2026-12-01T18:09:00+08:00 DONE v9_ablation_localfilm_Protein_20261201_fold2 seconds=211.6
+2026-12-01T18:09:00+08:00 START 8/20 V9_LocalFiLM Protein fold=3
+2026-12-01T18:09:08+08:00 V9_LocalFiLM Protein: equivalent CUDA input cache=True
+2026-12-01T18:09:46+08:00 V9_LocalFiLM Protein outer=3 inner=1 best_epoch=11 seconds=38.0
+2026-12-01T18:10:22+08:00 V9_LocalFiLM Protein outer=3 inner=2 best_epoch=10 seconds=74.3
+2026-12-01T18:11:11+08:00 V9_LocalFiLM Protein outer=3 inner=3 best_epoch=19 seconds=123.2
+2026-12-01T18:11:42+08:00 V9_LocalFiLM Protein outer=3 inner=4 best_epoch=6 seconds=153.4
+2026-12-01T18:12:47+08:00 V9_LocalFiLM Protein outer=3 inner=5 best_epoch=29 seconds=218.4
+2026-12-01T18:12:48+08:00 DONE v9_ablation_localfilm_Protein_20261201_fold3 seconds=228.1
+2026-12-01T18:12:48+08:00 START 9/20 V9_LocalFiLM Protein fold=4
+2026-12-01T18:12:57+08:00 V9_LocalFiLM Protein: equivalent CUDA input cache=True
+2026-12-01T18:13:33+08:00 V9_LocalFiLM Protein outer=4 inner=1 best_epoch=12 seconds=35.9
+2026-12-01T18:13:58+08:00 V9_LocalFiLM Protein outer=4 inner=2 best_epoch=6 seconds=60.8
+2026-12-01T18:14:36+08:00 V9_LocalFiLM Protein outer=4 inner=3 best_epoch=17 seconds=98.8
+2026-12-01T18:15:04+08:00 V9_LocalFiLM Protein outer=4 inner=4 best_epoch=9 seconds=126.8
+2026-12-01T18:15:31+08:00 V9_LocalFiLM Protein outer=4 inner=5 best_epoch=9 seconds=154.5
+2026-12-01T18:15:33+08:00 DONE v9_ablation_localfilm_Protein_20261201_fold4 seconds=165.0
+2026-12-01T18:15:33+08:00 START 10/20 V9_LocalFiLM Protein fold=5
+2026-12-01T18:15:39+08:00 V9_LocalFiLM Protein: equivalent CUDA input cache=True
+2026-12-01T18:16:03+08:00 V9_LocalFiLM Protein outer=5 inner=1 best_epoch=5 seconds=23.5
+2026-12-01T18:16:40+08:00 V9_LocalFiLM Protein outer=5 inner=2 best_epoch=16 seconds=61.1
+2026-12-01T18:17:24+08:00 V9_LocalFiLM Protein outer=5 inner=3 best_epoch=19 seconds=104.8
+2026-12-01T18:17:55+08:00 V9_LocalFiLM Protein outer=5 inner=4 best_epoch=12 seconds=135.8
+2026-12-01T18:18:18+08:00 V9_LocalFiLM Protein outer=5 inner=5 best_epoch=4 seconds=158.7
+2026-12-01T18:18:20+08:00 DONE v9_ablation_localfilm_Protein_20261201_fold5 seconds=166.6
+2026-12-01T18:18:20+08:00 START 11/20 V9_Local Peptide fold=1
+2026-12-01T18:18:24+08:00 V9_Local Peptide: equivalent CUDA input cache=True
+2026-12-01T18:18:48+08:00 V9_Local Peptide outer=1 inner=1 best_epoch=11 seconds=24.5
+2026-12-01T18:19:05+08:00 V9_Local Peptide outer=1 inner=2 best_epoch=3 seconds=41.5
+2026-12-01T18:19:30+08:00 V9_Local Peptide outer=1 inner=3 best_epoch=10 seconds=65.7
+2026-12-01T18:19:52+08:00 V9_Local Peptide outer=1 inner=4 best_epoch=7 seconds=88.6
+2026-12-01T18:20:13+08:00 V9_Local Peptide outer=1 inner=5 best_epoch=5 seconds=109.5
+2026-12-01T18:20:15+08:00 DONE v9_ablation_local_Peptide_20261201_fold1 seconds=114.7
+2026-12-01T18:20:15+08:00 START 12/20 V9_Local Peptide fold=2
+2026-12-01T18:20:19+08:00 V9_Local Peptide: equivalent CUDA input cache=True
+2026-12-01T18:20:42+08:00 V9_Local Peptide outer=2 inner=1 best_epoch=8 seconds=22.8
+2026-12-01T18:21:02+08:00 V9_Local Peptide outer=2 inner=2 best_epoch=5 seconds=42.4
+2026-12-01T18:21:24+08:00 V9_Local Peptide outer=2 inner=3 best_epoch=7 seconds=64.3
+2026-12-01T18:21:48+08:00 V9_Local Peptide outer=2 inner=4 best_epoch=8 seconds=88.4
+2026-12-01T18:22:14+08:00 V9_Local Peptide outer=2 inner=5 best_epoch=12 seconds=115.1
+2026-12-01T18:22:16+08:00 DONE v9_ablation_local_Peptide_20261201_fold2 seconds=121.1
+2026-12-01T18:22:16+08:00 START 13/20 V9_Local Peptide fold=3
+2026-12-01T18:22:21+08:00 V9_Local Peptide: equivalent CUDA input cache=True
+2026-12-01T18:23:19+08:00 V9_Local Peptide outer=3 inner=1 best_epoch=44 seconds=58.0
+2026-12-01T18:23:58+08:00 V9_Local Peptide outer=3 inner=2 best_epoch=19 seconds=97.1
+2026-12-01T18:24:20+08:00 V9_Local Peptide outer=3 inner=3 best_epoch=2 seconds=119.3
+2026-12-01T18:24:55+08:00 V9_Local Peptide outer=3 inner=4 best_epoch=10 seconds=153.8
+2026-12-01T18:25:21+08:00 V9_Local Peptide outer=3 inner=5 best_epoch=7 seconds=180.7
+2026-12-01T18:25:23+08:00 DONE v9_ablation_local_Peptide_20261201_fold3 seconds=187.2
+2026-12-01T18:25:23+08:00 START 14/20 V9_Local Peptide fold=4
+2026-12-01T18:25:28+08:00 V9_Local Peptide: equivalent CUDA input cache=True
+2026-12-01T18:26:06+08:00 V9_Local Peptide outer=4 inner=1 best_epoch=16 seconds=37.9
+2026-12-01T18:26:33+08:00 V9_Local Peptide outer=4 inner=2 best_epoch=7 seconds=65.3
+2026-12-01T18:26:56+08:00 V9_Local Peptide outer=4 inner=3 best_epoch=3 seconds=88.5
+2026-12-01T18:27:28+08:00 V9_Local Peptide outer=4 inner=4 best_epoch=9 seconds=120.0
+2026-12-01T18:28:11+08:00 V9_Local Peptide outer=4 inner=5 best_epoch=19 seconds=163.0
+2026-12-01T18:28:12+08:00 DONE v9_ablation_local_Peptide_20261201_fold4 seconds=169.4
+2026-12-01T18:28:12+08:00 START 15/20 V9_Local Peptide fold=5
+2026-12-01T18:28:17+08:00 V9_Local Peptide: equivalent CUDA input cache=True
+2026-12-01T18:28:46+08:00 V9_Local Peptide outer=5 inner=1 best_epoch=8 seconds=28.8
+2026-12-01T18:29:17+08:00 V9_Local Peptide outer=5 inner=2 best_epoch=9 seconds=59.9
+2026-12-01T18:30:05+08:00 V9_Local Peptide outer=5 inner=3 best_epoch=20 seconds=107.4
+2026-12-01T18:30:28+08:00 V9_Local Peptide outer=5 inner=4 best_epoch=3 seconds=130.0
+2026-12-01T18:30:50+08:00 V9_Local Peptide outer=5 inner=5 best_epoch=3 seconds=152.8
+2026-12-01T18:30:52+08:00 DONE v9_ablation_local_Peptide_20261201_fold5 seconds=159.5
+2026-12-01T18:30:52+08:00 START 16/20 V9_LocalFiLM Peptide fold=1
+2026-12-01T18:30:58+08:00 V9_LocalFiLM Peptide: equivalent CUDA input cache=True
+2026-12-01T18:31:32+08:00 V9_LocalFiLM Peptide outer=1 inner=1 best_epoch=11 seconds=34.1
+2026-12-01T18:31:56+08:00 V9_LocalFiLM Peptide outer=1 inner=2 best_epoch=3 seconds=57.6
+2026-12-01T18:32:25+08:00 V9_LocalFiLM Peptide outer=1 inner=3 best_epoch=8 seconds=86.6
+2026-12-01T18:32:53+08:00 V9_LocalFiLM Peptide outer=1 inner=4 best_epoch=7 seconds=114.8
+2026-12-01T18:33:21+08:00 V9_LocalFiLM Peptide outer=1 inner=5 best_epoch=5 seconds=142.9
+2026-12-01T18:33:23+08:00 DONE v9_ablation_localfilm_Peptide_20261201_fold1 seconds=150.7
+2026-12-01T18:33:23+08:00 START 17/20 V9_LocalFiLM Peptide fold=2
+2026-12-01T18:33:27+08:00 V9_LocalFiLM Peptide: equivalent CUDA input cache=True
+2026-12-01T18:33:57+08:00 V9_LocalFiLM Peptide outer=2 inner=1 best_epoch=8 seconds=29.4
+2026-12-01T18:34:22+08:00 V9_LocalFiLM Peptide outer=2 inner=2 best_epoch=5 seconds=54.8
+2026-12-01T18:34:51+08:00 V9_LocalFiLM Peptide outer=2 inner=3 best_epoch=7 seconds=83.8
+2026-12-01T18:35:18+08:00 V9_LocalFiLM Peptide outer=2 inner=4 best_epoch=8 seconds=111.1
+2026-12-01T18:35:49+08:00 V9_LocalFiLM Peptide outer=2 inner=5 best_epoch=12 seconds=142.1
+2026-12-01T18:35:51+08:00 DONE v9_ablation_localfilm_Peptide_20261201_fold2 seconds=148.4
+2026-12-01T18:35:51+08:00 START 18/20 V9_LocalFiLM Peptide fold=3
+2026-12-01T18:35:55+08:00 V9_LocalFiLM Peptide: equivalent CUDA input cache=True
+2026-12-01T18:36:21+08:00 V9_LocalFiLM Peptide outer=3 inner=1 best_epoch=7 seconds=25.5
+2026-12-01T18:36:55+08:00 V9_LocalFiLM Peptide outer=3 inner=2 best_epoch=14 seconds=59.9
+2026-12-01T18:37:15+08:00 V9_LocalFiLM Peptide outer=3 inner=3 best_epoch=2 seconds=79.7
+2026-12-01T18:37:55+08:00 V9_LocalFiLM Peptide outer=3 inner=4 best_epoch=19 seconds=119.1
+2026-12-01T18:38:21+08:00 V9_LocalFiLM Peptide outer=3 inner=5 best_epoch=7 seconds=145.4
+2026-12-01T18:38:23+08:00 DONE v9_ablation_localfilm_Peptide_20261201_fold3 seconds=151.6
+2026-12-01T18:38:23+08:00 START 19/20 V9_LocalFiLM Peptide fold=4
+2026-12-01T18:38:29+08:00 V9_LocalFiLM Peptide: equivalent CUDA input cache=True
+2026-12-01T18:39:06+08:00 V9_LocalFiLM Peptide outer=4 inner=1 best_epoch=16 seconds=36.8
+2026-12-01T18:39:33+08:00 V9_LocalFiLM Peptide outer=4 inner=2 best_epoch=7 seconds=64.0
+2026-12-01T18:39:54+08:00 V9_LocalFiLM Peptide outer=4 inner=3 best_epoch=3 seconds=85.1
+2026-12-01T18:40:22+08:00 V9_LocalFiLM Peptide outer=4 inner=4 best_epoch=9 seconds=112.9
+2026-12-01T18:40:59+08:00 V9_LocalFiLM Peptide outer=4 inner=5 best_epoch=17 seconds=150.2
+2026-12-01T18:41:01+08:00 DONE v9_ablation_localfilm_Peptide_20261201_fold4 seconds=158.1
+2026-12-01T18:41:01+08:00 START 20/20 V9_LocalFiLM Peptide fold=5
+2026-12-01T18:41:06+08:00 V9_LocalFiLM Peptide: equivalent CUDA input cache=True
+2026-12-01T18:41:50+08:00 V9_LocalFiLM Peptide outer=5 inner=1 best_epoch=23 seconds=44.3
+2026-12-01T18:42:19+08:00 V9_LocalFiLM Peptide outer=5 inner=2 best_epoch=9 seconds=72.6
+2026-12-01T18:43:01+08:00 V9_LocalFiLM Peptide outer=5 inner=3 best_epoch=20 seconds=114.8
+2026-12-01T18:43:22+08:00 V9_LocalFiLM Peptide outer=5 inner=4 best_epoch=3 seconds=136.2
+2026-12-01T18:44:05+08:00 V9_LocalFiLM Peptide outer=5 inner=5 best_epoch=21 seconds=179.1
+2026-12-01T18:44:07+08:00 DONE v9_ablation_localfilm_Peptide_20261201_fold5 seconds=185.7

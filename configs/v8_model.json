@@ -1,0 +1,27 @@
+{
+  "model_id": "V8_Full",
+  "architecture": "ProtoMILNeuroNet",
+  "model_params": {
+    "input_dim": 640, "num_esm_layers": 6, "hidden_dim": 64, "aa_embedding_dim": 16,
+    "attribute_dim": 8, "dilations": [1, 2, 4], "num_prototypes": 12,
+    "proto_temperature": 0.15, "descriptor_dim": 432, "anchor_hidden_dim": 128,
+    "dropout": 0.3, "residual_dropout": 0.5,
+    "use_std_anchor": true, "use_film": true, "use_mil_proto": true, "use_desc_branch": true
+  },
+  "partitions": {"stopping_fraction": 0.15, "calibration_fraction": 0.15},
+  "training": {
+    "seed": 42, "n_splits": 5, "learning_rate": 0.0005,
+    "anchor_weight_decay": 0.001, "cross_weight_decay": 0.01,
+    "micro_batch_size": 16, "effective_batch_size": 64,
+    "max_epochs": 100, "warmup_epochs": 3, "minimum_learning_rate": 0.000005,
+    "label_smoothing": 0.05, "prototype_diversity_weight": 0.05,
+    "gradient_clip_norm": 1.0,
+    "early_stopping": {"patience": 15, "min_delta": 0.000001, "mode": "max"}
+  },
+  "evaluation": {
+    "temperature_bounds": [0.05, 10.0], "max_sensitivity_specificity_gap": 0.05,
+    "threshold_rule": "maximize pooled calibrated OOF MCC subject to sensitivity/specificity gap <= 0.05",
+    "test_model": "V8_Full only; all three datasets; no test-dependent variant selection"
+  },
+  "research_note": "V8 is a test-informed architectural hypothesis. Softmax pooling is not strictly length invariant; attention/prototype similarity are exploratory and not causal annotations."
+}

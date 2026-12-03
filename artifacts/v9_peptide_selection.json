@@ -1,0 +1,22 @@
+{
+  "selected": "V9_Std",
+  "reason": "training_only_same_protocol_cv",
+  "aucs": {
+    "V9_Anchor": 0.9400977846056305,
+    "V9_Std": 0.9463322644492402
+  },
+  "mccs": {
+    "V9_Anchor": 0.7634156663594467,
+    "V9_Std": 0.7776490746103527
+  },
+  "historical_b0_auc": 0.9480310992436528,
+  "historical_b0_comparable": false,
+  "historical_b0_note": "B0 used outer validation for early stopping; V9 uses an inner stopping split",
+  "minimum_local_gain": 0.005,
+  "local_mcc_must_not_drop": true,
+  "anchor_below_historical_b0": true,
+  "runs": {
+    "V9_Anchor": "D:\\2026研一大作业\\高级人工智能大作业\\NeuroHiera\\runs\\v9_anchor_peptide_20261120",
+    "V9_Std": "D:\\2026研一大作业\\高级人工智能大作业\\NeuroHiera\\runs\\v9_std_peptide_20261120"
+  }
+}

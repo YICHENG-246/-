@@ -1,0 +1,122 @@
+{
+  "model_id": "V6_routed",
+  "seed": 42,
+  "threshold": 0.5,
+  "selection_rule": "integer median of five CV best epochs; fresh initialization on all train rows",
+  "datasets": {
+    "Protein": {
+      "epochs": 10,
+      "cv_best_epochs": [
+        8,
+        45,
+        15,
+        4,
+        10
+      ],
+      "cv_run_dir": "runs/Protein_V6_routed_seed42"
+    },
+    "Peptide": {
+      "epochs": 20,
+      "cv_best_epochs": [
+        10,
+        24,
+        13,
+        20,
+        21
+      ],
+      "cv_run_dir": "runs/Peptide_V6_routed_seed42"
+    },
+    "Combined": {
+      "epochs": 9,
+      "cv_best_epochs": [
+        31,
+        8,
+        26,
+        9,
+        9
+      ],
+      "cv_run_dir": "runs/Combined_V6_routed_seed42"
+    }
+  },
+  "file_hashes": {
+    "src/__init__.py": "a0d2ba62b8f61dfcf2cba89fec2410a4cc3478233aaf2f3b125618c6be33076c",
+    "src/compact_model.py": "c8066668a74ee0b3135007b2fc4f8483182391cc10f619d23a76c20590abcaf9",
+    "src/data.py": "5d87cb299f1c8b0454b458d8fafa8a40c4bad1f4d7c6569094345470f2f5a0db",
+    "src/descriptors.py": "587a8852d5a2e6a6b9e9a59f8889306f4a24a709e9288d1271a1d7847f4aa212",
+    "src/engine.py": "faac86fe934a78aa2456556fc24ff16cce6f6bbaeb9a2dee7dbdf1ce1e30d318",
+    "src/features.py": "6cfac98491c7cd1f5720122d8f350689cc576a419585f41a20be27ed54e928f1",
+    "src/full_engine.py": "d9c5224c02f7a57af71637eab8ca3d31ac4e2905ae5595fe05decdfbc4a61c0d",
+    "src/full_model.py": "b8e99a36026275cb6ada219fd4b4ae8b05ccb695d7010b90955490912b86b264",
+    "src/hierarchical_layers.py": "92e0bb6ccdb6909c7b3ce41e1a0ec8c1be76e428356d3b631f310ff3a6dc0636",
+    "src/layers.py": "d0e29bba43b9350665951c51e8447fc6129cc9277ac3563f06a31749cbe7ba0f",
+    "src/local_data.py": "a7ed12924827087ba46721030a453dd0c9d97c44b82db59e7bf489405355bc35",
+    "src/local_engine.py": "7b263227b07dc3df24782b6f829ba796eae84e0419300c58a530ca0d7391da20",
+    "src/metrics.py": "095776e0040a722a675340526a210cd2d9c0a460e9a79c5a9ee5e3d51779a11a",
+    "src/models.py": "32a18e99847e394b4997b3d8b3703780eade1179445101129492a2de50a9df9b",
+    "src/routed_model.py": "1144a8761aa36ddb5918f75df50e090f08e65b1ed6ce6e13e5f452074cf34a48",
+    "src/utils.py": "50631cb94429e2dff9af39d87d270a3fbc282c58828406304df585a6f2b671a3",
+    "scripts/train.py": "e2354733fd81db9352db75b096c393fba5a6cdf2c3e8f37f288c7af9f54857ca",
+    "configs/full_model.json": "9d3afa4f192cc8b619dc507721147ed950011bca79af1a70e41a9e522f9f7458",
+    "configs/routed_model.json": "82c514147c754d8356a6dc82d01ed4157ed64f1bf722bd48c7f3f2f3d3c90be9",
+    "configs/descriptors.json": "6d12dbc7d09b8fa58b9b0eab54965994d300531f7feca0394a9a82c720353409",
+    "configs/residue_properties.json": "4d91e93a888469b9698781161c8125b9085dbbe56b1813cae1c6711874d28e1f",
+    "configs/embedding.json": "4b64d1c641ab6f2e4ea51c89730a51cc6dfe2170bb5f3b1c334466770ddae1a9",
+    "artifacts/protocol_lock.json": "33c1277db9d9f56c0231f19eefaced36bd61c03a4e4c8cac115b14489443cf04",
+    "artifacts/v6_final_plan.json": "4047ef8af61fd91b78efbafd7852dd6fdd5e5c655613e87bfa7bf37771923f40",
+    "scripts/v6_final_evaluation.py": "d9776329fd1af6ccbb1f357c23060f50e3430391e461a9a771ee7903253cfee1",
+    "configs/baseline.json": "478a578f74bbf04f15fa52bcc321cb00d6701d933ac04dd46a3642caab63770d",
+    "tests/test_v6_final_protocol.py": "ac9b41b1872e3517b6162b177f838bd5e5b5ef56a683060b2de9c39878231e31",
+    "artifacts/v6_final_implementation_checks.json": "70d3be4bbe27c430c0436ae59c8bb2ffcde51fb109fc73d6a40700a0c703a7a2",
+    "runs/Protein_V6_routed_seed42/config.json": "b07554e4f817aae556663ab1d731ec8ae5d27e27478710c26ea160dfab1b8322",
+    "runs/Protein_V6_routed_seed42/fold_metrics.csv": "0fb44d0e393a5054378712f558278722a4c01bc1a1b4823abfc91ee09274f0f3",
+    "runs/Protein_V6_routed_seed42/oof_predictions.csv": "b2bef99cbb7f270f1c3ce09c044d0956ae6809b916bc20217d47789cc4d2e18c",
+    "runs/Protein_V6_routed_seed42/fold_1/model.pt": "90c125d270d14c1bf3f02fa40005462f11362752d3ccdefedefbc9a524dbf252",
+    "runs/Protein_V6_routed_seed42/fold_2/model.pt": "57aa98883a700f413f9e7a431bb9b08f167b1a114e5059c38c592ffef476188e",
+    "runs/Protein_V6_routed_seed42/fold_3/model.pt": "967f99454e98301d799082c273dd7513052918dde98d0cffe2f3bb4abbaadc56",
+    "runs/Protein_V6_routed_seed42/fold_4/model.pt": "6e6bbbfea075cdef97a9bce45ec5a046eb660209c03a92c7e4cd9d2ef819d9b6",
+    "runs/Protein_V6_routed_seed42/fold_5/model.pt": "039793f0c8b02c134ee9d993ca22f94221ab997725258753888ea581386ef7c4",
+    "runs/Peptide_V6_routed_seed42/config.json": "afa538ee58c4f6176920cc51205e5dce3b1f2a378aa2b027bf20e912cef770bc",
+    "runs/Peptide_V6_routed_seed42/fold_metrics.csv": "77935c606da8fffa0aed53c20083b12ddd4c49679037f935e75900ae27ead1a5",
+    "runs/Peptide_V6_routed_seed42/oof_predictions.csv": "662b99f760eb33f9eb9b64e14a1f388249dd42017ef576c2689c9ab946e6d5f8",
+    "runs/Peptide_V6_routed_seed42/fold_1/model.pt": "711615bdefbbe79e6a1ecdf7622ddaa27562ff7de251f0de77b2efbb628bb8ca",
+    "runs/Peptide_V6_routed_seed42/fold_2/model.pt": "76ef716c196ddce212e8442771db320e32786bec5b6c23f01a44e58c4ddf1b3e",
+    "runs/Peptide_V6_routed_seed42/fold_3/model.pt": "f75a88a6a711e81bb64cfced222b306ef572e7683356b6297a08207ff018a2fa",
+    "runs/Peptide_V6_routed_seed42/fold_4/model.pt": "3946e2922202382725ab53e7024bca2b902d94dafe084ac5f8b35c21bd589f29",
+    "runs/Peptide_V6_routed_seed42/fold_5/model.pt": "63f830e6320b2ef5f58709c99c4c24bd5aa524ad3ce2eccdf7abe7d08646d099",
+    "runs/Combined_V6_routed_seed42/config.json": "cb23d0b46b6d41471e52736ebfb85bd84b816de97f83864e422eab4a813cb716",
+    "runs/Combined_V6_routed_seed42/fold_metrics.csv": "e2d5d83cff943f22971a559061a182c451daf684dc9481e8fad0e6945d78d8c8",
+    "runs/Combined_V6_routed_seed42/oof_predictions.csv": "4c168897b803d5c91543b1fad14629c4656f682ff37aede8771e1152d48d7a60",
+    "runs/Combined_V6_routed_seed42/fold_1/model.pt": "ee85efc9a7c90009f5cba20bae93eb98078fa41e42449ab6affba7670ca7e579",
+    "runs/Combined_V6_routed_seed42/fold_2/model.pt": "c147dcd8d715f172954344284978417d0dff57a07da182b8c3a1eb2de2f9befd",
+    "runs/Combined_V6_routed_seed42/fold_3/model.pt": "75247bae8ad0ebeec9d5677403485d70afbdf67bbd2f491c666b8ee504f3a9d8",
+    "runs/Combined_V6_routed_seed42/fold_4/model.pt": "b4af6f4935cb5ad8b93a20facb2e70e304ccfcf9938b76ec70ee438b29bbb85f",
+    "runs/Combined_V6_routed_seed42/fold_5/model.pt": "b96efc2208dfb011806dd7c4c52d80df6736751feff163de042591607102a2a8"
+  },
+  "test_feedback_used_for_selection": false,
+  "paper_reference": {
+    "Protein": {
+      "accuracy": 0.923,
+      "sensitivity": 0.897,
+      "specificity": 0.948,
+      "mcc": 0.846,
+      "auc": 0.982,
+      "paper_threshold": 0.55
+    },
+    "Peptide": {
+      "accuracy": 0.96,
+      "sensitivity": 0.949,
+      "specificity": 0.971,
+      "mcc": 0.921,
+      "auc": 0.994,
+      "paper_threshold": 0.45
+    },
+    "Combined": {
+      "accuracy": 0.927,
+      "sensitivity": 0.946,
+      "specificity": 0.909,
+      "mcc": 0.855,
+      "auc": 0.975,
+      "paper_threshold": 0.5
+    }
+  }
+}

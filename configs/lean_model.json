@@ -1,0 +1,26 @@
+{
+  "model_id": "V7_Full",
+  "architecture": "LeanResidualNeuroNet",
+  "model_params": {
+    "input_dim": 640, "hidden_dim": 64, "aa_embedding_dim": 16, "attribute_dim": 8,
+    "kernel_sizes": [3, 5, 9], "descriptor_dim": 432, "descriptor_hidden_dim": 64,
+    "attention_dim": 32, "head_dims": [128, 64], "anchor_dropout": 0.3,
+    "residual_dropout": 0.5, "mean_normalization": "standard",
+    "use_desc_residual": true, "use_local_residual": true, "fusion": "additive", "bilinear_rank": 16
+  },
+  "features": {"source": "cached432", "selection": "none", "selected_features": 256},
+  "partitions": {"stopping_fraction": 0.15, "calibration_fraction": 0.15},
+  "training": {
+    "seed": 42, "n_splits": 5, "optimizer": "AdamW", "learning_rate": 0.0005,
+    "anchor_weight_decay": 0.001, "residual_weight_decay": 0.01,
+    "micro_batch_size": 16, "effective_batch_size": 64, "max_epochs": 100,
+    "precision": "float32", "label_smoothing": 0.05, "gradient_clip_norm": 1.0,
+    "scheduler": "cosine", "minimum_learning_rate": 0.000005,
+    "early_stopping": {"patience": 15, "min_delta": 0.000001, "mode": "max"}
+  },
+  "evaluation": {"primary_threshold": 0.5, "temperature_bounds": [0.05, 20.0],
+    "deployment": "five_fold_calibrated_probability_mean", "threshold_selection": "pooled_oof_mcc_development_only"},
+  "default_mode": "preflight_no_training",
+  "independent_test_enabled": false,
+  "research_note": "Untested V7 hypothesis. Independent paths and zero initial corrections do not guarantee B0 performance. Existing traditional10 features approximate unpublished paper definitions."
+}

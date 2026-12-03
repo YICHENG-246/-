@@ -1,0 +1,13 @@
+{
+  "dataset": "Combined",
+  "run": "D:\\2026研一大作业\\高级人工智能大作业\\NeuroHiera\\runs\\Combined_B0_residue_mean_mlp_seed42",
+  "source_sha256": "3685223140da5fcc02b04901f9599d7192c125b80685a4fca674bbebcbb8aba2",
+  "fold_mean_auc": 0.9436329850823848,
+  "pooled_auc": 0.9398217551687451,
+  "mean_minus_pooled_auc": 0.003811229913639691,
+  "fold_auc_sd": 0.007777242400625157,
+  "logit_warning": "reconstructed from clipped probabilities; saturation is irreversible",
+  "calibration_fitted": false,
+  "independent_test_loaded": false,
+  "optimizer_steps": 0
+}

@@ -1,0 +1,237 @@
+{
+  "created": "2026-12-01T22:08:29+08:00",
+  "independent_test_loaded": false,
+  "baseline": "V9_Anchor same-fold nested CV",
+  "summary": [
+    {
+      "dataset": "Protein",
+      "variant": "V9_Anchor",
+      "role": "baseline",
+      "run_dir": "D:\\2026研一大作业\\高级人工智能大作业\\NeuroHiera\\runs\\v9_nestedcv_V9_Anchor_Protein_20261201_retry1",
+      "oof_accuracy": 0.8620967741935484,
+      "oof_sensitivity": 0.8516129032258064,
+      "oof_specificity": 0.8725806451612903,
+      "oof_mcc": 0.7243527953697539,
+      "oof_auc": 0.9283740894901146,
+      "trainable_parameters": 90625
+    },
+    {
+      "dataset": "Protein",
+      "variant": "V9_NoMask",
+      "role": "mechanism_ablation",
+      "run_dir": "D:\\2026研一大作业\\高级人工智能大作业\\NeuroHiera\\runs\\v9_nestedcv_V9_NoMask_Protein_20261201v2",
+      "oof_accuracy": 0.8620967741935484,
+      "oof_sensitivity": 0.8435483870967742,
+      "oof_specificity": 0.8806451612903226,
+      "oof_mcc": 0.7246923702493082,
+      "oof_auc": 0.9124349635796046,
+      "trainable_parameters": 90625
+    },
+    {
+      "dataset": "Protein",
+      "variant": "V9_NoScaler",
+      "role": "mechanism_ablation",
+      "run_dir": "D:\\2026研一大作业\\高级人工智能大作业\\NeuroHiera\\runs\\v9_nestedcv_V9_NoScaler_Protein_20261201v2",
+      "oof_accuracy": 0.8580645161290322,
+      "oof_sensitivity": 0.8516129032258064,
+      "oof_specificity": 0.864516129032258,
+      "oof_mcc": 0.7161886550233213,
+      "oof_auc": 0.9256399583766911,
+      "trainable_parameters": 90625
+    },
+    {
+      "dataset": "Peptide",
+      "variant": "V9_Anchor",
+      "role": "baseline",
+      "run_dir": "D:\\2026研一大作业\\高级人工智能大作业\\NeuroHiera\\runs\\v9_nestedcv_V9_Anchor_Peptide_20261201_retry1",
+      "oof_accuracy": 0.8866714183891661,
+      "oof_sensitivity": 0.884450784593438,
+      "oof_specificity": 0.8888888888888888,
+      "oof_mcc": 0.7733491026716083,
+      "oof_auc": 0.9498904698619391,
+      "trainable_parameters": 90625
+    },
+    {
+      "dataset": "Peptide",
+      "variant": "V9_NoMask",
+      "role": "mechanism_ablation",
+      "run_dir": "D:\\2026研一大作业\\高级人工智能大作业\\NeuroHiera\\runs\\v9_nestedcv_V9_NoMask_Peptide_20261201v2",
+      "oof_accuracy": 0.8838203848895224,
+      "oof_sensitivity": 0.8744650499286734,
+      "oof_specificity": 0.8931623931623932,
+      "oof_mcc": 0.767769432921489,
+      "oof_auc": 0.9508313317157826,
+      "trainable_parameters": 90625
+    },
+    {
+      "dataset": "Peptide",
+      "variant": "V9_NoScaler",
+      "role": "mechanism_ablation",
+      "run_dir": "D:\\2026研一大作业\\高级人工智能大作业\\NeuroHiera\\runs\\v9_nestedcv_V9_NoScaler_Peptide_20261201v2",
+      "oof_accuracy": 0.8845331432644333,
+      "oof_sensitivity": 0.8944365192582026,
+      "oof_specificity": 0.8746438746438746,
+      "oof_mcc": 0.7692226524881848,
+      "oof_auc": 0.9461412471398206,
+      "trainable_parameters": 90625
+    },
+    {
+      "dataset": "Combined",
+      "variant": "V9_Anchor",
+      "role": "baseline",
+      "run_dir": "D:\\2026研一大作业\\高级人工智能大作业\\NeuroHiera\\runs\\v9_nestedcv_V9_Anchor_Combined_20261201_retry1",
+      "oof_accuracy": 0.8793038214150587,
+      "oof_sensitivity": 0.8728236184708554,
+      "oof_specificity": 0.8857791225416036,
+      "oof_mcc": 0.7586692114662177,
+      "oof_auc": 0.94254341310679,
+      "trainable_parameters": 90625
+    },
+    {
+      "dataset": "Combined",
+      "variant": "V9_NoMask",
+      "role": "mechanism_ablation",
+      "run_dir": "D:\\2026研一大作业\\高级人工智能大作业\\NeuroHiera\\runs\\v9_nestedcv_V9_NoMask_Combined_20261201v2",
+      "oof_accuracy": 0.8653045781309119,
+      "oof_sensitivity": 0.8713096139288418,
+      "oof_specificity": 0.859304084720121,
+      "oof_mcc": 0.7306639074152549,
+      "oof_auc": 0.9239934217533364,
+      "trainable_parameters": 90625
+    },
+    {
+      "dataset": "Combined",
+      "variant": "V9_NoScaler",
+      "role": "mechanism_ablation",
+      "run_dir": "D:\\2026研一大作业\\高级人工智能大作业\\NeuroHiera\\runs\\v9_nestedcv_V9_NoScaler_Combined_20261201v2",
+      "oof_accuracy": 0.8732500945894817,
+      "oof_sensitivity": 0.8713096139288418,
+      "oof_specificity": 0.8751891074130106,
+      "oof_mcc": 0.7465051333143357,
+      "oof_auc": 0.9391850028802734,
+      "trainable_parameters": 90625
+    }
+  ],
+  "paired": [
+    {
+      "dataset": "Protein",
+      "variant": "V9_NoMask",
+      "metric": "auc",
+      "mean_delta": -0.015127471383975011,
+      "min_delta": -0.031737773152965554,
+      "max_delta": -0.0017559833506763933,
+      "negative_folds": 5,
+      "positive_folds": 0
+    },
+    {
+      "dataset": "Protein",
+      "variant": "V9_NoMask",
+      "metric": "mcc",
+      "mean_delta": -0.0005857196333423742,
+      "min_delta": -0.056945232574886484,
+      "max_delta": 0.046855655153685505,
+      "negative_folds": 2,
+      "positive_folds": 3
+    },
+    {
+      "dataset": "Protein",
+      "variant": "V9_NoScaler",
+      "metric": "auc",
+      "mean_delta": -0.002484391259105001,
+      "min_delta": -0.010340790842871872,
+      "max_delta": 0.003121748178980255,
+      "negative_folds": 3,
+      "positive_folds": 2
+    },
+    {
+      "dataset": "Protein",
+      "variant": "V9_NoScaler",
+      "metric": "mcc",
+      "mean_delta": -0.008101525602895943,
+      "min_delta": -0.04919647743162625,
+      "max_delta": 0.032325409191761745,
+      "negative_folds": 3,
+      "positive_folds": 2
+    },
+    {
+      "dataset": "Peptide",
+      "variant": "V9_NoMask",
+      "metric": "auc",
+      "mean_delta": 0.0005272108843537681,
+      "min_delta": -0.004407294832826647,
+      "max_delta": 0.004863221884498392,
+      "negative_folds": 2,
+      "positive_folds": 3
+    },
+    {
+      "dataset": "Peptide",
+      "variant": "V9_NoMask",
+      "metric": "mcc",
+      "mean_delta": -0.005394769124009935,
+      "min_delta": -0.019551767192552694,
+      "max_delta": 0.021553877994878623,
+      "negative_folds": 3,
+      "positive_folds": 1
+    },
+    {
+      "dataset": "Peptide",
+      "variant": "V9_NoScaler",
+      "metric": "auc",
+      "mean_delta": -0.0023868866695615056,
+      "min_delta": -0.004609929078014385,
+      "max_delta": -0.0014184397163121698,
+      "negative_folds": 5,
+      "positive_folds": 0
+    },
+    {
+      "dataset": "Peptide",
+      "variant": "V9_NoScaler",
+      "metric": "mcc",
+      "mean_delta": -0.004453528456184475,
+      "min_delta": -0.02129560595766622,
+      "max_delta": 0.014662600488657529,
+      "negative_folds": 3,
+      "positive_folds": 2
+    },
+    {
+      "dataset": "Combined",
+      "variant": "V9_NoMask",
+      "metric": "auc",
+      "mean_delta": -0.01870826619540176,
+      "min_delta": -0.02324185248713584,
+      "max_delta": -0.008819325328759176,
+      "negative_folds": 5,
+      "positive_folds": 0
+    },
+    {
+      "dataset": "Combined",
+      "variant": "V9_NoMask",
+      "metric": "mcc",
+      "mean_delta": -0.028025421526044748,
+      "min_delta": -0.04120803802218331,
+      "max_delta": -0.011620019896284695,
+      "negative_folds": 5,
+      "positive_folds": 0
+    },
+    {
+      "dataset": "Combined",
+      "variant": "V9_NoScaler",
+      "metric": "auc",
+      "mean_delta": -0.0027586651246599425,
+      "min_delta": -0.005060034305317207,
+      "max_delta": -0.0010043617998163334,
+      "negative_folds": 5,
+      "positive_folds": 0
+    },
+    {
+      "dataset": "Combined",
+      "variant": "V9_NoScaler",
+      "metric": "mcc",
+      "mean_delta": -0.012092874420785705,
+      "min_delta": -0.03014985695127048,
+      "max_delta": -0.0038853948771245816,
+      "negative_folds": 5,
+      "positive_folds": 0
+    }
+  ]
+}

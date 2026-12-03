@@ -1,0 +1,43 @@
+{
+  "created_at": "2026-11-18T09:12:29+08:00",
+  "status": "PASSED",
+  "method": "Independent confusion counts and snapshot hashes; rank AUC separately verified in evaluation",
+  "datasets": [
+    {
+      "dataset": "Protein",
+      "rows": 310,
+      "tp": 135,
+      "tn": 133,
+      "fp": 22,
+      "fn": 20,
+      "accuracy": 0.864516129032258,
+      "sensitivity": 0.8709677419354839,
+      "specificity": 0.8580645161290322,
+      "mcc": 0.7290929551138315
+    },
+    {
+      "dataset": "Peptide",
+      "rows": 351,
+      "tp": 164,
+      "tn": 157,
+      "fp": 18,
+      "fn": 12,
+      "accuracy": 0.9145299145299145,
+      "sensitivity": 0.9318181818181818,
+      "specificity": 0.8971428571428571,
+      "mcc": 0.8295268183732559
+    },
+    {
+      "dataset": "Combined",
+      "rows": 661,
+      "tp": 296,
+      "tn": 286,
+      "fp": 44,
+      "fn": 35,
+      "accuracy": 0.8804841149773072,
+      "sensitivity": 0.8942598187311178,
+      "specificity": 0.8666666666666667,
+      "mcc": 0.761240161736246
+    }
+  ]
+}

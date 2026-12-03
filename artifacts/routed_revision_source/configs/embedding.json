@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "cache_version": "esm2_fp32_w1000_s750_v1",
+  "model_path": "../.hf_cache/esm2_local",
+  "model_id": "facebook/esm2_t30_150M_UR50D",
+  "weights_sha256": "c3f1da8aea53bddd32c246c86168c23b9fd72341fb9db9a94436f855f5053566",
+  "hidden_size": 640,
+  "window_size": 1000,
+  "stride": 750,
+  "overlap_merge": "arithmetic_mean_per_original_residue",
+  "forward_dtype": "float32",
+  "storage_dtype": "float32",
+  "batch_size": 1,
+  "special_tokens": "excluded_from_residue_embeddings",
+  "pooling": "float64_mean_over_valid_residues_then_cast_float32",
+  "default_split": "train",
+  "independent_test_extraction_enabled": false
+}

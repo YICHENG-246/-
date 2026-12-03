@@ -1,0 +1,56 @@
+{
+  "created_at": "2026-11-12T23:32:49+08:00",
+  "formal_full_model_cv_completed": true,
+  "formal_cv_model_id": "V6_routed",
+  "latest_revision": {
+    "date": "2026-11-17",
+    "model_id": "V6_routed",
+    "engineering_checks_passed": true,
+    "unit_tests_passed": 47,
+    "single_fold_three_epoch_runs_verified": 3,
+    "formal_fivefold_completed": true,
+    "performance_improvement_established": false,
+    "independent_test_evaluated": true,
+    "report": "docs/V6_FINAL_TEST_REPORT.md",
+    "formal_folds_verified": 15,
+    "full_train_refits_completed": 3
+  },
+  "formal_full_model_fold_count": 15,
+  "exploratory_single_fold_ablations_completed": 2,
+  "technical_replay_status": "passed",
+  "primary_metric_improved_on_all_datasets": false,
+  "independent_test_candidate_locked": true,
+  "independent_test_evaluated_in_this_stage": true,
+  "formal_report_sha256": "206e24bb72d993ee3a7bb5936cfdca8b6adff5ab1990b5b2604863f63030b5d7",
+  "ablation_report_sha256": "25fc32468cb71830c2e052d73916485819a48325293065c22180300c282c7f20",
+  "remaining_work": [
+    "Task3 performance breakthrough remains unachieved",
+    "Multi-seed stability has not been evaluated",
+    "Any test-informed future revision needs transparent disclosure and additional independent confirmation"
+  ],
+  "historical_v4": {
+    "formal_cv_model_id": "V4_full",
+    "formal_report_sha256": "737e0a49b4ea072fd4dab8eb4b8a5adbc1ca2604f3f0d1356c90f62676938c7e",
+    "ablation_report_sha256": "25fc32468cb71830c2e052d73916485819a48325293065c22180300c282c7f20"
+  },
+  "requested_v6_train_test_comparison_completed": true,
+  "updated_at": "2026-11-18T09:15:55+08:00",
+  "b0_diagnostic_evaluation": {
+    "date": "2026-11-18",
+    "model_id": "B0_residue_mean_mlp",
+    "historical_cv_folds_replayed": 15,
+    "full_train_models": 3,
+    "independent_test_models_replayed": 3,
+    "registered_after_v6_test_disclosure": true,
+    "b0_hyperparameters_changed": false,
+    "report": "docs/B0_FINAL_TEST_REPORT.md",
+    "verification_sha256": "6080c4b5aaaaf58a9ce7675939863854def50637ec0d6eb3b42ed15cca344e13",
+    "status": "completed"
+  },
+  "next_recommended_step": {
+    "plan": "docs/B0_RESULTS_AND_NEXT_OPTIMIZATION.md",
+    "scope": "training-only mean-path controls, followed by a B0-preserving small logit residual candidate",
+    "new_candidate_implemented": false,
+    "new_candidate_trained": false
+  }
+}

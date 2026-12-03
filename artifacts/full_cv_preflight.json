@@ -1,0 +1,13 @@
+{
+  "created_at": "2026-11-12T23:00:42+08:00",
+  "status": "passed",
+  "engineering_report_sha256": "20e038f9b81207f5b1f0da70d0797e77f11076c5fa2f9697712aa83718c7afc3",
+  "config_sha256": "9d3afa4f192cc8b619dc507721147ed950011bca79af1a70e41a9e522f9f7458",
+  "datasets": [
+    "Protein",
+    "Peptide",
+    "Combined"
+  ],
+  "seed": 42,
+  "test_evaluation_enabled": false
+}

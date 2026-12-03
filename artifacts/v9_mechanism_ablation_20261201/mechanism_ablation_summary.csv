@@ -1,0 +1,10 @@
+dataset,variant,role,run_dir,oof_accuracy,oof_sensitivity,oof_specificity,oof_mcc,oof_auc,trainable_parameters
+Protein,V9_Anchor,baseline,D:\2026研一大作业\高级人工智能大作业\NeuroHiera\runs\v9_nestedcv_V9_Anchor_Protein_20261201_retry1,0.86209677,0.85161290,0.87258065,0.72435280,0.92837409,90625
+Protein,V9_NoMask,mechanism_ablation,D:\2026研一大作业\高级人工智能大作业\NeuroHiera\runs\v9_nestedcv_V9_NoMask_Protein_20261201v2,0.86209677,0.84354839,0.88064516,0.72469237,0.91243496,90625
+Protein,V9_NoScaler,mechanism_ablation,D:\2026研一大作业\高级人工智能大作业\NeuroHiera\runs\v9_nestedcv_V9_NoScaler_Protein_20261201v2,0.85806452,0.85161290,0.86451613,0.71618866,0.92563996,90625
+Peptide,V9_Anchor,baseline,D:\2026研一大作业\高级人工智能大作业\NeuroHiera\runs\v9_nestedcv_V9_Anchor_Peptide_20261201_retry1,0.88667142,0.88445078,0.88888889,0.77334910,0.94989047,90625
+Peptide,V9_NoMask,mechanism_ablation,D:\2026研一大作业\高级人工智能大作业\NeuroHiera\runs\v9_nestedcv_V9_NoMask_Peptide_20261201v2,0.88382038,0.87446505,0.89316239,0.76776943,0.95083133,90625
+Peptide,V9_NoScaler,mechanism_ablation,D:\2026研一大作业\高级人工智能大作业\NeuroHiera\runs\v9_nestedcv_V9_NoScaler_Peptide_20261201v2,0.88453314,0.89443652,0.87464387,0.76922265,0.94614125,90625
+Combined,V9_Anchor,baseline,D:\2026研一大作业\高级人工智能大作业\NeuroHiera\runs\v9_nestedcv_V9_Anchor_Combined_20261201_retry1,0.87930382,0.87282362,0.88577912,0.75866921,0.94254341,90625
+Combined,V9_NoMask,mechanism_ablation,D:\2026研一大作业\高级人工智能大作业\NeuroHiera\runs\v9_nestedcv_V9_NoMask_Combined_20261201v2,0.86530458,0.87130961,0.85930408,0.73066391,0.92399342,90625
+Combined,V9_NoScaler,mechanism_ablation,D:\2026研一大作业\高级人工智能大作业\NeuroHiera\runs\v9_nestedcv_V9_NoScaler_Combined_20261201v2,0.87325009,0.87130961,0.87518911,0.74650513,0.93918500,90625

@@ -1,0 +1,12 @@
+{
+  "cache_version": "esm2_multilayer_fp16_l6_12_18_24_27_30_w1000_s750_v8",
+  "base_config": "configs/embedding.json",
+  "layers": [6, 12, 18, 24, 27, 30],
+  "hidden_size": 640,
+  "window_size": 1000,
+  "stride": 750,
+  "forward_dtype": "float32",
+  "storage_dtype": "float16",
+  "overlap_merge": "float32_arithmetic_mean_per_original_residue_then_float16",
+  "special_tokens": "exclude_every_token_marked_special_or_padding"
+}
