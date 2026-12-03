@@ -2,7 +2,7 @@
 
 ## 最终 V9 实验
 
-课程项目以 2026 年 12 月 1 日完成的 V9 独立测试为准。模型结构见 [v9_model.py](src/v9_model.py)，基础配置见 [v9_model.json](configs/v9_model.json)。[最终实验报告](docs/V9_SIMPLE_LOCAL_FINAL_REPORT.md) 记录了训练内选型、独立测试结果及其局限。[BiToxNet 近似复现记录](../提交准备/实验核验/BITOXNET_REPRODUCTION.md) 提供基线与论文 Table 1 的对照。
+课程项目以 2026 年 12 月 1 日完成的 V9 独立测试为准。模型结构见 [v9_model.py](src/v9_model.py)，基础配置见 [v9_model.json](configs/v9_model.json)。[最终实验报告](docs/V9_SIMPLE_LOCAL_FINAL_REPORT.md) 记录了训练内选型、独立测试结果及其局限。[BiToxNet 近似复现记录](verification/BITOXNET_REPRODUCTION.md) 提供基线与论文 Table 1 的对照。
 
 | 数据集 | 最终配置 | 训练样本数 | 独立测试样本数 | AUC | MCC |
 | --- | --- | ---: | ---: | ---: | ---: |
@@ -16,19 +16,68 @@
 
 三个数据集沿用 BiToxNet 的原始训练集与独立测试集划分。[数据清单](artifacts/data_manifest.json) 记录了原文件和项目快照的对应关系、样本数及 SHA-256。三组 V9 配置在本轮独立测试前已锁定。团队此前曾接触过同一测试集，解读结果时需考虑历史测试反馈。
 
-### 独立测试结果核验
+### 环境依赖与安装
 
-在工作区根目录使用 Python 3.10 或更高版本运行以下命令。脚本仅依赖 Python 标准库。
+Python 3.10+、PyTorch 2.5.1、CUDA 12.1、NumPy 2.1.3、Pandas 2.2.3、scikit-learn 1.6.1；完整包清单见 [依赖快照](artifacts/requirements.snapshot.txt)。
 
 ```text
-python "提交准备/实验核验/evaluate.py"
+pip install -r artifacts/requirements.snapshot.txt
 ```
 
-脚本从[汇总表](../提交准备/实验核验/results/neurohiera_v9.csv)读取混淆矩阵，复算 Accuracy、Sensitivity、Specificity 和 MCC。输出中的 AUC 来自归档值。
+### 数据准备
 
-### 模型权重下载状态
+`data/raw/<Dataset>/train.csv` 与 `test.csv` 已随仓库提供，来源、样本数与 SHA-256 见 [数据清单](artifacts/data_manifest.json)。固定五折划分见 `artifacts/splits/<Dataset>_folds.csv`。需要重建检查时可运行：
 
-当前 README 尚未登记 V9 项目权重的下载链接。
+```text
+python scripts/prepare_data.py
+python scripts/audit_data.py
+```
+
+V9 推理还需要 ESM2 `esm2_t30_150M_UR50D` 的逐残基特征；提取入口为 `scripts/extract_residue_embeddings.py`，缓存可由脚本重新生成，不随仓库分发。
+
+### 训练与测试命令
+
+三组最终配置为 Protein=V9_Anchor、Peptide=V9_Std、Combined=V9_LocalSimple。训练入口 `scripts/v9.py`（不加 `--fold` 时训练全部 5 个外层折）：
+
+```text
+python scripts/v9.py --dataset Protein  --model V9_Anchor     --train --run-dir runs/v9_nestedcv_V9_Anchor_Protein_20261201_retry1
+python scripts/v9.py --dataset Peptide  --model V9_Std        --train --run-dir runs/v9_nestedcv_V9_Std_Peptide_20261201
+python scripts/v9.py --dataset Combined --model V9_LocalSimple --train --run-dir runs/v9_nestedcv_V9_LocalSimple_Combined_20261201v2
+```
+
+最终独立测试评价入口 `scripts/v9_final_evaluation.py`。先用 `--lock-only` 在**不读取测试集**的前提下冻结选型，再用 `--use-existing-lock` 评价：
+
+```text
+python scripts/v9_final_evaluation.py ^
+  --protein  artifacts/v9_simple_local_20261201v2/selection_Protein.json ^
+  --peptide  artifacts/v9_simple_local_20261201v2/selection_Peptide.json ^
+  --combined artifacts/v9_simple_local_20261201v2/selection_Combined.json ^
+  --output runs/final/V9_simplelocal_20261201 --lock-only
+
+python scripts/v9_final_evaluation.py ^
+  --protein  artifacts/v9_simple_local_20261201v2/selection_Protein.json ^
+  --peptide  artifacts/v9_simple_local_20261201v2/selection_Peptide.json ^
+  --combined artifacts/v9_simple_local_20261201v2/selection_Combined.json ^
+  --output runs/final/V9_simplelocal_20261201 --use-existing-lock
+```
+
+归档指标核验（仅依赖 Python 标准库，在仓库根目录运行）：
+
+```text
+python verification/evaluate.py
+```
+
+脚本从 [汇总表](verification/results/neurohiera_v9.csv) 读取混淆矩阵，复算 Accuracy、Sensitivity、Specificity 和 MCC；输出中的 AUC 来自归档值。
+
+### 模型权重下载方式
+
+三组最终 V9 权重（每组 25 个 checkpoint，合计约 43 MB）与自包含的加载/预测脚本位于 6.1 交付包 `提交准备/6.1_模型文件/`，按任务书分工通过百度网盘分发、不随本仓库上传：
+
+- Protein（V9_Anchor）：【待填：百度网盘链接，有效期一年内】
+- Peptide（V9_Std）：【待填：百度网盘链接，有效期一年内】
+- Combined（V9_LocalSimple）：【待填：百度网盘链接，有效期一年内】
+
+下载并解压后，按 `提交准备/6.1_模型文件/README.md` 的说明运行 `predict.py` 完成新序列预测。每组必须保留完整的 25 个 `model.pt` 以及 `ensemble.json`、`config.json`、`fold_i/calibration.json`，缺少任一文件都无法复现报告中的集成指标。
 
 ## 历史实验记录
 
